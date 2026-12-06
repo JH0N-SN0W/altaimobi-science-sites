@@ -1,0 +1,187 @@
+[
+  {
+    "id": "transformer-attention-2026-12-07",
+    "slug": "transformer-attention",
+    "title": "Transformer 自注意力：每个词如何“看见”其他词",
+    "date": "2026-12-07",
+    "summary": "用查询、键、值三组向量解释自注意力，说明 Transformer 为何比循环网络更易并行训练。",
+    "tags": [
+      "Transformer",
+      "注意力",
+      "大模型基础"
+    ],
+    "image": {
+      "file": "images/web/british-library-web.jpg",
+      "alt": "大英图书馆国王藏书塔内景",
+      "caption": "配图为大英图书馆国王藏书塔。图中书籍与本文讨论的语言建模仅作氛围关联，并非 Transformer 结构图。来源：Wikimedia Commons / Diliff，许可 CC BY-SA 3.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:View_of_the_Kings_Library,_British_Library.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "Diliff"
+    },
+    "sources": [
+      {
+        "label": "Vaswani et al., Attention Is All You Need (arXiv:1706.03762)",
+        "url": "https://arxiv.org/abs/1706.03762"
+      },
+      {
+        "label": "Wikipedia: Transformer (deep learning)",
+        "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+      }
+    ],
+    "body": [
+      "2017 年，Google 研究团队在论文《Attention Is All You Need》中提出 Transformer：一种不再依赖循环或卷积、只靠注意力机制组织序列关系的神经网络结构。今天常见的大型语言模型，其核心层叠大多由此演化而来。",
+      "在进入注意力之前，文本会先被切成 token（词或子词），再映射成向量。因为自注意力本身对词序是置换等变的，模型还要加上位置编码，才能区分“猫吃鱼”和“鱼吃猫”。",
+      "自注意力为每个位置学习三组投影：查询（Query，我在找什么）、键（Key，我能提供什么标签）、值（Value，被选中时要传递的信息）。把查询与各位置的键做点积，再除以键维度的平方根，经 softmax 得到权重，最后对值做加权平均。论文把这一步写作 Attention(Q, K, V) = softmax(QKᵀ / √d_k) V。",
+      "“多头”意味着并行运行多组不同的 Q/K/V 投影，再拼接投影回模型维度，让不同头可以捕捉语法、指代或长距离依赖等不同关系。相对循环网络逐词推进，注意力可在训练时对整段序列并行计算，这是其能扩展到更大模型的重要原因之一。",
+      "需要记住的限制：标准自注意力的计算与内存大致随序列长度平方增长；解码器还常用因果掩码，禁止当前位置看见未来 token。理解 Q/K/V 与掩码，也就摸到了当代语言模型的骨架。"
+    ]
+  },
+  {
+    "id": "rag-explained-2026-12-07",
+    "slug": "rag-explained",
+    "title": "什么是 RAG：先检索再生成，为什么能少一点“胡说”",
+    "date": "2026-12-07",
+    "summary": "解释检索增强生成如何把外部文档塞进提示词，以及它能做什么、不能保证什么。",
+    "tags": [
+      "RAG",
+      "检索",
+      "幻觉"
+    ],
+    "image": {
+      "file": "images/web/datacenter-embl-web.jpg",
+      "alt": "EMBL-EBI 数据中心机房",
+      "caption": "欧洲生物信息研究所（EMBL-EBI）数据中心机房。图示外部可检索的大规模数据基础设施，与 RAG 所依赖的“模型外知识库”概念相关。来源：Wikimedia Commons / Jeff Dowling | EMBL-EBI，许可 CC BY-SA 4.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:EMBL-EBI_Data_Centre.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Jeff Dowling | EMBL-EBI"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Retrieval-augmented generation",
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+      },
+      {
+        "label": "Lewis et al., 2020 RAG paper (NeurIPS) — commonly cited via Wikipedia / literature",
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+      }
+    ],
+    "body": [
+      "大型语言模型会把训练阶段学到的统计规律压进参数里，但参数里的知识难以即时更新，也难以逐条指出出处。检索增强生成（Retrieval-Augmented Generation，RAG）的做法是：回答前先去外部集合里找出相关段落，再把这些段落连同问题一起交给生成模型。",
+      "术语来自 2020 年 Patrick Lewis 等人的工作：他们把“参数记忆”（写进权重的知识）和“非参数记忆”（可检索的外部索引）结合起来。流水线通常分两段——离线把文档切片、嵌入并建索引；在线则检索、重排，再把证据写入提示词后生成。",
+      "这样做的直接收益是：可以接入私有文档或刚发布的资料而不必立刻重训模型，并有机会在回答里附上可核对的来源。业界也把它当作降低幻觉的常用手段之一。",
+      "但它不是万能药。若检索到错误或断章取义的片段，模型仍可能生成错误结论；权限、切块质量、排序与提示词都会影响结果。Wikipedia 等综述亦提醒：即使来源字面正确，模型仍可能误解语境。",
+      "可以把 RAG 理解成“开卷考试”：模型仍负责组织语言，但关键事实应尽量来自当下翻开的那几页。评价一套 RAG，既要看生成是否流畅，更要看检索是否找对、引用是否可核验。"
+    ]
+  },
+  {
+    "id": "llm-quantization-2026-12-07",
+    "slug": "llm-quantization",
+    "title": "大模型量化入门：为什么 INT8、INT4 能让模型变小",
+    "date": "2026-12-07",
+    "summary": "用更少比特表示权重与激活，换取显存与速度；说明误差从何而来、常见做法有哪些。",
+    "tags": [
+      "量化",
+      "推理优化",
+      "INT8"
+    ],
+    "image": {
+      "file": "images/web/nersc-technician-web.jpg",
+      "alt": "技术人员在 NERSC 服务器机架前工作",
+      "caption": "美国 NERSC 设施中技术人员在服务器机架前工作。配图强调推理与训练都受硬件资源约束，与量化要解决的显存/算力问题相关。来源：Wikimedia Commons（CC0）。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+      "license": "CC0",
+      "credit": "NERSC / Wikimedia Commons"
+    },
+    "sources": [
+      {
+        "label": "Hugging Face Transformers: Quantization concepts",
+        "url": "https://huggingface.co/docs/transformers/quantization/concept_guide"
+      },
+      {
+        "label": "NVIDIA Technical Blog: Model Quantization Concepts",
+        "url": "https://developer.nvidia.com/blog/model-quantization-concepts-methods-and-why-it-matters"
+      }
+    ],
+    "body": [
+      "训练好的神经网络权重常用 16 位或 32 位浮点存储。量化把这些数值映射到更少比特的表示——例如 int8 只有 256 个可区分整数，int4 更只有 16 个——从而缩小体积、降低带宽压力，并在支持的硬件上加快矩阵运算。",
+      "Hugging Face 文档指出：量化必然引入舍入误差，不同方法的差别在于如何把误差控制在可接受范围。常见仿射量化用尺度（scale）与零点（zero-point）把一段实数区间投影到整数网格；NVIDIA 等工具链也广泛使用对称量化，并通过 AbsMax 等规则估计尺度。",
+      "还可以选择“只量化权重”或“权重与激活一起量化”。权重仅量化时，计算前往往先反量化到较高精度；若激活也能量化，才更有机会跑真正的低比特矩阵核。int4 因等级更粗，常按分组（如每 128 个权重一组）保存尺度，两个 int4 还会打包进一个字节。",
+      "时机上，有训练后量化（PTQ）与量化感知训练（QAT）。PTQ 用校准数据估计范围，部署快；QAT 在训练中模拟量化噪声，通常更稳但更贵。GPTQ、AWQ、SmoothQuant 等名称，多半是在为“哪些权重更敏感、激活离群值如何处理”给出更细的策略。",
+      "对读者的实用结论：量化是在精度、显存、延迟之间做工程权衡，而不是免费压缩。换精度前，应在自己的任务集上对比准确率与速度，而不是只看参数体积少了多少。"
+    ]
+  },
+  {
+    "id": "diffusion-denoising-2026-12-07",
+    "slug": "diffusion-denoising",
+    "title": "扩散模型如何“去噪”：从纯噪声一步步回到图像",
+    "date": "2026-12-07",
+    "summary": "用前向加噪与反向去噪两条过程，说明扩散生成模型为何能从噪声采样出图像。",
+    "tags": [
+      "扩散模型",
+      "生成式AI",
+      "DDPM"
+    ],
+    "image": {
+      "file": "images/web/fog-railroad-web.jpg",
+      "alt": "雾中的铁轨景象",
+      "caption": "雾中铁轨照片，用来类比“信号被噪声吞没后再被恢复”的直觉；并非扩散模型的科学示意图。来源：Benjamin Balazs via Wikimedia Commons，许可 CC0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Railroads_In_Fog_(236911101).jpeg",
+      "license": "CC0",
+      "credit": "Benjamin Balazs"
+    },
+    "sources": [
+      {
+        "label": "Ho et al., Denoising Diffusion Probabilistic Models (project page)",
+        "url": "https://hojonathanho.github.io/diffusion/"
+      },
+      {
+        "label": "Wikipedia: Diffusion model",
+        "url": "https://en.wikipedia.org/wiki/Diffusion_model"
+      }
+    ],
+    "body": [
+      "扩散模型把生成看成“学会逆转一条逐步破坏数据的噪声过程”。训练时，系统按日程（noise schedule）给真实图像一步步加高斯噪声，直到几乎只剩噪声；模型则学习在每一步预测噪声或干净信号，以便从噪声走回去。",
+      "2020 年 Ho、Jain 与 Abbeel 的 DDPM（Denoising Diffusion Probabilistic Models）把这一思路做成可训练的概率模型，并在图像合成质量上取得有竞争力的结果。其项目页总结了与去噪分数匹配、朗之万动力学等观点的联系。",
+      "采样时从纯噪声出发，反复调用网络做反向步骤：每一步减去一点估计出的噪声并加入适量随机性（取决于具体采样器）。步数、调度与采样算法会影响清晰度与速度，这也是后续大量工程改进的焦点。",
+      "文本生成图像系统通常还要把文本编成条件向量，在去噪网络中注入，使每一步都朝语义靠拢。稳定扩散等潜空间扩散则先在压缩后的潜变量里做扩散，以降低直接在像素空间操作的成本。",
+      "与“一次解码出整图”的部分模型相比，扩散的逐步修正更易理解成迭代编辑；代价是默认采样步数更多。读懂“前向加噪 / 反向去噪”，就抓住了这类生成模型的主线。"
+    ]
+  },
+  {
+    "id": "gpu-parallel-neural-nets-2026-12-07",
+    "slug": "gpu-parallel-neural-nets",
+    "title": "GPU 为何适合神经网络：并行算力与数据中心里的训练",
+    "date": "2026-12-07",
+    "summary": "从矩阵乘与大规模并行解释 GPU 在深度学习训练与推理中的角色。",
+    "tags": [
+      "GPU",
+      "并行计算",
+      "训练"
+    ],
+    "image": {
+      "file": "images/web/datacenter-in2p3-web.jpg",
+      "alt": "CC-IN2P3 计算中心机房",
+      "caption": "法国 CC-IN2P3 / CNRS 计算中心机房。展示大规模计算与存储基础设施，与深度学习训练所依赖的集群环境相关。来源：Cyril Fresillon/CC IN2P3/CNRS Images via NOIRLab，许可 CC BY 4.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CC-IN2P3_data_center_(CNRS-20180120-0033).jpg",
+      "license": "CC BY 4.0",
+      "credit": "Cyril Fresillon / CC IN2P3 / CNRS Images"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Transformer (deep learning) — parallelization vs RNNs",
+        "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+      },
+      {
+        "label": "Wikimedia Commons image source page (infrastructure context)",
+        "url": "https://commons.wikimedia.org/wiki/File:CC-IN2P3_data_center_(CNRS-20180120-0033).jpg"
+      }
+    ],
+    "body": [
+      "神经网络训练与推理的核心大量是稠密线性代数：矩阵乘、向量变换、归约与逐元素非线性。这类运算可以把同一指令应用到海量数据元素上，天然契合 GPU 的吞吐型并行设计——成千上万个轻量核心同时处理不同数据切片。",
+      "相对早期主要服务图形光栅化的定位，现代加速器为深度学习增加了更高带宽的显存层次与面向张量运算的专用单元，使大矩阵乘可以持续吃满算力。训练大型模型时，算力、显存容量、互联带宽与存储往往一起成为瓶颈，因此会出现多卡数据并行、张量并行、流水并行等切分策略。",
+      "Transformer 相对循环网络更易在序列位置上并行，也进一步放大了“用大规模并行硬件堆训练”的收益：更多层、更大 batch、更长上下文，都依赖集群而不是单台消费级电脑。",
+      "推理侧同样受硬件约束：更大的上下文与批量会推高显存中的激活与 KV 缓存；量化、蒸馏、连续批处理等技术，很多是为了在给定 GPU 预算下提高利用率。",
+      "看到数据中心里一排排机架时，可以把它理解成：现代 AI 并不是魔法，而是把可并行的数学运算映射到专用芯片与网络上，用电力与工程换取模型能力。理解这一点，有助于判断“更大模型”背后真正贵的是哪些资源。"
+    ]
+  }
+]

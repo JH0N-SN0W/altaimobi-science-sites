@@ -1,0 +1,18 @@
+{
+  "site_family": "Altaimobi 科技科普",
+  "updated": "2026-12-07",
+  "live_sites": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "article_ids": [
+    "transformer-attention-2026-12-07",
+    "rag-explained-2026-12-07",
+    "llm-quantization-2026-12-07",
+    "diffusion-denoising-2026-12-07",
+    "gpu-parallel-neural-nets-2026-12-07"
+  ]
+}
