@@ -1,0 +1,15 @@
+{
+  "name": "altaimobi-science-sites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Altaimobi tech popular-science sites ai1–ai100 (shared content, distinct typography)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "themes:generate": "node scripts/generate-themes.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

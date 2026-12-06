@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars
+.DS_Store
+scripts/cf-*
+scripts/cf-batches/
+scripts/assets-manifest.json
+content/images/*.jpg
+!content/images/web/
+preview/
+dist/
+worker/src/ssr.js
+worker/src/data.json
