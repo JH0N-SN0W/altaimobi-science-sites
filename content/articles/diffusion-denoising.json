@@ -1,0 +1,37 @@
+{
+  "id": "diffusion-denoising-2026-12-07",
+  "slug": "diffusion-denoising",
+  "title": "扩散模型如何“去噪”：从纯噪声一步步回到图像",
+  "date": "2026-12-07",
+  "summary": "用前向加噪与反向去噪两条过程，说明扩散生成模型为何能从噪声采样出图像。",
+  "tags": [
+    "扩散模型",
+    "生成式AI",
+    "DDPM"
+  ],
+  "image": {
+    "file": "images/web/fog-railroad-web.jpg",
+    "alt": "雾中的铁轨景象",
+    "caption": "雾中铁轨照片，用来类比“信号被噪声吞没后再被恢复”的直觉；并非扩散模型的科学示意图。来源：Benjamin Balazs via Wikimedia Commons，许可 CC0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Railroads_In_Fog_(236911101).jpeg",
+    "license": "CC0",
+    "credit": "Benjamin Balazs"
+  },
+  "sources": [
+    {
+      "label": "Ho et al., Denoising Diffusion Probabilistic Models (project page)",
+      "url": "https://hojonathanho.github.io/diffusion/"
+    },
+    {
+      "label": "Wikipedia: Diffusion model",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model"
+    }
+  ],
+  "body": [
+    "扩散模型把生成看成“学会逆转一条逐步破坏数据的噪声过程”。训练时，系统按日程（noise schedule）给真实图像一步步加高斯噪声，直到几乎只剩噪声；模型则学习在每一步预测噪声或干净信号，以便从噪声走回去。",
+    "2020 年 Ho、Jain 与 Abbeel 的 DDPM（Denoising Diffusion Probabilistic Models）把这一思路做成可训练的概率模型，并在图像合成质量上取得有竞争力的结果。其项目页总结了与去噪分数匹配、朗之万动力学等观点的联系。",
+    "采样时从纯噪声出发，反复调用网络做反向步骤：每一步减去一点估计出的噪声并加入适量随机性（取决于具体采样器）。步数、调度与采样算法会影响清晰度与速度，这也是后续大量工程改进的焦点。",
+    "文本生成图像系统通常还要把文本编成条件向量，在去噪网络中注入，使每一步都朝语义靠拢。稳定扩散等潜空间扩散则先在压缩后的潜变量里做扩散，以降低直接在像素空间操作的成本。",
+    "与“一次解码出整图”的部分模型相比，扩散的逐步修正更易理解成迭代编辑；代价是默认采样步数更多。读懂“前向加噪 / 反向去噪”，就抓住了这类生成模型的主线。"
+  ]
+}

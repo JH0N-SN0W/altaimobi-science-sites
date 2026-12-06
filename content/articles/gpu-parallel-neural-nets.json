@@ -1,0 +1,37 @@
+{
+  "id": "gpu-parallel-neural-nets-2026-12-07",
+  "slug": "gpu-parallel-neural-nets",
+  "title": "GPU 为何适合神经网络：并行算力与数据中心里的训练",
+  "date": "2026-12-07",
+  "summary": "从矩阵乘与大规模并行解释 GPU 在深度学习训练与推理中的角色。",
+  "tags": [
+    "GPU",
+    "并行计算",
+    "训练"
+  ],
+  "image": {
+    "file": "images/web/datacenter-in2p3-web.jpg",
+    "alt": "CC-IN2P3 计算中心机房",
+    "caption": "法国 CC-IN2P3 / CNRS 计算中心机房。展示大规模计算与存储基础设施，与深度学习训练所依赖的集群环境相关。来源：Cyril Fresillon/CC IN2P3/CNRS Images via NOIRLab，许可 CC BY 4.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:CC-IN2P3_data_center_(CNRS-20180120-0033).jpg",
+    "license": "CC BY 4.0",
+    "credit": "Cyril Fresillon / CC IN2P3 / CNRS Images"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Transformer (deep learning) — parallelization vs RNNs",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+    },
+    {
+      "label": "Wikimedia Commons image source page (infrastructure context)",
+      "url": "https://commons.wikimedia.org/wiki/File:CC-IN2P3_data_center_(CNRS-20180120-0033).jpg"
+    }
+  ],
+  "body": [
+    "神经网络训练与推理的核心大量是稠密线性代数：矩阵乘、向量变换、归约与逐元素非线性。这类运算可以把同一指令应用到海量数据元素上，天然契合 GPU 的吞吐型并行设计——成千上万个轻量核心同时处理不同数据切片。",
+    "相对早期主要服务图形光栅化的定位，现代加速器为深度学习增加了更高带宽的显存层次与面向张量运算的专用单元，使大矩阵乘可以持续吃满算力。训练大型模型时，算力、显存容量、互联带宽与存储往往一起成为瓶颈，因此会出现多卡数据并行、张量并行、流水并行等切分策略。",
+    "Transformer 相对循环网络更易在序列位置上并行，也进一步放大了“用大规模并行硬件堆训练”的收益：更多层、更大 batch、更长上下文，都依赖集群而不是单台消费级电脑。",
+    "推理侧同样受硬件约束：更大的上下文与批量会推高显存中的激活与 KV 缓存；量化、蒸馏、连续批处理等技术，很多是为了在给定 GPU 预算下提高利用率。",
+    "看到数据中心里一排排机架时，可以把它理解成：现代 AI 并不是魔法，而是把可并行的数学运算映射到专用芯片与网络上，用电力与工程换取模型能力。理解这一点，有助于判断“更大模型”背后真正贵的是哪些资源。"
+  ]
+}

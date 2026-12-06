@@ -1,0 +1,37 @@
+{
+  "id": "llm-quantization-2026-12-07",
+  "slug": "llm-quantization",
+  "title": "大模型量化入门：为什么 INT8、INT4 能让模型变小",
+  "date": "2026-12-07",
+  "summary": "用更少比特表示权重与激活，换取显存与速度；说明误差从何而来、常见做法有哪些。",
+  "tags": [
+    "量化",
+    "推理优化",
+    "INT8"
+  ],
+  "image": {
+    "file": "images/web/nersc-technician-web.jpg",
+    "alt": "技术人员在 NERSC 服务器机架前工作",
+    "caption": "美国 NERSC 设施中技术人员在服务器机架前工作。配图强调推理与训练都受硬件资源约束，与量化要解决的显存/算力问题相关。来源：Wikimedia Commons（CC0）。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+    "license": "CC0",
+    "credit": "NERSC / Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "label": "Hugging Face Transformers: Quantization concepts",
+      "url": "https://huggingface.co/docs/transformers/quantization/concept_guide"
+    },
+    {
+      "label": "NVIDIA Technical Blog: Model Quantization Concepts",
+      "url": "https://developer.nvidia.com/blog/model-quantization-concepts-methods-and-why-it-matters"
+    }
+  ],
+  "body": [
+    "训练好的神经网络权重常用 16 位或 32 位浮点存储。量化把这些数值映射到更少比特的表示——例如 int8 只有 256 个可区分整数，int4 更只有 16 个——从而缩小体积、降低带宽压力，并在支持的硬件上加快矩阵运算。",
+    "Hugging Face 文档指出：量化必然引入舍入误差，不同方法的差别在于如何把误差控制在可接受范围。常见仿射量化用尺度（scale）与零点（zero-point）把一段实数区间投影到整数网格；NVIDIA 等工具链也广泛使用对称量化，并通过 AbsMax 等规则估计尺度。",
+    "还可以选择“只量化权重”或“权重与激活一起量化”。权重仅量化时，计算前往往先反量化到较高精度；若激活也能量化，才更有机会跑真正的低比特矩阵核。int4 因等级更粗，常按分组（如每 128 个权重一组）保存尺度，两个 int4 还会打包进一个字节。",
+    "时机上，有训练后量化（PTQ）与量化感知训练（QAT）。PTQ 用校准数据估计范围，部署快；QAT 在训练中模拟量化噪声，通常更稳但更贵。GPTQ、AWQ、SmoothQuant 等名称，多半是在为“哪些权重更敏感、激活离群值如何处理”给出更细的策略。",
+    "对读者的实用结论：量化是在精度、显存、延迟之间做工程权衡，而不是免费压缩。换精度前，应在自己的任务集上对比准确率与速度，而不是只看参数体积少了多少。"
+  ]
+}

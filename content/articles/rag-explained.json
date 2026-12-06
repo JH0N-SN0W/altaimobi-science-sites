@@ -1,0 +1,37 @@
+{
+  "id": "rag-explained-2026-12-07",
+  "slug": "rag-explained",
+  "title": "什么是 RAG：先检索再生成，为什么能少一点“胡说”",
+  "date": "2026-12-07",
+  "summary": "解释检索增强生成如何把外部文档塞进提示词，以及它能做什么、不能保证什么。",
+  "tags": [
+    "RAG",
+    "检索",
+    "幻觉"
+  ],
+  "image": {
+    "file": "images/web/datacenter-embl-web.jpg",
+    "alt": "EMBL-EBI 数据中心机房",
+    "caption": "欧洲生物信息研究所（EMBL-EBI）数据中心机房。图示外部可检索的大规模数据基础设施，与 RAG 所依赖的“模型外知识库”概念相关。来源：Wikimedia Commons / Jeff Dowling | EMBL-EBI，许可 CC BY-SA 4.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:EMBL-EBI_Data_Centre.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Jeff Dowling | EMBL-EBI"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Retrieval-augmented generation",
+      "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+    },
+    {
+      "label": "Lewis et al., 2020 RAG paper (NeurIPS) — commonly cited via Wikipedia / literature",
+      "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+    }
+  ],
+  "body": [
+    "大型语言模型会把训练阶段学到的统计规律压进参数里，但参数里的知识难以即时更新，也难以逐条指出出处。检索增强生成（Retrieval-Augmented Generation，RAG）的做法是：回答前先去外部集合里找出相关段落，再把这些段落连同问题一起交给生成模型。",
+    "术语来自 2020 年 Patrick Lewis 等人的工作：他们把“参数记忆”（写进权重的知识）和“非参数记忆”（可检索的外部索引）结合起来。流水线通常分两段——离线把文档切片、嵌入并建索引；在线则检索、重排，再把证据写入提示词后生成。",
+    "这样做的直接收益是：可以接入私有文档或刚发布的资料而不必立刻重训模型，并有机会在回答里附上可核对的来源。业界也把它当作降低幻觉的常用手段之一。",
+    "但它不是万能药。若检索到错误或断章取义的片段，模型仍可能生成错误结论；权限、切块质量、排序与提示词都会影响结果。Wikipedia 等综述亦提醒：即使来源字面正确，模型仍可能误解语境。",
+    "可以把 RAG 理解成“开卷考试”：模型仍负责组织语言，但关键事实应尽量来自当下翻开的那几页。评价一套 RAG，既要看生成是否流畅，更要看检索是否找对、引用是否可核验。"
+  ]
+}
