@@ -1,0 +1,3196 @@
+{
+  "version": 1,
+  "count": 100,
+  "themes": [
+    {
+      "id": 1,
+      "slug": "ai1",
+      "name": "青简刊",
+      "one_liner": "冷青墨色竖线网格，宋体标题 + 等宽辅文，杂志窄栏",
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", \"Source Han Serif SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", \"Microsoft YaHei\", sans-serif",
+        "mono": "\"JetBrains Mono\", \"IBM Plex Mono\", ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f7f6",
+        "surface": "#ffffff",
+        "ink": "#12201c",
+        "muted": "#5a6b65",
+        "accent": "#0f766e",
+        "accent2": "#134e4a",
+        "line": "#d5e0dc",
+        "chip": "#ccfbf1"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "2px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "stacked-feature",
+        "article": "serif-dropcap",
+        "spacing": "1.35"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "ai2",
+      "name": "琥珀卡片",
+      "one_liner": "暖琥珀点缀、大圆角卡片栅格、无衬线短标题",
+      "fonts": {
+        "display": "\"ZCOOL XiaoWei\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", \"Helvetica Neue\", sans-serif",
+        "mono": "ui-monospace, SFMono-Regular, Menlo, monospace"
+      },
+      "colors": {
+        "bg": "#fff8f1",
+        "surface": "#ffffff",
+        "ink": "#1c1917",
+        "muted": "#78716c",
+        "accent": "#d97706",
+        "accent2": "#9a3412",
+        "line": "#fed7aa",
+        "chip": "#ffedd5"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 10px 30px rgba(154,52,18,.08)",
+        "nav": "pill",
+        "home": "card-grid-2",
+        "article": "wide-hero",
+        "spacing": "1.15"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "ai3",
+      "name": "午夜终端",
+      "one_liner": "深底亮字、等宽仪表盘风、左栏目录右栏正文",
+      "fonts": {
+        "display": "\"IBM Plex Sans\", \"Noto Sans SC\", sans-serif",
+        "body": "\"IBM Plex Sans\", \"Noto Sans SC\", sans-serif",
+        "mono": "\"IBM Plex Mono\", \"JetBrains Mono\", monospace"
+      },
+      "colors": {
+        "bg": "#0b1220",
+        "surface": "#121a2b",
+        "ink": "#e5eefc",
+        "muted": "#93a4c3",
+        "accent": "#38bdf8",
+        "accent2": "#a78bfa",
+        "line": "#243044",
+        "chip": "#1e293b"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "8px",
+        "cardShadow": "inset 0 0 0 1px #243044",
+        "nav": "sidebar",
+        "home": "terminal-list",
+        "article": "two-col-toc",
+        "spacing": "1.25"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "ai4",
+      "name": "海报刊头",
+      "one_liner": "超大刊头字、高对比红黑、竖向时间轴首页",
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", \"Helvetica Neue\", sans-serif",
+        "body": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#fafafa",
+        "surface": "#ffffff",
+        "ink": "#111111",
+        "muted": "#525252",
+        "accent": "#dc2626",
+        "accent2": "#171717",
+        "line": "#e5e5e5",
+        "chip": "#fee2e2"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "poster-timeline",
+        "article": "poster-lede",
+        "spacing": "1.4"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "ai5",
+      "name": "实验室白板",
+      "one_liner": "浅蓝实验室风、便签式卡片、圆角小标签与宽松行距",
+      "fonts": {
+        "display": "\"DM Sans\", \"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Source Sans 3\", \"Noto Sans SC\", sans-serif",
+        "mono": "\"Space Mono\", ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#eef6fb",
+        "surface": "#ffffff",
+        "ink": "#0f172a",
+        "muted": "#64748b",
+        "accent": "#2563eb",
+        "accent2": "#0ea5e9",
+        "line": "#cfe3f5",
+        "chip": "#dbeafe"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "14px",
+        "cardShadow": "0 4px 0 #cfe3f5",
+        "nav": "soft-tabs",
+        "home": "sticky-notes",
+        "article": "lab-notes",
+        "spacing": "1.55"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "ai6",
+      "name": "雾灰手册",
+      "one_liner": "程序生成主题 #6：主色 #2850ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f3f7",
+        "surface": "#ffffff",
+        "ink": "#161b26",
+        "muted": "#5b6170",
+        "accent": "#2850ad",
+        "accent2": "#3e2767",
+        "line": "#d4d8e1",
+        "chip": "#d7dff3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "split",
+        "home": "rail-aside",
+        "article": "image-bleed",
+        "spacing": "1.25"
+      },
+      "seed": "ce1323bf42e4"
+    },
+    {
+      "id": 7,
+      "slug": "ai7",
+      "name": "靛蓝辞典",
+      "one_liner": "程序生成主题 #7：主色 #5228ad，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#161220",
+        "surface": "#201b2b",
+        "ink": "#e9e8ec",
+        "muted": "#afa9bb",
+        "accent": "#5228ad",
+        "accent2": "#662767",
+        "line": "#342e42",
+        "chip": "#28203b"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "dense-digest",
+        "article": "compact-meta",
+        "spacing": "1.35"
+      },
+      "seed": "1a4de6c5fd1c"
+    },
+    {
+      "id": 8,
+      "slug": "ai8",
+      "name": "砂纸笔记",
+      "one_liner": "程序生成主题 #8：主色 #a428ad，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f2f7",
+        "surface": "#ffffff",
+        "ink": "#251626",
+        "muted": "#6e5b70",
+        "accent": "#a428ad",
+        "accent2": "#672740",
+        "line": "#e0d4e1",
+        "chip": "#f1d7f3"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "magazine-spread",
+        "article": "serif-dropcap",
+        "spacing": "1.45"
+      },
+      "seed": "cf479a065c85"
+    },
+    {
+      "id": 9,
+      "slug": "ai9",
+      "name": "苔绿周刊",
+      "one_liner": "程序生成主题 #9：主色 #ad2864，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f4",
+        "surface": "#ffffff",
+        "ink": "#26161d",
+        "muted": "#705b64",
+        "accent": "#ad2864",
+        "accent2": "#673527",
+        "line": "#e1d4da",
+        "chip": "#f3d7e4"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "pill",
+        "home": "checklist",
+        "article": "wide-hero",
+        "spacing": "1.55"
+      },
+      "seed": "841c53e60b23"
+    },
+    {
+      "id": 10,
+      "slug": "ai10",
+      "name": "蜜桃方阵",
+      "one_liner": "程序生成主题 #10：主色 #ad3e28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f3f2",
+        "surface": "#ffffff",
+        "ink": "#261916",
+        "muted": "#705f5b",
+        "accent": "#ad3e28",
+        "accent2": "#675c27",
+        "line": "#e1d7d4",
+        "chip": "#f3dcd7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "stacked-feature",
+        "article": "two-col-toc",
+        "spacing": "1.15"
+      },
+      "seed": "6f55b15e9fe3"
+    },
+    {
+      "id": 11,
+      "slug": "ai11",
+      "name": "石墨简报",
+      "one_liner": "程序生成主题 #11：主色 #ad9028，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f6f2",
+        "surface": "#ffffff",
+        "ink": "#262216",
+        "muted": "#706b5b",
+        "accent": "#ad9028",
+        "accent2": "#4a6727",
+        "line": "#e1ded4",
+        "chip": "#f3edd7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "card-grid-2",
+        "article": "poster-lede",
+        "spacing": "1.25"
+      },
+      "seed": "c5e664dbe42c"
+    },
+    {
+      "id": 12,
+      "slug": "ai12",
+      "name": "雾蓝卷轴",
+      "one_liner": "程序生成主题 #12：主色 #78ad28，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f7f2",
+        "surface": "#ffffff",
+        "ink": "#202616",
+        "muted": "#68705b",
+        "accent": "#78ad28",
+        "accent2": "#27672b",
+        "line": "#dce1d4",
+        "chip": "#e8f3d7"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "soft-tabs",
+        "home": "terminal-list",
+        "article": "lab-notes",
+        "spacing": "1.35"
+      },
+      "seed": "4d9704d0305d"
+    },
+    {
+      "id": 13,
+      "slug": "ai13",
+      "name": "橙皮信笺",
+      "one_liner": "程序生成主题 #13：主色 #28ad2a，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f2",
+        "surface": "#ffffff",
+        "ink": "#162617",
+        "muted": "#5b705c",
+        "accent": "#28ad2a",
+        "accent2": "#276753",
+        "line": "#d4e1d5",
+        "chip": "#d7f3d7"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "poster-timeline",
+        "article": "quote-rail",
+        "spacing": "1.45"
+      },
+      "seed": "de56fb76e705"
+    },
+    {
+      "id": 14,
+      "slug": "ai14",
+      "name": "竹影专栏",
+      "one_liner": "程序生成主题 #14：主色 #28ad7c，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#12201b",
+        "surface": "#1b2b25",
+        "ink": "#e8eceb",
+        "muted": "#a9bbb4",
+        "accent": "#28ad7c",
+        "accent2": "#275467",
+        "line": "#2e423a",
+        "chip": "#203b31"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "sticky-notes",
+        "article": "image-bleed",
+        "spacing": "1.55"
+      },
+      "seed": "3511a0966435"
+    },
+    {
+      "id": 15,
+      "slug": "ai15",
+      "name": "霜白索引",
+      "one_liner": "程序生成主题 #15：主色 #288cad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f5f7",
+        "surface": "#ffffff",
+        "ink": "#162226",
+        "muted": "#5b6b70",
+        "accent": "#288cad",
+        "accent2": "#272c67",
+        "line": "#d4dee1",
+        "chip": "#d7ecf3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "compact",
+        "home": "masonry",
+        "article": "compact-meta",
+        "spacing": "1.15"
+      },
+      "seed": "e66f37316b92"
+    },
+    {
+      "id": 16,
+      "slug": "ai16",
+      "name": "靛蓝栅格",
+      "one_liner": "程序生成主题 #16：主色 #283aad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f3f7",
+        "surface": "#ffffff",
+        "ink": "#161826",
+        "muted": "#5b5e70",
+        "accent": "#283aad",
+        "accent2": "#492767",
+        "line": "#d4d6e1",
+        "chip": "#d7dbf3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "rail-aside",
+        "article": "serif-dropcap",
+        "spacing": "1.25"
+      },
+      "seed": "7da679a06b19"
+    },
+    {
+      "id": 17,
+      "slug": "ai17",
+      "name": "茶褐札记",
+      "one_liner": "程序生成主题 #17：主色 #6828ad，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f2f7",
+        "surface": "#ffffff",
+        "ink": "#1e1626",
+        "muted": "#655b70",
+        "accent": "#6828ad",
+        "accent2": "#67275d",
+        "line": "#dbd4e1",
+        "chip": "#e5d7f3"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "dense-digest",
+        "article": "wide-hero",
+        "spacing": "1.35"
+      },
+      "seed": "1212cbea8c99"
+    },
+    {
+      "id": 18,
+      "slug": "ai18",
+      "name": "薄荷清单",
+      "one_liner": "程序生成主题 #18：主色 #ad28a0，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f6",
+        "surface": "#ffffff",
+        "ink": "#261624",
+        "muted": "#705b6e",
+        "accent": "#ad28a0",
+        "accent2": "#672736",
+        "line": "#e1d4e0",
+        "chip": "#f3d7f0"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "sidebar",
+        "home": "magazine-spread",
+        "article": "two-col-toc",
+        "spacing": "1.45"
+      },
+      "seed": "24764da22b54"
+    },
+    {
+      "id": 19,
+      "slug": "ai19",
+      "name": "绛紫展板",
+      "one_liner": "程序生成主题 #19：主色 #ad284e，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f3",
+        "surface": "#ffffff",
+        "ink": "#26161b",
+        "muted": "#705b61",
+        "accent": "#ad284e",
+        "accent2": "#673f27",
+        "line": "#e1d4d8",
+        "chip": "#f3d7df"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "checklist",
+        "article": "poster-lede",
+        "spacing": "1.55"
+      },
+      "seed": "4596ca150350"
+    },
+    {
+      "id": 20,
+      "slug": "ai20",
+      "name": "沙色导读",
+      "one_liner": "程序生成主题 #20：主色 #ad5428，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f4f2",
+        "surface": "#ffffff",
+        "ink": "#261c16",
+        "muted": "#70625b",
+        "accent": "#ad5428",
+        "accent2": "#676727",
+        "line": "#e1d9d4",
+        "chip": "#f3e0d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "stacked-feature",
+        "article": "lab-notes",
+        "spacing": "1.15"
+      },
+      "seed": "dc1fb14a86ca"
+    },
+    {
+      "id": 21,
+      "slug": "ai21",
+      "name": "霁青栏目",
+      "one_liner": "程序生成主题 #21：主色 #ada628，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#201f12",
+        "surface": "#2b2a1b",
+        "ink": "#ecece8",
+        "muted": "#bbbaa9",
+        "accent": "#ada628",
+        "accent2": "#3f6727",
+        "line": "#42412e",
+        "chip": "#3b3a20"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "dot",
+        "home": "card-grid-2",
+        "article": "quote-rail",
+        "spacing": "1.25"
+      },
+      "seed": "0b2b58e15806"
+    },
+    {
+      "id": 22,
+      "slug": "ai22",
+      "name": "烟粉卡片",
+      "one_liner": "程序生成主题 #22：主色 #62ad28，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f7f2",
+        "surface": "#ffffff",
+        "ink": "#1d2616",
+        "muted": "#64705b",
+        "accent": "#62ad28",
+        "accent2": "#276736",
+        "line": "#dae1d4",
+        "chip": "#e3f3d7"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "terminal-list",
+        "article": "image-bleed",
+        "spacing": "1.35"
+      },
+      "seed": "5a73e1867b2e"
+    },
+    {
+      "id": 23,
+      "slug": "ai23",
+      "name": "松墨横幅",
+      "one_liner": "程序生成主题 #23：主色 #28ad41，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f3",
+        "surface": "#ffffff",
+        "ink": "#162619",
+        "muted": "#5b705f",
+        "accent": "#28ad41",
+        "accent2": "#27675d",
+        "line": "#d4e1d7",
+        "chip": "#d7f3dc"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "poster-timeline",
+        "article": "compact-meta",
+        "spacing": "1.45"
+      },
+      "seed": "11dbf62024c3"
+    },
+    {
+      "id": 24,
+      "slug": "ai24",
+      "name": "银杏页边",
+      "one_liner": "程序生成主题 #24：主色 #28ad92，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f6",
+        "surface": "#ffffff",
+        "ink": "#162623",
+        "muted": "#5b706c",
+        "accent": "#28ad92",
+        "accent2": "#274967",
+        "line": "#d4e1df",
+        "chip": "#d7f3ed"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "top-underline",
+        "home": "sticky-notes",
+        "article": "serif-dropcap",
+        "spacing": "1.55"
+      },
+      "seed": "5a2567d128bf"
+    },
+    {
+      "id": 25,
+      "slug": "ai25",
+      "name": "海蓝目录",
+      "one_liner": "程序生成主题 #25：主色 #2876ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f5f7",
+        "surface": "#ffffff",
+        "ink": "#161f26",
+        "muted": "#5b6770",
+        "accent": "#2876ad",
+        "accent2": "#2c2767",
+        "line": "#d4dce1",
+        "chip": "#d7e7f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "masonry",
+        "article": "wide-hero",
+        "spacing": "1.15"
+      },
+      "seed": "80e335172c16"
+    },
+    {
+      "id": 26,
+      "slug": "ai26",
+      "name": "豆沙刊头",
+      "one_liner": "程序生成主题 #26：主色 #2d28ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f2f7",
+        "surface": "#ffffff",
+        "ink": "#171626",
+        "muted": "#5c5b70",
+        "accent": "#2d28ad",
+        "accent2": "#542767",
+        "line": "#d5d4e1",
+        "chip": "#d8d7f3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "rail-aside",
+        "article": "two-col-toc",
+        "spacing": "1.25"
+      },
+      "seed": "9e1e8cce99ca"
+    },
+    {
+      "id": 27,
+      "slug": "ai27",
+      "name": "霜蓝侧栏",
+      "one_liner": "程序生成主题 #27：主色 #7f28ad，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f2f7",
+        "surface": "#ffffff",
+        "ink": "#201626",
+        "muted": "#695b70",
+        "accent": "#7f28ad",
+        "accent2": "#672753",
+        "line": "#ddd4e1",
+        "chip": "#e9d7f3"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "brutal",
+        "home": "dense-digest",
+        "article": "poster-lede",
+        "spacing": "1.35"
+      },
+      "seed": "1596988519d7"
+    },
+    {
+      "id": 28,
+      "slug": "ai28",
+      "name": "麦田色块",
+      "one_liner": "程序生成主题 #28：主色 #ad288a，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#20121c",
+        "surface": "#2b1b27",
+        "ink": "#ece8eb",
+        "muted": "#bba9b6",
+        "accent": "#ad288a",
+        "accent2": "#67272b",
+        "line": "#422e3c",
+        "chip": "#3b2034"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "magazine-spread",
+        "article": "lab-notes",
+        "spacing": "1.45"
+      },
+      "seed": "0354ab7554d6"
+    },
+    {
+      "id": 29,
+      "slug": "ai29",
+      "name": "胭脂标签",
+      "one_liner": "程序生成主题 #29：主色 #ad2838，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f3",
+        "surface": "#ffffff",
+        "ink": "#261618",
+        "muted": "#705b5e",
+        "accent": "#ad2838",
+        "accent2": "#674a27",
+        "line": "#e1d4d6",
+        "chip": "#f3d7da"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "checklist",
+        "article": "quote-rail",
+        "spacing": "1.55"
+      },
+      "seed": "918664189d8a"
+    },
+    {
+      "id": 30,
+      "slug": "ai30",
+      "name": "石板正文",
+      "one_liner": "程序生成主题 #30：主色 #ad6b28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f4f2",
+        "surface": "#ffffff",
+        "ink": "#261e16",
+        "muted": "#70665b",
+        "accent": "#ad6b28",
+        "accent2": "#5c6727",
+        "line": "#e1dbd4",
+        "chip": "#f3e5d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "split",
+        "home": "stacked-feature",
+        "article": "image-bleed",
+        "spacing": "1.15"
+      },
+      "seed": "af75bd8625b8"
+    },
+    {
+      "id": 31,
+      "slug": "ai31",
+      "name": "藤紫导航",
+      "one_liner": "程序生成主题 #31：主色 #9ead28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f7f2",
+        "surface": "#ffffff",
+        "ink": "#242616",
+        "muted": "#6d705b",
+        "accent": "#9ead28",
+        "accent2": "#356727",
+        "line": "#e0e1d4",
+        "chip": "#f0f3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "card-grid-2",
+        "article": "compact-meta",
+        "spacing": "1.25"
+      },
+      "seed": "fec561b95cd4"
+    },
+    {
+      "id": 32,
+      "slug": "ai32",
+      "name": "杏白封面",
+      "one_liner": "程序生成主题 #32：主色 #4cad28，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f3f7f2",
+        "surface": "#ffffff",
+        "ink": "#1b2616",
+        "muted": "#61705b",
+        "accent": "#4cad28",
+        "accent2": "#276740",
+        "line": "#d8e1d4",
+        "chip": "#def3d7"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "terminal-list",
+        "article": "serif-dropcap",
+        "spacing": "1.35"
+      },
+      "seed": "d773afaa44b3"
+    },
+    {
+      "id": 33,
+      "slug": "ai33",
+      "name": "湖绿摘录",
+      "one_liner": "程序生成主题 #33：主色 #28ad57，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f4",
+        "surface": "#ffffff",
+        "ink": "#16261c",
+        "muted": "#5b7062",
+        "accent": "#28ad57",
+        "accent2": "#276667",
+        "line": "#d4e1d9",
+        "chip": "#d7f3e1"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "pill",
+        "home": "poster-timeline",
+        "article": "wide-hero",
+        "spacing": "1.45"
+      },
+      "seed": "2d410e44b5f4"
+    },
+    {
+      "id": 34,
+      "slug": "ai34",
+      "name": "赭石脚注",
+      "one_liner": "程序生成主题 #34：主色 #28ada9，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f6",
+        "surface": "#ffffff",
+        "ink": "#162625",
+        "muted": "#5b706f",
+        "accent": "#28ada9",
+        "accent2": "#273e67",
+        "line": "#d4e1e1",
+        "chip": "#d7f3f2"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "sticky-notes",
+        "article": "two-col-toc",
+        "spacing": "1.55"
+      },
+      "seed": "6eaaef710181"
+    },
+    {
+      "id": 35,
+      "slug": "ai35",
+      "name": "霁雪页眉",
+      "one_liner": "程序生成主题 #35：主色 #2860ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#121820",
+        "surface": "#1b222b",
+        "ink": "#e8eaec",
+        "muted": "#a9b0bb",
+        "accent": "#2860ad",
+        "accent2": "#372767",
+        "line": "#2e3642",
+        "chip": "#202b3b"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "masonry",
+        "article": "poster-lede",
+        "spacing": "1.15"
+      },
+      "seed": "8d0e4c43895c"
+    },
+    {
+      "id": 36,
+      "slug": "ai36",
+      "name": "靛蓝脚线",
+      "one_liner": "程序生成主题 #36：主色 #4328ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f3f2f7",
+        "surface": "#ffffff",
+        "ink": "#1a1626",
+        "muted": "#5f5b70",
+        "accent": "#4328ad",
+        "accent2": "#5e2767",
+        "line": "#d7d4e1",
+        "chip": "#ddd7f3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "soft-tabs",
+        "home": "rail-aside",
+        "article": "lab-notes",
+        "spacing": "1.25"
+      },
+      "seed": "3ce085dcc592"
+    },
+    {
+      "id": 37,
+      "slug": "ai37",
+      "name": "柠黄提示",
+      "one_liner": "程序生成主题 #37：主色 #9528ad，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f2f7",
+        "surface": "#ffffff",
+        "ink": "#231626",
+        "muted": "#6c5b70",
+        "accent": "#9528ad",
+        "accent2": "#672748",
+        "line": "#dfd4e1",
+        "chip": "#eed7f3"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "dense-digest",
+        "article": "quote-rail",
+        "spacing": "1.35"
+      },
+      "seed": "e24a9bce562c"
+    },
+    {
+      "id": 38,
+      "slug": "ai38",
+      "name": "青瓷段落",
+      "one_liner": "程序生成主题 #38：主色 #ad2873，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f5",
+        "surface": "#ffffff",
+        "ink": "#26161f",
+        "muted": "#705b67",
+        "accent": "#ad2873",
+        "accent2": "#672d27",
+        "line": "#e1d4dc",
+        "chip": "#f3d7e7"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "magazine-spread",
+        "article": "image-bleed",
+        "spacing": "1.45"
+      },
+      "seed": "7b336160431f"
+    },
+    {
+      "id": 39,
+      "slug": "ai39",
+      "name": "栗壳标题",
+      "one_liner": "程序生成主题 #39：主色 #ad2f28，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f2",
+        "surface": "#ffffff",
+        "ink": "#261716",
+        "muted": "#705c5b",
+        "accent": "#ad2f28",
+        "accent2": "#675527",
+        "line": "#e1d5d4",
+        "chip": "#f3d8d7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "compact",
+        "home": "checklist",
+        "article": "compact-meta",
+        "spacing": "1.55"
+      },
+      "seed": "53f5149a2acb"
+    },
+    {
+      "id": 40,
+      "slug": "ai40",
+      "name": "雾紫引用",
+      "one_liner": "程序生成主题 #40：主色 #ad8128，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f5f2",
+        "surface": "#ffffff",
+        "ink": "#262116",
+        "muted": "#70695b",
+        "accent": "#ad8128",
+        "accent2": "#526727",
+        "line": "#e1ddd4",
+        "chip": "#f3ead7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "stacked-feature",
+        "article": "serif-dropcap",
+        "spacing": "1.15"
+      },
+      "seed": "85b63702cc9d"
+    },
+    {
+      "id": 41,
+      "slug": "ai41",
+      "name": "灰蓝时间轴",
+      "one_liner": "程序生成主题 #41：主色 #87ad28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f7f2",
+        "surface": "#ffffff",
+        "ink": "#212616",
+        "muted": "#6a705b",
+        "accent": "#87ad28",
+        "accent2": "#2a6727",
+        "line": "#dee1d4",
+        "chip": "#ebf3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "card-grid-2",
+        "article": "wide-hero",
+        "spacing": "1.25"
+      },
+      "seed": "ce8746246a53"
+    },
+    {
+      "id": 42,
+      "slug": "ai42",
+      "name": "珊瑚卡片",
+      "one_liner": "程序生成主题 #42：主色 #35ad28，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#132012",
+        "surface": "#1d2b1b",
+        "ink": "#e8ece8",
+        "muted": "#abbba9",
+        "accent": "#35ad28",
+        "accent2": "#27674b",
+        "line": "#30422e",
+        "chip": "#223b20"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "sidebar",
+        "home": "terminal-list",
+        "article": "two-col-toc",
+        "spacing": "1.35"
+      },
+      "seed": "ba902322066a"
+    },
+    {
+      "id": 43,
+      "slug": "ai43",
+      "name": "松烟目录",
+      "one_liner": "程序生成主题 #43：主色 #28ad6d，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f4",
+        "surface": "#ffffff",
+        "ink": "#16261e",
+        "muted": "#5b7066",
+        "accent": "#28ad6d",
+        "accent2": "#275b67",
+        "line": "#d4e1db",
+        "chip": "#d7f3e5"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "poster-timeline",
+        "article": "poster-lede",
+        "spacing": "1.45"
+      },
+      "seed": "27102b7b7875"
+    },
+    {
+      "id": 44,
+      "slug": "ai44",
+      "name": "奶油正文",
+      "one_liner": "程序生成主题 #44：主色 #289bad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f6f7",
+        "surface": "#ffffff",
+        "ink": "#162426",
+        "muted": "#5b6d70",
+        "accent": "#289bad",
+        "accent2": "#273467",
+        "line": "#d4e0e1",
+        "chip": "#d7eff3"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "sticky-notes",
+        "article": "lab-notes",
+        "spacing": "1.55"
+      },
+      "seed": "68a3b3abe165"
+    },
+    {
+      "id": 45,
+      "slug": "ai45",
+      "name": "靛青角标",
+      "one_liner": "程序生成主题 #45：主色 #2849ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f3f7",
+        "surface": "#ffffff",
+        "ink": "#161a26",
+        "muted": "#5b6070",
+        "accent": "#2849ad",
+        "accent2": "#422767",
+        "line": "#d4d8e1",
+        "chip": "#d7def3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "dot",
+        "home": "masonry",
+        "article": "quote-rail",
+        "spacing": "1.15"
+      },
+      "seed": "3f01ec45e003"
+    },
+    {
+      "id": 46,
+      "slug": "ai46",
+      "name": "苔石侧注",
+      "one_liner": "程序生成主题 #46：主色 #5928ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f2f7",
+        "surface": "#ffffff",
+        "ink": "#1c1626",
+        "muted": "#635b70",
+        "accent": "#5928ad",
+        "accent2": "#672765",
+        "line": "#d9d4e1",
+        "chip": "#e1d7f3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "rail-aside",
+        "article": "image-bleed",
+        "spacing": "1.25"
+      },
+      "seed": "45989d23581a"
+    },
+    {
+      "id": 47,
+      "slug": "ai47",
+      "name": "霞光刊头",
+      "one_liner": "程序生成主题 #47：主色 #ab28ad，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f2f7",
+        "surface": "#ffffff",
+        "ink": "#251626",
+        "muted": "#6f5b70",
+        "accent": "#ab28ad",
+        "accent2": "#67273d",
+        "line": "#e1d4e1",
+        "chip": "#f3d7f3"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "dense-digest",
+        "article": "compact-meta",
+        "spacing": "1.35"
+      },
+      "seed": "069c4fde0b5d"
+    },
+    {
+      "id": 48,
+      "slug": "ai48",
+      "name": "铅字排印",
+      "one_liner": "程序生成主题 #48：主色 #ad285d，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f4",
+        "surface": "#ffffff",
+        "ink": "#26161d",
+        "muted": "#705b63",
+        "accent": "#ad285d",
+        "accent2": "#673827",
+        "line": "#e1d4da",
+        "chip": "#f3d7e2"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "top-underline",
+        "home": "magazine-spread",
+        "article": "serif-dropcap",
+        "spacing": "1.45"
+      },
+      "seed": "8c6031f6007b"
+    },
+    {
+      "id": 49,
+      "slug": "ai49",
+      "name": "冰蓝面板",
+      "one_liner": "程序生成主题 #49：主色 #ad4528，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#201512",
+        "surface": "#2b1f1b",
+        "ink": "#ece9e8",
+        "muted": "#bbada9",
+        "accent": "#ad4528",
+        "accent2": "#676027",
+        "line": "#42322e",
+        "chip": "#3b2620"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "checklist",
+        "article": "wide-hero",
+        "spacing": "1.55"
+      },
+      "seed": "38add21cffbd"
+    },
+    {
+      "id": 50,
+      "slug": "ai50",
+      "name": "琥珀页签",
+      "one_liner": "程序生成主题 #50：主色 #ad9728，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f6f2",
+        "surface": "#ffffff",
+        "ink": "#262316",
+        "muted": "#706c5b",
+        "accent": "#ad9728",
+        "accent2": "#476727",
+        "line": "#e1dfd4",
+        "chip": "#f3eed7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "stacked-feature",
+        "article": "two-col-toc",
+        "spacing": "1.15"
+      },
+      "seed": "a7421503d9a2"
+    },
+    {
+      "id": 51,
+      "slug": "ai51",
+      "name": "青简刊·51",
+      "one_liner": "程序生成主题 #51：主色 #71ad28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f7f2",
+        "surface": "#ffffff",
+        "ink": "#1f2616",
+        "muted": "#67705b",
+        "accent": "#71ad28",
+        "accent2": "#27672e",
+        "line": "#dbe1d4",
+        "chip": "#e6f3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "brutal",
+        "home": "card-grid-2",
+        "article": "poster-lede",
+        "spacing": "1.25"
+      },
+      "seed": "b249c7646d0c"
+    },
+    {
+      "id": 52,
+      "slug": "ai52",
+      "name": "琥珀卡片·52",
+      "one_liner": "程序生成主题 #52：主色 #28ad31，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f2",
+        "surface": "#ffffff",
+        "ink": "#162617",
+        "muted": "#5b705d",
+        "accent": "#28ad31",
+        "accent2": "#276756",
+        "line": "#d4e1d5",
+        "chip": "#d7f3d9"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "terminal-list",
+        "article": "lab-notes",
+        "spacing": "1.35"
+      },
+      "seed": "735b1017f9f9"
+    },
+    {
+      "id": 53,
+      "slug": "ai53",
+      "name": "午夜终端·53",
+      "one_liner": "程序生成主题 #53：主色 #28ad83，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f5",
+        "surface": "#ffffff",
+        "ink": "#162621",
+        "muted": "#5b7069",
+        "accent": "#28ad83",
+        "accent2": "#275167",
+        "line": "#d4e1dd",
+        "chip": "#d7f3ea"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "poster-timeline",
+        "article": "quote-rail",
+        "spacing": "1.45"
+      },
+      "seed": "4972cfa6ee2b"
+    },
+    {
+      "id": 54,
+      "slug": "ai54",
+      "name": "海报刊头·54",
+      "one_liner": "程序生成主题 #54：主色 #2885ad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f5f7",
+        "surface": "#ffffff",
+        "ink": "#162126",
+        "muted": "#5b6a70",
+        "accent": "#2885ad",
+        "accent2": "#272967",
+        "line": "#d4dde1",
+        "chip": "#d7ebf3"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "split",
+        "home": "sticky-notes",
+        "article": "image-bleed",
+        "spacing": "1.55"
+      },
+      "seed": "72435ff1b92b"
+    },
+    {
+      "id": 55,
+      "slug": "ai55",
+      "name": "实验室白板·55",
+      "one_liner": "程序生成主题 #55：主色 #2833ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f2f7",
+        "surface": "#ffffff",
+        "ink": "#161826",
+        "muted": "#5b5d70",
+        "accent": "#2833ad",
+        "accent2": "#4c2767",
+        "line": "#d4d5e1",
+        "chip": "#d7d9f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "masonry",
+        "article": "compact-meta",
+        "spacing": "1.15"
+      },
+      "seed": "0154575f5dd6"
+    },
+    {
+      "id": 56,
+      "slug": "ai56",
+      "name": "雾灰手册·56",
+      "one_liner": "程序生成主题 #56：主色 #6f28ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#191220",
+        "surface": "#241b2b",
+        "ink": "#eae8ec",
+        "muted": "#b3a9bb",
+        "accent": "#6f28ad",
+        "accent2": "#67275a",
+        "line": "#382e42",
+        "chip": "#2e203b"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "rail-aside",
+        "article": "serif-dropcap",
+        "spacing": "1.25"
+      },
+      "seed": "1f693543147c"
+    },
+    {
+      "id": 57,
+      "slug": "ai57",
+      "name": "靛蓝辞典·57",
+      "one_liner": "程序生成主题 #57：主色 #ad2899，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f6",
+        "surface": "#ffffff",
+        "ink": "#261623",
+        "muted": "#705b6d",
+        "accent": "#ad2899",
+        "accent2": "#672733",
+        "line": "#e1d4df",
+        "chip": "#f3d7ef"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "pill",
+        "home": "dense-digest",
+        "article": "wide-hero",
+        "spacing": "1.35"
+      },
+      "seed": "211cfdf0a45b"
+    },
+    {
+      "id": 58,
+      "slug": "ai58",
+      "name": "砂纸笔记·58",
+      "one_liner": "程序生成主题 #58：主色 #ad2847，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f3",
+        "surface": "#ffffff",
+        "ink": "#26161a",
+        "muted": "#705b60",
+        "accent": "#ad2847",
+        "accent2": "#674327",
+        "line": "#e1d4d7",
+        "chip": "#f3d7de"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "magazine-spread",
+        "article": "two-col-toc",
+        "spacing": "1.45"
+      },
+      "seed": "085b54e54c60"
+    },
+    {
+      "id": 59,
+      "slug": "ai59",
+      "name": "苔绿周刊·59",
+      "one_liner": "程序生成主题 #59：主色 #ad5b28，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f4f2",
+        "surface": "#ffffff",
+        "ink": "#261c16",
+        "muted": "#70635b",
+        "accent": "#ad5b28",
+        "accent2": "#646727",
+        "line": "#e1d9d4",
+        "chip": "#f3e2d7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "checklist",
+        "article": "poster-lede",
+        "spacing": "1.55"
+      },
+      "seed": "749dbf4551d1"
+    },
+    {
+      "id": 60,
+      "slug": "ai60",
+      "name": "蜜桃方阵·60",
+      "one_liner": "程序生成主题 #60：主色 #adad28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f7f2",
+        "surface": "#ffffff",
+        "ink": "#262616",
+        "muted": "#70705b",
+        "accent": "#adad28",
+        "accent2": "#3c6727",
+        "line": "#e1e1d4",
+        "chip": "#f3f3d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "soft-tabs",
+        "home": "stacked-feature",
+        "article": "lab-notes",
+        "spacing": "1.15"
+      },
+      "seed": "3be73352adc3"
+    },
+    {
+      "id": 61,
+      "slug": "ai61",
+      "name": "石墨简报·61",
+      "one_liner": "程序生成主题 #61：主色 #5bad28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f7f2",
+        "surface": "#ffffff",
+        "ink": "#1c2616",
+        "muted": "#63705b",
+        "accent": "#5bad28",
+        "accent2": "#276739",
+        "line": "#d9e1d4",
+        "chip": "#e2f3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "card-grid-2",
+        "article": "quote-rail",
+        "spacing": "1.25"
+      },
+      "seed": "f69fd68f4816"
+    },
+    {
+      "id": 62,
+      "slug": "ai62",
+      "name": "雾蓝卷轴·62",
+      "one_liner": "程序生成主题 #62：主色 #28ad47，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f3",
+        "surface": "#ffffff",
+        "ink": "#16261a",
+        "muted": "#5b7060",
+        "accent": "#28ad47",
+        "accent2": "#276761",
+        "line": "#d4e1d7",
+        "chip": "#d7f3de"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "terminal-list",
+        "article": "image-bleed",
+        "spacing": "1.35"
+      },
+      "seed": "5c72621c992d"
+    },
+    {
+      "id": 63,
+      "slug": "ai63",
+      "name": "橙皮信笺·63",
+      "one_liner": "程序生成主题 #63：主色 #28ad99，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#12201e",
+        "surface": "#1b2b29",
+        "ink": "#e8ecec",
+        "muted": "#a9bbb8",
+        "accent": "#28ad99",
+        "accent2": "#274667",
+        "line": "#2e423f",
+        "chip": "#203b37"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "compact",
+        "home": "poster-timeline",
+        "article": "compact-meta",
+        "spacing": "1.45"
+      },
+      "seed": "466d7c8bf869"
+    },
+    {
+      "id": 64,
+      "slug": "ai64",
+      "name": "竹影专栏·64",
+      "one_liner": "程序生成主题 #64：主色 #286fad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f4f7",
+        "surface": "#ffffff",
+        "ink": "#161f26",
+        "muted": "#5b6670",
+        "accent": "#286fad",
+        "accent2": "#2f2767",
+        "line": "#d4dbe1",
+        "chip": "#d7e6f3"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "sticky-notes",
+        "article": "serif-dropcap",
+        "spacing": "1.55"
+      },
+      "seed": "475755d5d89d"
+    },
+    {
+      "id": 65,
+      "slug": "ai65",
+      "name": "霜白索引·65",
+      "one_liner": "程序生成主题 #65：主色 #3328ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f2f7",
+        "surface": "#ffffff",
+        "ink": "#181626",
+        "muted": "#5d5b70",
+        "accent": "#3328ad",
+        "accent2": "#572767",
+        "line": "#d5d4e1",
+        "chip": "#d9d7f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "masonry",
+        "article": "wide-hero",
+        "spacing": "1.15"
+      },
+      "seed": "0d0f1cb128b5"
+    },
+    {
+      "id": 66,
+      "slug": "ai66",
+      "name": "靛蓝栅格·66",
+      "one_liner": "程序生成主题 #66：主色 #8528ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f2f7",
+        "surface": "#ffffff",
+        "ink": "#211626",
+        "muted": "#6a5b70",
+        "accent": "#8528ad",
+        "accent2": "#67274f",
+        "line": "#ddd4e1",
+        "chip": "#ebd7f3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "sidebar",
+        "home": "rail-aside",
+        "article": "two-col-toc",
+        "spacing": "1.25"
+      },
+      "seed": "94df04623a54"
+    },
+    {
+      "id": 67,
+      "slug": "ai67",
+      "name": "茶褐札记·67",
+      "one_liner": "程序生成主题 #67：主色 #ad2883，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f5",
+        "surface": "#ffffff",
+        "ink": "#261621",
+        "muted": "#705b69",
+        "accent": "#ad2883",
+        "accent2": "#672728",
+        "line": "#e1d4dd",
+        "chip": "#f3d7ea"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "dense-digest",
+        "article": "poster-lede",
+        "spacing": "1.35"
+      },
+      "seed": "5c6f4dfb8ef0"
+    },
+    {
+      "id": 68,
+      "slug": "ai68",
+      "name": "薄荷清单·68",
+      "one_liner": "程序生成主题 #68：主色 #ad2831，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f2",
+        "surface": "#ffffff",
+        "ink": "#261617",
+        "muted": "#705b5d",
+        "accent": "#ad2831",
+        "accent2": "#674d27",
+        "line": "#e1d4d5",
+        "chip": "#f3d7d9"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "magazine-spread",
+        "article": "lab-notes",
+        "spacing": "1.45"
+      },
+      "seed": "c3c042627f01"
+    },
+    {
+      "id": 69,
+      "slug": "ai69",
+      "name": "绛紫展板·69",
+      "one_liner": "程序生成主题 #69：主色 #ad7128，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f5f2",
+        "surface": "#ffffff",
+        "ink": "#261f16",
+        "muted": "#70675b",
+        "accent": "#ad7128",
+        "accent2": "#596727",
+        "line": "#e1dbd4",
+        "chip": "#f3e6d7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "dot",
+        "home": "checklist",
+        "article": "quote-rail",
+        "spacing": "1.55"
+      },
+      "seed": "0bce7ff3e62b"
+    },
+    {
+      "id": 70,
+      "slug": "ai70",
+      "name": "沙色导读·70",
+      "one_liner": "程序生成主题 #70：主色 #97ad28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#1e2012",
+        "surface": "#282b1b",
+        "ink": "#ebece8",
+        "muted": "#b8bba9",
+        "accent": "#97ad28",
+        "accent2": "#316727",
+        "line": "#3e422e",
+        "chip": "#373b20"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "stacked-feature",
+        "article": "image-bleed",
+        "spacing": "1.15"
+      },
+      "seed": "dbd181478430"
+    },
+    {
+      "id": 71,
+      "slug": "ai71",
+      "name": "霁青栏目·71",
+      "one_liner": "程序生成主题 #71：主色 #45ad28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f3f7f2",
+        "surface": "#ffffff",
+        "ink": "#1a2616",
+        "muted": "#60705b",
+        "accent": "#45ad28",
+        "accent2": "#276744",
+        "line": "#d7e1d4",
+        "chip": "#ddf3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "card-grid-2",
+        "article": "compact-meta",
+        "spacing": "1.25"
+      },
+      "seed": "b2d885a0948c"
+    },
+    {
+      "id": 72,
+      "slug": "ai72",
+      "name": "烟粉卡片·72",
+      "one_liner": "程序生成主题 #72：主色 #28ad5d，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f4",
+        "surface": "#ffffff",
+        "ink": "#16261d",
+        "muted": "#5b7063",
+        "accent": "#28ad5d",
+        "accent2": "#276367",
+        "line": "#d4e1da",
+        "chip": "#d7f3e2"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "top-underline",
+        "home": "terminal-list",
+        "article": "serif-dropcap",
+        "spacing": "1.35"
+      },
+      "seed": "978e7beb3220"
+    },
+    {
+      "id": 73,
+      "slug": "ai73",
+      "name": "松墨横幅·73",
+      "one_liner": "程序生成主题 #73：主色 #28abad，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f6f7",
+        "surface": "#ffffff",
+        "ink": "#162526",
+        "muted": "#5b6f70",
+        "accent": "#28abad",
+        "accent2": "#273b67",
+        "line": "#d4e1e1",
+        "chip": "#d7f3f3"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "poster-timeline",
+        "article": "wide-hero",
+        "spacing": "1.45"
+      },
+      "seed": "7e23f9711227"
+    },
+    {
+      "id": 74,
+      "slug": "ai74",
+      "name": "银杏页边·74",
+      "one_liner": "程序生成主题 #74：主色 #2859ad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f4f7",
+        "surface": "#ffffff",
+        "ink": "#161c26",
+        "muted": "#5b6370",
+        "accent": "#2859ad",
+        "accent2": "#3a2767",
+        "line": "#d4d9e1",
+        "chip": "#d7e1f3"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "sticky-notes",
+        "article": "two-col-toc",
+        "spacing": "1.55"
+      },
+      "seed": "d523e1472759"
+    },
+    {
+      "id": 75,
+      "slug": "ai75",
+      "name": "海蓝目录·75",
+      "one_liner": "程序生成主题 #75：主色 #4928ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f3f2f7",
+        "surface": "#ffffff",
+        "ink": "#1a1626",
+        "muted": "#605b70",
+        "accent": "#4928ad",
+        "accent2": "#622767",
+        "line": "#d8d4e1",
+        "chip": "#ded7f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "brutal",
+        "home": "masonry",
+        "article": "poster-lede",
+        "spacing": "1.15"
+      },
+      "seed": "9aeeab5be7ca"
+    },
+    {
+      "id": 76,
+      "slug": "ai76",
+      "name": "豆沙刊头·76",
+      "one_liner": "程序生成主题 #76：主色 #9b28ad，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f2f7",
+        "surface": "#ffffff",
+        "ink": "#241626",
+        "muted": "#6d5b70",
+        "accent": "#9b28ad",
+        "accent2": "#672745",
+        "line": "#e0d4e1",
+        "chip": "#efd7f3"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "rail-aside",
+        "article": "lab-notes",
+        "spacing": "1.25"
+      },
+      "seed": "c51f26225547"
+    },
+    {
+      "id": 77,
+      "slug": "ai77",
+      "name": "霜蓝侧栏·77",
+      "one_liner": "程序生成主题 #77：主色 #ad286d，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#201219",
+        "surface": "#2b1b23",
+        "ink": "#ece8ea",
+        "muted": "#bba9b2",
+        "accent": "#ad286d",
+        "accent2": "#673027",
+        "line": "#422e38",
+        "chip": "#3b202e"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "dense-digest",
+        "article": "quote-rail",
+        "spacing": "1.35"
+      },
+      "seed": "1251c260ac0d"
+    },
+    {
+      "id": 78,
+      "slug": "ai78",
+      "name": "麦田色块·78",
+      "one_liner": "程序生成主题 #78：主色 #ad3528，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f3f2",
+        "surface": "#ffffff",
+        "ink": "#261816",
+        "muted": "#705d5b",
+        "accent": "#ad3528",
+        "accent2": "#675827",
+        "line": "#e1d6d4",
+        "chip": "#f3dad7"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "split",
+        "home": "magazine-spread",
+        "article": "image-bleed",
+        "spacing": "1.45"
+      },
+      "seed": "a7ef3d7adaf6"
+    },
+    {
+      "id": 79,
+      "slug": "ai79",
+      "name": "胭脂标签·79",
+      "one_liner": "程序生成主题 #79：主色 #ad8728，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f5f2",
+        "surface": "#ffffff",
+        "ink": "#262116",
+        "muted": "#706a5b",
+        "accent": "#ad8728",
+        "accent2": "#4e6727",
+        "line": "#e1ded4",
+        "chip": "#f3ebd7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "checklist",
+        "article": "compact-meta",
+        "spacing": "1.55"
+      },
+      "seed": "dd0eced1c357"
+    },
+    {
+      "id": 80,
+      "slug": "ai80",
+      "name": "石板正文·80",
+      "one_liner": "程序生成主题 #80：主色 #81ad28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f7f2",
+        "surface": "#ffffff",
+        "ink": "#212616",
+        "muted": "#69705b",
+        "accent": "#81ad28",
+        "accent2": "#276727",
+        "line": "#dde1d4",
+        "chip": "#eaf3d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "stacked-feature",
+        "article": "serif-dropcap",
+        "spacing": "1.15"
+      },
+      "seed": "891f4e3fcba7"
+    },
+    {
+      "id": 81,
+      "slug": "ai81",
+      "name": "藤紫导航·81",
+      "one_liner": "程序生成主题 #81：主色 #2fad28，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f2",
+        "surface": "#ffffff",
+        "ink": "#172616",
+        "muted": "#5c705b",
+        "accent": "#2fad28",
+        "accent2": "#27674e",
+        "line": "#d5e1d4",
+        "chip": "#d8f3d7"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "pill",
+        "home": "card-grid-2",
+        "article": "wide-hero",
+        "spacing": "1.25"
+      },
+      "seed": "62b8b6542013"
+    },
+    {
+      "id": 82,
+      "slug": "ai82",
+      "name": "杏白封面·82",
+      "one_liner": "程序生成主题 #82：主色 #28ad73，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f5",
+        "surface": "#ffffff",
+        "ink": "#16261f",
+        "muted": "#5b7067",
+        "accent": "#28ad73",
+        "accent2": "#275867",
+        "line": "#d4e1dc",
+        "chip": "#d7f3e7"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "terminal-list",
+        "article": "two-col-toc",
+        "spacing": "1.35"
+      },
+      "seed": "eb611041a195"
+    },
+    {
+      "id": 83,
+      "slug": "ai83",
+      "name": "湖绿摘录·83",
+      "one_liner": "程序生成主题 #83：主色 #2895ad，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f6f7",
+        "surface": "#ffffff",
+        "ink": "#162326",
+        "muted": "#5b6c70",
+        "accent": "#2895ad",
+        "accent2": "#273067",
+        "line": "#d4dfe1",
+        "chip": "#d7eef3"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "poster-timeline",
+        "article": "poster-lede",
+        "spacing": "1.45"
+      },
+      "seed": "1fbb71cd0f42"
+    },
+    {
+      "id": 84,
+      "slug": "ai84",
+      "name": "赭石脚注·84",
+      "one_liner": "程序生成主题 #84：主色 #2843ad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#121520",
+        "surface": "#1b1e2b",
+        "ink": "#e8e9ec",
+        "muted": "#a9acbb",
+        "accent": "#2843ad",
+        "accent2": "#452767",
+        "line": "#2e3242",
+        "chip": "#20253b"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "soft-tabs",
+        "home": "sticky-notes",
+        "article": "lab-notes",
+        "spacing": "1.55"
+      },
+      "seed": "32c001414530"
+    },
+    {
+      "id": 85,
+      "slug": "ai85",
+      "name": "霁雪页眉·85",
+      "one_liner": "程序生成主题 #85：主色 #6028ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f2f7",
+        "surface": "#ffffff",
+        "ink": "#1d1626",
+        "muted": "#645b70",
+        "accent": "#6028ad",
+        "accent2": "#672762",
+        "line": "#dad4e1",
+        "chip": "#e3d7f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "dot",
+        "home": "masonry",
+        "article": "quote-rail",
+        "spacing": "1.15"
+      },
+      "seed": "8629650bff3f"
+    },
+    {
+      "id": 86,
+      "slug": "ai86",
+      "name": "靛蓝脚线·86",
+      "one_liner": "程序生成主题 #86：主色 #ad28a9，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f6",
+        "surface": "#ffffff",
+        "ink": "#261625",
+        "muted": "#705b6f",
+        "accent": "#ad28a9",
+        "accent2": "#67273a",
+        "line": "#e1d4e1",
+        "chip": "#f3d7f2"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "rail-aside",
+        "article": "image-bleed",
+        "spacing": "1.25"
+      },
+      "seed": "90535f4e478c"
+    },
+    {
+      "id": 87,
+      "slug": "ai87",
+      "name": "柠黄提示·87",
+      "one_liner": "程序生成主题 #87：主色 #ad2857，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f4",
+        "surface": "#ffffff",
+        "ink": "#26161c",
+        "muted": "#705b62",
+        "accent": "#ad2857",
+        "accent2": "#673b27",
+        "line": "#e1d4d9",
+        "chip": "#f3d7e1"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "compact",
+        "home": "dense-digest",
+        "article": "compact-meta",
+        "spacing": "1.35"
+      },
+      "seed": "1a2f7438077a"
+    },
+    {
+      "id": 88,
+      "slug": "ai88",
+      "name": "青瓷段落·88",
+      "one_liner": "程序生成主题 #88：主色 #ad4c28，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f3f2",
+        "surface": "#ffffff",
+        "ink": "#261b16",
+        "muted": "#70615b",
+        "accent": "#ad4c28",
+        "accent2": "#676327",
+        "line": "#e1d8d4",
+        "chip": "#f3ded7"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "top-underline",
+        "home": "magazine-spread",
+        "article": "serif-dropcap",
+        "spacing": "1.45"
+      },
+      "seed": "e02f1c7d60bf"
+    },
+    {
+      "id": 89,
+      "slug": "ai89",
+      "name": "栗壳标题·89",
+      "one_liner": "程序生成主题 #89：主色 #ad9e28，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f6f2",
+        "surface": "#ffffff",
+        "ink": "#262416",
+        "muted": "#706d5b",
+        "accent": "#ad9e28",
+        "accent2": "#446727",
+        "line": "#e1e0d4",
+        "chip": "#f3f0d7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "checklist",
+        "article": "wide-hero",
+        "spacing": "1.55"
+      },
+      "seed": "720efdde20e9"
+    },
+    {
+      "id": 90,
+      "slug": "ai90",
+      "name": "雾紫引用·90",
+      "one_liner": "程序生成主题 #90：主色 #6bad28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f7f2",
+        "surface": "#ffffff",
+        "ink": "#1e2616",
+        "muted": "#66705b",
+        "accent": "#6bad28",
+        "accent2": "#276731",
+        "line": "#dbe1d4",
+        "chip": "#e5f3d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "sidebar",
+        "home": "stacked-feature",
+        "article": "two-col-toc",
+        "spacing": "1.15"
+      },
+      "seed": "be8a3ca215c8"
+    },
+    {
+      "id": 91,
+      "slug": "ai91",
+      "name": "灰蓝时间轴·91",
+      "one_liner": "程序生成主题 #91：主色 #28ad38，布局 card-grid-2",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#122014",
+        "surface": "#1b2b1d",
+        "ink": "#e8ece9",
+        "muted": "#a9bbab",
+        "accent": "#28ad38",
+        "accent2": "#276759",
+        "line": "#2e4230",
+        "chip": "#203b23"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "none",
+        "nav": "brutal",
+        "home": "card-grid-2",
+        "article": "poster-lede",
+        "spacing": "1.25"
+      },
+      "seed": "95b1ceeba21a"
+    },
+    {
+      "id": 92,
+      "slug": "ai92",
+      "name": "珊瑚卡片·92",
+      "one_liner": "程序生成主题 #92：主色 #28ad8a，布局 terminal-list",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f7f5",
+        "surface": "#ffffff",
+        "ink": "#162622",
+        "muted": "#5b706a",
+        "accent": "#28ad8a",
+        "accent2": "#274d67",
+        "line": "#d4e1de",
+        "chip": "#d7f3ec"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "terminal-list",
+        "article": "lab-notes",
+        "spacing": "1.35"
+      },
+      "seed": "2c2a6f9f8184"
+    },
+    {
+      "id": 93,
+      "slug": "ai93",
+      "name": "松烟目录·93",
+      "one_liner": "程序生成主题 #93：主色 #287fad，布局 poster-timeline",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f5f7",
+        "surface": "#ffffff",
+        "ink": "#162026",
+        "muted": "#5b6970",
+        "accent": "#287fad",
+        "accent2": "#282767",
+        "line": "#d4dde1",
+        "chip": "#d7e9f3"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "dot",
+        "home": "poster-timeline",
+        "article": "quote-rail",
+        "spacing": "1.45"
+      },
+      "seed": "bdba5010a685"
+    },
+    {
+      "id": 94,
+      "slug": "ai94",
+      "name": "奶油正文·94",
+      "one_liner": "程序生成主题 #94：主色 #282dad，布局 sticky-notes",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f2f2f7",
+        "surface": "#ffffff",
+        "ink": "#161726",
+        "muted": "#5b5c70",
+        "accent": "#282dad",
+        "accent2": "#4f2767",
+        "line": "#d4d5e1",
+        "chip": "#d7d8f3"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "none",
+        "nav": "split",
+        "home": "sticky-notes",
+        "article": "image-bleed",
+        "spacing": "1.55"
+      },
+      "seed": "1ada18431d4a"
+    },
+    {
+      "id": 95,
+      "slug": "ai95",
+      "name": "靛青角标·95",
+      "one_liner": "程序生成主题 #95：主色 #7628ad，布局 masonry",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f5f2f7",
+        "surface": "#ffffff",
+        "ink": "#1f1626",
+        "muted": "#675b70",
+        "accent": "#7628ad",
+        "accent2": "#672757",
+        "line": "#dcd4e1",
+        "chip": "#e7d7f3"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "compact",
+        "home": "masonry",
+        "article": "compact-meta",
+        "spacing": "1.15"
+      },
+      "seed": "343e50463f5c"
+    },
+    {
+      "id": 96,
+      "slug": "ai96",
+      "name": "苔石侧注·96",
+      "one_liner": "程序生成主题 #96：主色 #ad2892，布局 rail-aside",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f6",
+        "surface": "#ffffff",
+        "ink": "#261623",
+        "muted": "#705b6c",
+        "accent": "#ad2892",
+        "accent2": "#67272f",
+        "line": "#e1d4df",
+        "chip": "#f3d7ed"
+      },
+      "layout": {
+        "maxWidth": "860px",
+        "radius": "6px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "top-underline",
+        "home": "rail-aside",
+        "article": "serif-dropcap",
+        "spacing": "1.25"
+      },
+      "seed": "57beb430a8e0"
+    },
+    {
+      "id": 97,
+      "slug": "ai97",
+      "name": "霞光刊头·97",
+      "one_liner": "程序生成主题 #97：主色 #ad2841，布局 dense-digest",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f7f2f3",
+        "surface": "#ffffff",
+        "ink": "#261619",
+        "muted": "#705b5f",
+        "accent": "#ad2841",
+        "accent2": "#674627",
+        "line": "#e1d4d7",
+        "chip": "#f3d7dc"
+      },
+      "layout": {
+        "maxWidth": "960px",
+        "radius": "12px",
+        "cardShadow": "none",
+        "nav": "pill",
+        "home": "dense-digest",
+        "article": "wide-hero",
+        "spacing": "1.35"
+      },
+      "seed": "c26fd7ea16ec"
+    },
+    {
+      "id": 98,
+      "slug": "ai98",
+      "name": "铅字排印·98",
+      "one_liner": "程序生成主题 #98：主色 #ad6228，布局 magazine-spread",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#201812",
+        "surface": "#2b221b",
+        "ink": "#eceae8",
+        "muted": "#bbb1a9",
+        "accent": "#ad6228",
+        "accent2": "#616727",
+        "line": "#42362e",
+        "chip": "#3b2c20"
+      },
+      "layout": {
+        "maxWidth": "1080px",
+        "radius": "18px",
+        "cardShadow": "none",
+        "nav": "sidebar",
+        "home": "magazine-spread",
+        "article": "two-col-toc",
+        "spacing": "1.45"
+      },
+      "seed": "6d6f11b4d7ae"
+    },
+    {
+      "id": 99,
+      "slug": "ai99",
+      "name": "冰蓝面板·99",
+      "one_liner": "程序生成主题 #99：主色 #a6ad28，布局 checklist",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f6f7f2",
+        "surface": "#ffffff",
+        "ink": "#252616",
+        "muted": "#6f705b",
+        "accent": "#a6ad28",
+        "accent2": "#396727",
+        "line": "#e1e1d4",
+        "chip": "#f2f3d7"
+      },
+      "layout": {
+        "maxWidth": "1120px",
+        "radius": "24px",
+        "cardShadow": "0 8px 24px rgba(0,0,0,.06)",
+        "nav": "brutal",
+        "home": "checklist",
+        "article": "poster-lede",
+        "spacing": "1.55"
+      },
+      "seed": "a7d2d0317fe1"
+    },
+    {
+      "id": 100,
+      "slug": "ai100",
+      "name": "琥珀页签·100",
+      "one_liner": "程序生成主题 #100：主色 #54ad28，布局 stacked-feature",
+      "generated": true,
+      "fonts": {
+        "display": "\"Noto Serif SC\", \"Songti SC\", serif",
+        "body": "\"Noto Sans SC\", \"PingFang SC\", sans-serif",
+        "mono": "ui-monospace, monospace"
+      },
+      "colors": {
+        "bg": "#f4f7f2",
+        "surface": "#ffffff",
+        "ink": "#1c2616",
+        "muted": "#62705b",
+        "accent": "#54ad28",
+        "accent2": "#27673c",
+        "line": "#d9e1d4",
+        "chip": "#e0f3d7"
+      },
+      "layout": {
+        "maxWidth": "720px",
+        "radius": "0",
+        "cardShadow": "none",
+        "nav": "soft-tabs",
+        "home": "stacked-feature",
+        "article": "lab-notes",
+        "spacing": "1.15"
+      },
+      "seed": "357c7c725824"
+    }
+  ]
+}
