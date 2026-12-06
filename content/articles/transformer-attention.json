@@ -1,0 +1,37 @@
+{
+  "id": "transformer-attention-2026-12-07",
+  "slug": "transformer-attention",
+  "title": "Transformer 自注意力：每个词如何“看见”其他词",
+  "date": "2026-12-07",
+  "summary": "用查询、键、值三组向量解释自注意力，说明 Transformer 为何比循环网络更易并行训练。",
+  "tags": [
+    "Transformer",
+    "注意力",
+    "大模型基础"
+  ],
+  "image": {
+    "file": "images/web/british-library-web.jpg",
+    "alt": "大英图书馆国王藏书塔内景",
+    "caption": "配图为大英图书馆国王藏书塔。图中书籍与本文讨论的语言建模仅作氛围关联，并非 Transformer 结构图。来源：Wikimedia Commons / Diliff，许可 CC BY-SA 3.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:View_of_the_Kings_Library,_British_Library.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Diliff"
+  },
+  "sources": [
+    {
+      "label": "Vaswani et al., Attention Is All You Need (arXiv:1706.03762)",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "label": "Wikipedia: Transformer (deep learning)",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+    }
+  ],
+  "body": [
+    "2017 年，Google 研究团队在论文《Attention Is All You Need》中提出 Transformer：一种不再依赖循环或卷积、只靠注意力机制组织序列关系的神经网络结构。今天常见的大型语言模型，其核心层叠大多由此演化而来。",
+    "在进入注意力之前，文本会先被切成 token（词或子词），再映射成向量。因为自注意力本身对词序是置换等变的，模型还要加上位置编码，才能区分“猫吃鱼”和“鱼吃猫”。",
+    "自注意力为每个位置学习三组投影：查询（Query，我在找什么）、键（Key，我能提供什么标签）、值（Value，被选中时要传递的信息）。把查询与各位置的键做点积，再除以键维度的平方根，经 softmax 得到权重，最后对值做加权平均。论文把这一步写作 Attention(Q, K, V) = softmax(QKᵀ / √d_k) V。",
+    "“多头”意味着并行运行多组不同的 Q/K/V 投影，再拼接投影回模型维度，让不同头可以捕捉语法、指代或长距离依赖等不同关系。相对循环网络逐词推进，注意力可在训练时对整段序列并行计算，这是其能扩展到更大模型的重要原因之一。",
+    "需要记住的限制：标准自注意力的计算与内存大致随序列长度平方增长；解码器还常用因果掩码，禁止当前位置看见未来 token。理解 Q/K/V 与掩码，也就摸到了当代语言模型的骨架。"
+  ]
+}
