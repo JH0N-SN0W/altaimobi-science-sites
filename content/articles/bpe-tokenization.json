@@ -1,0 +1,37 @@
+{
+  "id": "bpe-tokenization-2026-12-07",
+  "slug": "bpe-tokenization",
+  "title": "字节对编码（BPE）：语言模型如何把句子切成 token",
+  "date": "2026-12-07",
+  "summary": "从 Gage 的压缩算法到神经机器翻译中的子词词表，解释“反复合并高频相邻符号”的分词思路。",
+  "tags": [
+    "BPE",
+    "分词",
+    "语言模型"
+  ],
+  "image": {
+    "file": "images/web/metal-movable-type-web.jpg",
+    "alt": "活字盘中的金属铅字",
+    "caption": "活字盘中的金属铅字，用来类比“把文本拆成可再组合的单元”；并非 BPE 算法示意图。来源：Willi Heidelbach via Wikimedia Commons，许可 CC BY 2.5。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
+    "license": "CC BY 2.5",
+    "credit": "Willi Heidelbach"
+  },
+  "sources": [
+    {
+      "label": "Sennrich, Haddow & Birch, Neural Machine Translation of Rare Words with Subword Units (arXiv:1508.07909)",
+      "url": "https://arxiv.org/abs/1508.07909"
+    },
+    {
+      "label": "Wikipedia: Byte-pair encoding",
+      "url": "https://en.wikipedia.org/wiki/Byte-pair_encoding"
+    }
+  ],
+  "body": [
+    "在把文字送进神经网络之前，需要先切成模型认识的单元，称为 token，再映射成编号。若词表只收完整单词，罕见词或新词容易变成“未登录词”；若只按单字或单字节切，序列又会过长。子词（subword）方法介于两者之间。",
+    "字节对编码（byte-pair encoding，BPE）最初由 Philip Gage 在 1994 年作为数据压缩算法提出：反复找出当前文本里出现最频繁的相邻字节对，用一个尚未使用的新符号去替换它们，并记下替换表以便解压。2015–2016 年，Rico Sennrich、Barry Haddow 与 Alexandra Birch 把一种稍作修改的 BPE 引入神经机器翻译，用来把稀有词拆成更常见的子词单元（论文《Neural Machine Translation of Rare Words with Subword Units》，arXiv:1508.07909）。",
+    "用于语言模型时，算法通常先把语料看成字符或字节构成的初始符号，然后不断把最频繁的相邻符号对合并成一个新 token，直到词表达到预设大小。这样，常见词往往成为独立 token，罕见词则可拆成若干子词；只要保留了基础字符（或字节），原则上就能拼出训练时没见过的词。字节级 BPE 更是从原始字节起步，从而覆盖各种文字与符号，而不必为每套文字单独准备字母表。",
+    "需要注意：分词不是对语言学“词”的唯一正确划分，而是一种服务于统计模型的编码。同一句话用不同词表会得到不同的 token 序列，也会影响上下文长度的计算方式。BPE 的目标通常不是把文本压到最短，而是得到一个大小可控、对训练友好的离散单元集合。",
+    "看懂“从字符出发、按频率合并、形成固定词表”，就更容易理解今日大型语言模型输入端的第一步：它们读到的不是整句汉字或英文单词本身，而是被这张词表切出来的一串编号。"
+  ]
+}

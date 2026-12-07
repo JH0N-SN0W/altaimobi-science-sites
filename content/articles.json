@@ -1,5 +1,381 @@
 [
   {
+    "id": "gps-relativity-clocks-2026-12-08",
+    "slug": "gps-relativity-clocks",
+    "title": "GPS 为什么要修正相对论：卫星钟每天快约 38 微秒",
+    "date": "2026-12-08",
+    "summary": "狭义相对论让高速运动的卫星钟变慢，广义相对论让更高处的钟变快；两者合计使 GPS 卫星钟相对地面每天快约 38.6 微秒。",
+    "tags": [
+      "GPS",
+      "相对论",
+      "原子钟"
+    ],
+    "image": {
+      "file": "images/web/gps-iir-satellite-web.jpg",
+      "alt": "GPS-IIR 卫星在地球上空的艺术想象图",
+      "caption": "GPS-IIR 卫星在轨的艺术想象图，用来说明导航卫星及其星载时钟所处的轨道环境，并非相对论公式示意图。来源：美国国家天基定位、导航与授时执行委员会（US National Executive Committee for Space-Based Positioning, Navigation and Timing），经 Wikimedia Commons 提供，公有领域。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:GPS-IIR_(cropped).jpg",
+      "license": "Public domain",
+      "credit": "US National Executive Committee for Space-Based Positioning, Navigation and Timing"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Error analysis for the Global Positioning System（Relativity 一节）",
+        "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+      },
+      {
+        "label": "Ashby, Relativity and the Global Positioning System, Physics Today",
+        "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system"
+      }
+    ],
+    "body": [
+      "全球定位系统（GPS）靠卫星发出的无线电信号来定时。接收机比较多颗卫星信号的到达时间，再结合卫星位置，解算出自己的位置与钟差。因此，卫星上的原子钟必须足够准：时间上的微小偏差会变成距离误差，因为无线电波在一微秒里大约传播 300 米。",
+      "相对论会让卫星钟与地面钟的走时不同。狭义相对论指出，相对运动的钟会变慢：在 GPS 卫星的轨道速度下，这一效应使卫星钟相对地面大约每天慢 7.2 微秒。广义相对论则指出，引力势较高（离地球更远）处的钟走得更快：在卫星高度上，这一效应使卫星钟大约每天快 45.8 微秒。两者相加，卫星钟相对地面钟大约每天快 38.6 微秒。若不加修正，位置误差可按每天约 11.4 公里的量级累积。",
+      "工程上的一种补偿，是在发射前把星载频率标准调低一点。公开资料给出的数值是：把原本 10.23 MHz 的频率改为 10.22999999543 MHz，使卫星钟在轨道上与地面所采用的目标频率对齐。卫星轨道若是椭圆而不是正圆，相对论效应还会随高度变化，需要在导航解算中继续处理。",
+      "所以，定位能够稳定，并不只是“天上有几颗卫星”，还依赖对狭义与广义相对论效应的定量修正。抓住“运动使钟变慢、离地更远使钟变快、净效应是卫星钟偏快”，也就抓住了 GPS 与相对论之间最常被提到的那一层关系。"
+    ]
+  },
+  {
+    "id": "lithium-ion-intercalation-2026-12-08",
+    "slug": "lithium-ion-intercalation",
+    "title": "锂离子电池如何储能：锂离子在电极之间来回嵌入",
+    "date": "2026-12-08",
+    "summary": "从嵌入反应说明锂离子电池为何可充电，并回顾 Whittingham、Goodenough 与 Yoshino 各自推进的关键步骤。",
+    "tags": [
+      "锂离子电池",
+      "电化学",
+      "储能"
+    ],
+    "image": {
+      "file": "images/web/lithium-ion-pouch-web.jpg",
+      "alt": "一块带导线的软包电池，外壳印有 3.7V 2000mAh",
+      "caption": "软包电池外观，外壳印有 PKCELL LP803860、3.7V、2000mAh。维基共享资源将该文件描述为锂离子电池；外壳上的“LP”常见于锂聚合物软包的型号写法，锂聚合物电池通常仍属锂离子体系的一种封装。此图只展示外观，不能单独说明内部的嵌入机制。来源：Wikimedia Commons / Harisjhon，许可 CC0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lithium_ion_battery.jpg",
+      "license": "CC0",
+      "credit": "Harisjhon"
+    },
+    "sources": [
+      {
+        "label": "Nobel Prize in Chemistry 2019 press release",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/"
+      },
+      {
+        "label": "Wikipedia: Lithium-ion battery",
+        "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+      }
+    ],
+    "body": [
+      "锂离子电池是一种可充电电池，依靠锂离子在能够导电的固体电极材料中可逆地嵌入与脱出，来储存和释放能量。充电与放电时，锂离子在负极与正极之间迁移，外电路则有电子流动，形成电流。与许多其他可充电电池相比，它通常具有较高的比能量和能量密度。",
+      "2019 年诺贝尔化学奖授予 John B. Goodenough、M. Stanley Whittingham 与 Akira Yoshino，表彰他们“for the development of lithium-ion batteries”。诺贝尔奖新闻稿回顾：1970 年代石油危机期间，Whittingham 用二硫化钛做出一种正极，这种材料在分子层面上有空隙，可以容纳（嵌入）锂离子。当时的负极部分使用金属锂，电池电压略高于 2 伏，但金属锂很活泼，电池过于易爆，难以实用。",
+      "Goodenough 预计，若用金属氧化物代替金属硫化物做正极，电位可以更高。1980 年，他证明嵌入了锂离子的钴氧化物可以产生高达约 4 伏的电压。在这一正极基础上，Yoshino 于 1985 年做出第一个具备商业可行性的锂离子电池：负极不再使用活泼的金属锂，而改用石油焦这种碳材料，它同样可以嵌入锂离子。新闻稿写道，锂离子电池的优点在于，它并不依赖会破坏电极的化学反应，而是依靠锂离子在正负极之间往返。这类电池于 1991 年进入市场。",
+      "可以把工作过程想成：锂离子像可以反复进出的“住客”，在两种宿主材料之间迁移；电子则走外电路。实际电芯还有电解液、隔膜和封装，安全与寿命也取决于这些部分以及充放电条件。看懂“嵌入而不是把电极消耗掉”，就抓住了锂离子电池能够反复充电的基本图像。"
+    ]
+  },
+  {
+    "id": "convolutional-neural-network-2026-12-08",
+    "slug": "convolutional-neural-network",
+    "title": "卷积神经网络：用共享的小窗口扫描图像",
+    "date": "2026-12-08",
+    "summary": "解释卷积核、局部连接与权值共享如何减少参数，以及 LeNet 一类早期卷积网络在手写数字识别中的角色。",
+    "tags": [
+      "卷积神经网络",
+      "计算机视觉",
+      "深度学习"
+    ],
+    "image": {
+      "file": "images/web/typical-cnn-web.jpg",
+      "alt": "典型卷积神经网络结构图：输入、卷积、子采样与全连接输出",
+      "caption": "典型卷积神经网络结构示意图，标出输入、卷积（Convolutions）、子采样（Subsampling）和全连接输出。来源：Wikimedia Commons / Aphex34，许可 CC BY-SA 4.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Typical_cnn.png",
+      "license": "CC BY-SA 4.0",
+      "credit": "Aphex34"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Convolutional neural network",
+        "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network"
+      },
+      {
+        "label": "LeCun et al., Gradient-based learning applied to document recognition, Proceedings of the IEEE (1998)",
+        "url": "https://doi.org/10.1109/5.726791"
+      }
+    ],
+    "body": [
+      "卷积神经网络（convolutional neural network，CNN）是一类前馈神经网络，通过优化滤波器（也叫卷积核）来学习特征。它可以处理图像、文本和音频等多种数据，长期是深度学习计算机视觉与图像处理中的常用结构；近年在部分任务上，也被 Transformer 等新结构取代。",
+      "与一层中每个神经元都连到下一层全部单元的全连接网络不同，卷积层让每个输出位置只看输入上的一个局部窗口，并且在整张图上重复使用同一组权重，这称为权值共享。维基百科用一个对照说明参数量的差别：对 100×100 像素的图像，全连接层里每个神经元可能需要 10,000 个权重；若改用 5×5 的卷积核，一层卷积处理这些小块时只需 25 个权重。局部连接加上共享权重，使网络更容易学到可以平移的局部模式，例如边缘或纹理。",
+      "卷积之后常常接子采样或池化，降低特征图的空间尺寸，让更高的层看到更大的上下文。多层堆叠之后，较低层偏向局部细节，较高层把它们组合成更抽象的特征，最后再接到全连接层做分类。附图把这一流程画成：输入图像、卷积、子采样、再卷积、再子采样，以及全连接输出。",
+      "历史上，Yann LeCun 等人在 20 世纪 80 年代末到 90 年代于贝尔实验室发展了用于识别手写数字的卷积网络，后来称为 LeNet 系列。1998 年的论文《Gradient-based learning applied to document recognition》系统总结了这类用梯度学习做文档识别的方法。今天的视觉模型已有许多变体，但“局部窗口、共享权重、逐层组合特征”仍是理解 CNN 的核心。"
+    ]
+  },
+  {
+    "id": "optical-fiber-total-internal-reflection-2026-12-08",
+    "slug": "optical-fiber-total-internal-reflection",
+    "title": "光纤如何导光：纤芯与包层之间的全反射",
+    "date": "2026-12-08",
+    "summary": "用纤芯折射率高于包层、光线在界面发生全反射，解释光纤为何能把光限制在细丝中向前传播，并提到高锟 1966 年的低损耗计算。",
+    "tags": [
+      "光纤",
+      "全反射",
+      "光通信"
+    ],
+    "image": {
+      "file": "images/web/total-internal-reflection-web.jpg",
+      "alt": "光线在透明半圆形介质中发生全反射的实验照片",
+      "caption": "光线在透明介质界面发生全反射的实验照片，用来帮助理解“光在界面被折回”，并不是一根通信光纤的剖面图。来源：Wikimedia Commons / Friedrich Graf，许可 CC BY-SA 3.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Total_internal_reflection.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "Friedrich Graf"
+    },
+    "sources": [
+      {
+        "label": "The Nobel Prize in Physics 2009 press release",
+        "url": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+      },
+      {
+        "label": "Wikipedia: Optical fiber",
+        "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+      }
+    ],
+    "body": [
+      "光纤是可以导光的细玻璃丝或塑料丝。用于通信时，它把光信号从一端传到另一端。与电缆相比，光纤的信号损耗可以更低，并且不受电磁干扰。典型结构是折射率较高的纤芯，外包一层折射率较低的包层。当光从纤芯射向界面的入射角足够大时，会发生全反射，光被限制在纤芯里向前传播，光纤因此像一根波导。",
+      "能支持多种传播路径（模式）的光纤叫多模光纤，只支持一种模式的叫单模光纤。多模光纤的纤芯通常更粗，常用于较短距离的链路；单模光纤更适合长距离通信。",
+      "通信光纤要传得远，还取决于玻璃的纯度与损耗。2009 年诺贝尔物理学奖将一半授予 Charles K. Kao（高锟），表彰“for groundbreaking achievements concerning the transmission of light in fibers for optical communication”。新闻稿写道：1966 年，高锟通过计算指出，若使用极纯的玻璃光纤，光信号可以传输超过 100 公里，而 20 世纪 60 年代已有的光纤只能传到约 20 米。第一根超纯光纤在四年后的 1970 年制成。",
+      "对读者而言，可以分成两层来记：几何上，全反射把光留在纤芯里；材料上，玻璃越纯、损耗越低，信号才能走得越远。附图是透明块中的全反射实验，帮助建立前一层直觉，并不展示通信光缆的内部结构。"
+    ]
+  },
+  {
+    "id": "transistor-switch-amplifier-2026-12-08",
+    "slug": "transistor-switch-amplifier",
+    "title": "晶体管：用一个端子控制另外两个端子之间的电流",
+    "date": "2026-12-08",
+    "summary": "说明晶体管如何放大或开关电信号，以及 1947 年贝尔实验室的点接触晶体管与 1956 年诺贝尔物理学奖。",
+    "tags": [
+      "晶体管",
+      "半导体",
+      "电子学"
+    ],
+    "image": {
+      "file": "images/web/transistor-bell-labs-1948-web.jpg",
+      "alt": "1948 年贝尔实验室宣传照片中的 Bardeen、Shockley 与 Brattain",
+      "caption": "1948 年贝尔实验室宣传照片。维基共享资源说明，从左到右为 John Bardeen、William Shockley 与 Walter Brattain，摄于晶体管公开发布（1948 年 6 月 30 日）前后。来源：AT&T / 摄影者 Jack St.，经 Wikimedia Commons 提供，公有领域。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bardeen_Shockley_Brattain_1948.JPG",
+      "license": "Public domain",
+      "credit": "AT&T; photographer Jack St."
+    },
+    "sources": [
+      {
+        "label": "Nobel Prize in Physics 1956 summary",
+        "url": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+      },
+      {
+        "label": "Wikipedia: History of the transistor",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_transistor"
+      },
+      {
+        "label": "Wikipedia: Transistor",
+        "url": "https://en.wikipedia.org/wiki/Transistor"
+      }
+    ],
+    "body": [
+      "晶体管是一种半导体器件，用来放大或开关电信号与功率，是现代电子学的基本构件。常见晶体管至少有三个端子：加在其中一对端子上的电压或电流，可以控制另一对端子之间的电流。因为被控制的输出功率可以大于控制用的输入功率，晶体管能够放大信号。大量微型晶体管也被做进集成电路里。",
+      "1947 年 12 月 23 日，贝尔实验室在新泽西州默里山成功演示了第一只点接触晶体管。贝尔实验室是美国电话电报公司（AT&T）的研究机构。1956 年诺贝尔物理学奖共同授予 William Bradford Shockley、John Bardeen 与 Walter Houser Brattain，表彰“their researches on semiconductors and their discovery of the transistor effect”。",
+      "晶体管大致分为双极结型晶体管（BJT）和场效应晶体管（FET）。场效应的概念早在 1925 年就由 Julius Edgar Lilienfeld 申请了专利，但当时无法做成可工作的器件。后来出现的金属氧化物半导体场效应晶体管（MOSFET），成为处理器和存储器中使用极广的器件。",
+      "理解晶体管，可以先抓住“第三个端子控制另外两个端子之间的电流”：在模拟电路里，这可以做成放大；在数字电路里，这可以做成开关。真空管也能放大，但体积大、功耗高。晶体管使电子设备走向小型化，并支撑了后来的大规模集成电路。"
+    ]
+  },
+  {
+    "id": "alphafold-protein-structure-2026-12-07",
+    "slug": "alphafold-protein-structure",
+    "title": "AlphaFold 如何预测蛋白质的三维结构",
+    "date": "2026-12-07",
+    "summary": "从氨基酸序列到三维折叠：说明结构预测为何困难，以及 AlphaFold 2 在 CASP 评估与公开论文中取得的进展。",
+    "tags": [
+      "AlphaFold",
+      "蛋白质结构",
+      "结构生物学"
+    ],
+    "image": {
+      "file": "images/web/myoglobin-web.jpg",
+      "alt": "肌红蛋白三维丝带结构示意图",
+      "caption": "肌红蛋白的三维丝带示意图（依据蛋白质数据库 PDB 条目 1MBO 绘制），用来说明蛋白质折叠后的空间形状；并非 AlphaFold 对该蛋白的预测截图。来源：Wikimedia Commons / AzaToth（基于 PDB 1MBO），许可为公有领域。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Myoglobin.png",
+      "license": "Public domain",
+      "credit": "AzaToth (based on PDB 1MBO)"
+    },
+    "sources": [
+      {
+        "label": "Jumper et al., Highly accurate protein structure prediction with AlphaFold, Nature 596, 583–589 (2021)",
+        "url": "https://doi.org/10.1038/s41586-021-03819-2"
+      },
+      {
+        "label": "Nobel Prize in Chemistry 2024 press release",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+      },
+      {
+        "label": "Wikipedia: AlphaFold",
+        "url": "https://en.wikipedia.org/wiki/AlphaFold"
+      }
+    ],
+    "body": [
+      "蛋白质由氨基酸链组成。链在细胞内会折叠成特定的三维形状，而这形状与它能结合哪些分子、发挥何种功能密切相关。用实验测定结构——例如 X 射线晶体学、冷冻电镜或核磁共振——往往昂贵且耗时，因此科学家长期希望仅凭氨基酸序列就能较准确地推算出三维结构。",
+      "2021 年 7 月 15 日，DeepMind 团队在《自然》发表论文《Highly accurate protein structure prediction with AlphaFold》（Jumper 等人），介绍 AlphaFold 2：一套用深度学习从序列等信息预测蛋白质结构的方法，并同期公开了软件与可检索的结构数据库。该工作建立在蛋白质结构预测关键评估（CASP）等公开基准之上：AlphaFold 2 在 2020 年的 CASP14 中表现显著高于此前参赛方法，被广泛视为该领域的转折点。",
+      "需要分清的是：实验测定仍是校验与许多应用的金标准；预测模型给出的是计算估计，精度会随蛋白而变化，也不能自动回答“它为什么这样折叠”的全部物理机制。公开数据库降低了获取结构模型的门槛，但使用时仍应查看模型的置信度指标，并在关键结论上与实验或文献对照。",
+      "2024 年诺贝尔化学奖将一半授予 Demis Hassabis 与 John Jumper，表彰其在蛋白质结构预测上的贡献；另一半授予 David Baker，表彰计算蛋白质设计。把序列、结构和功能联系起来，仍是生物学与药物研究中的基础课题；AlphaFold 提供的是更强的预测工具，而不是实验结构生物学的替代品。",
+      "理解“序列—折叠—功能”这条线索，有助于判断后续模型（包括针对复合物或配体相互作用的改进）到底改进了什么：它们仍然是在学习数据中的统计规律，用可评估的精度去逼近实验结构。"
+    ]
+  },
+  {
+    "id": "crispr-cas9-editing-2026-12-07",
+    "slug": "crispr-cas9-editing",
+    "title": "CRISPR-Cas9 如何“剪切”DNA：向导 RNA 与基因编辑",
+    "date": "2026-12-07",
+    "summary": "用细菌的免疫机制解释 Cas9 如何按向导 RNA 定位并切断双链 DNA，以及细胞随后如何修复。",
+    "tags": [
+      "CRISPR",
+      "基因编辑",
+      "Cas9"
+    ],
+    "image": {
+      "file": "images/web/crispr-cas9-nih-web.jpg",
+      "alt": "NIH 绘制的 CRISPR-Cas9 在 DNA 上定位切割示意图",
+      "caption": "美国国家人类基因组研究所（NHGRI / NIH）绘制的 CRISPR-Cas9 示意图，展示在 DNA 链上定位并切割的概念。来源：Ernesto del Aguila III, National Human Genome Research Institute, NIH，经 Wikimedia Commons 提供，属美国联邦政府作品，公有领域。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_(41124064215).jpg",
+      "license": "Public domain",
+      "credit": "Ernesto del Aguila III, National Human Genome Research Institute, NIH"
+    },
+    "sources": [
+      {
+        "label": "Jinek et al., A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity, Science (2012)",
+        "url": "https://www.science.org/doi/10.1126/science.1225829"
+      },
+      {
+        "label": "Nobel Prize in Chemistry 2020 press release",
+        "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+      },
+      {
+        "label": "Wikipedia: CRISPR gene editing",
+        "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+      }
+    ],
+    "body": [
+      "CRISPR-Cas9 是一种基因编辑技术，其名称来自细菌中“成簇的规律间隔短回文重复序列”（CRISPR）及其相关酶。简化后的系统主要依靠两部分：负责切开双链 DNA 的核酸酶 Cas9，以及一段可人工设计的向导 RNA（guide RNA）。向导 RNA 带有与目标 DNA 互补的序列，从而把 Cas9 带到基因组中预定的位置再实施切割。",
+      "2012 年，Jinek、Chylinski、Charpentier、Doudna 等人在《科学》发表论文，证明可以把来自细菌适应性免疫的双 RNA 引导机制改造成可编程的 DNA 内切酶。2020 年诺贝尔化学奖授予 Emmanuelle Charpentier 与 Jennifer Doudna，以表彰她们在开发这种基因组编辑方法上的贡献。",
+      "切断之后，细胞会启动修复。若走非同源末端连接（NHEJ）等途径，切口处常出现小段插入或缺失，可能破坏基因功能，常用于“敲除”；若提供一段与切口两侧相似的模板，则有可能借同源定向修复（HDR）把新序列写进去。这两种结果都不是自动精确改写：修复途径、细胞状态和设计都会影响产物。",
+      "这项技术使在多种生物中做定点改造比早期方法更便捷，也被用于基础研究、药物与农业等探索。同时必须记住限制：可能出现脱靶切割，即在并非预期的位点切开 DNA；人体生殖系（可遗传）编辑在伦理与监管上高度争议，不应与实验室或已批准的体细胞研究混为一谈。",
+      "把 CRISPR-Cas9 理解成“可编程的分子剪刀加细胞自己的修理工”，有助于看清后续改进——例如降低脱靶的 Cas 变体、或不同的递送方式——究竟改变了切割、修复还是进入细胞的步骤。"
+    ]
+  },
+  {
+    "id": "backpropagation-explained-2026-12-07",
+    "slug": "backpropagation-explained",
+    "title": "反向传播：神经网络怎样根据误差更新权重",
+    "date": "2026-12-07",
+    "summary": "用链式法则从输出层往回计算梯度，说明训练中“前向计算、反向传误差”的基本步骤。",
+    "tags": [
+      "反向传播",
+      "深度学习",
+      "梯度"
+    ],
+    "image": {
+      "file": "images/web/eniac-penn-web.jpg",
+      "alt": "宾夕法尼亚大学展出的 ENIAC 部分机柜",
+      "caption": "宾夕法尼亚大学摩尔工程学院展出的 ENIAC 部分机柜。配图用以对照早期电子计算机与今日依赖梯度训练的神经网络，并非反向传播的结构示意图。来源：Wikimedia Commons（由 en:User:TexasDex 上传），许可 CC BY-SA 3.0。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg",
+      "license": "CC BY-SA 3.0",
+      "credit": "TexasDex / University of Pennsylvania exhibit"
+    },
+    "sources": [
+      {
+        "label": "Rumelhart, Hinton & Williams, Learning representations by back-propagating errors, Nature 323, 533–536 (1986)",
+        "url": "https://www.nature.com/articles/323533a0"
+      },
+      {
+        "label": "Wikipedia: Backpropagation",
+        "url": "https://en.wikipedia.org/wiki/Backpropagation"
+      }
+    ],
+    "body": [
+      "训练神经网络，核心是调整大量权重，使模型在给定输入上的预测更接近目标。衡量差距的是损失函数（例如分类常用交叉熵，回归常用平方误差）。要知道每个权重应增大还是减小，需要计算损失对该权重的偏导数，也就是梯度。",
+      "反向传播（backpropagation）是一种高效计算这些梯度的方法：它把网络看成一层层函数复合，利用微积分中的链式法则，从输出层开始，把误差信号一层层传回输入侧，从而避免对每个权重单独重复展开整条链路。严格说来，这一术语指的是“如何算梯度”，而不是“算完之后如何改参数”；后者通常再配合随机梯度下降（SGD）或 Adam 等优化算法，沿梯度的反方向更新权重。",
+      "1986 年，David E. Rumelhart、Geoffrey E. Hinton 与 Ronald J. Williams 在《自然》发表《Learning representations by back-propagating errors》，展示了如何用反向传播为多层网络学习内部表示。这一思想与自动微分的反向模式有深刻联系，并且有更早的独立工作；该论文使它在联结主义研究中广为人知。今天的深度学习框架所做的自动求导，本质上仍在规模化地执行同一类计算。",
+      "实践中还有许多工程选择：激活函数从早期的 sigmoid 发展到更常见的 ReLU 等；初始化、正则化、批大小与学习率都会影响能否稳定下降。反向传播要求损失和激活函数可以高效求导数（或次梯度），但它并不保证一定找到全局最优，也仍然依赖于数据与目标函数的质量。",
+      "理解“前向算出预测、反向传回梯度、再用优化器改权重”，就抓住了当代大多数监督学习训练循环的骨架。后面的改进大多发生在网络结构、优化器和数据上，而不是抛弃这条主线。"
+    ]
+  },
+  {
+    "id": "euv-lithography-2026-12-07",
+    "slug": "euv-lithography",
+    "title": "极紫外光刻入门：为什么先进芯片要用 13.5 纳米的光",
+    "date": "2026-12-07",
+    "summary": "说明光刻如何把电路图案转到硅片上，以及极紫外（EUV）相对深紫外的关键差别。",
+    "tags": [
+      "EUV",
+      "光刻",
+      "半导体"
+    ],
+    "image": {
+      "file": "images/web/euv-llnl-tool-web.jpg",
+      "alt": "劳伦斯利弗莫尔国家实验室的早期极紫外光刻装置",
+      "caption": "劳伦斯利弗莫尔国家实验室（LLNL）用于研发的早期极紫外光刻（EUVL）装置，可在集成电路上沉积超薄膜。此为 1990 年代科研设备，并非今日晶圆厂中的量产扫描机。来源：Lawrence Livermore National Laboratory / 美国能源部，经 Wikimedia Commons 提供，属美国联邦政府作品，公有领域。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg",
+      "license": "Public domain",
+      "credit": "Lawrence Livermore National Laboratory / U.S. Department of Energy"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Extreme ultraviolet lithography",
+        "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+      },
+      {
+        "label": "Wikimedia Commons: Extreme ultraviolet lithography tool (LLNL / U.S. DOE)",
+        "url": "https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg"
+      }
+    ],
+    "body": [
+      "制造集成电路时，需要把设计好的电路图案反复转移到硅片上的光刻胶中，这一步叫光刻（photolithography）。可用的光学分辨率大致随波长缩短而提高，因此半导体制程曾从可见光、汞灯紫外，发展到深紫外的准分子激光，例如 248 纳米的氟化氪（KrF）和 193 纳米的氟化氩（ArF），后者还常与浸没式技术搭配。",
+      "极紫外光刻（EUVL，常简称 EUV）把波长进一步推到约 13.5 纳米。如此短的光几乎会被空气和常规玻璃强烈吸收，因此无法再像以前那样主要依靠透射透镜在空气中成像，而要在真空环境中使用多层膜反射镜和反射式掩模来引导与成像。历史上的研发曾得到美国能源部国家实验室等机构的基础研究支持；附图中的装置是劳伦斯利弗莫尔国家实验室用于薄膜与工艺探索的早期 EUV 工具，并非今天晶圆厂里的量产扫描机。",
+      "面向生产的 EUV 系统约在 2019 年进入高容量制造，用于更先进的逻辑工艺节点。商用扫描机的光学与光源工程极为复杂，荷兰公司 ASML 是向芯片厂提供这类生产设备的主要供应商。业界还在发展更高数值孔径（high-NA）的系统以继续提高分辨率，但具体能做到哪一代节点，还取决于光刻胶、缺陷控制、套刻精度与成本等整条工艺链。",
+      "对读者而言，关键直觉是：更短的波长有助于刻画更细的图形，但 EUV 并不是“换一种灯泡”那么简单——它改变了光源、光学、掩模和工作环境。看到芯片制程讨论里的“EUV 层”时，可以把它理解成：在真空里用约 13.5 纳米的反射光学，把图案曝光到光刻胶上的那一步。"
+    ]
+  },
+  {
+    "id": "bpe-tokenization-2026-12-07",
+    "slug": "bpe-tokenization",
+    "title": "字节对编码（BPE）：语言模型如何把句子切成 token",
+    "date": "2026-12-07",
+    "summary": "从 Gage 的压缩算法到神经机器翻译中的子词词表，解释“反复合并高频相邻符号”的分词思路。",
+    "tags": [
+      "BPE",
+      "分词",
+      "语言模型"
+    ],
+    "image": {
+      "file": "images/web/metal-movable-type-web.jpg",
+      "alt": "活字盘中的金属铅字",
+      "caption": "活字盘中的金属铅字，用来类比“把文本拆成可再组合的单元”；并非 BPE 算法示意图。来源：Willi Heidelbach via Wikimedia Commons，许可 CC BY 2.5。",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Metal_movable_type.jpg",
+      "license": "CC BY 2.5",
+      "credit": "Willi Heidelbach"
+    },
+    "sources": [
+      {
+        "label": "Sennrich, Haddow & Birch, Neural Machine Translation of Rare Words with Subword Units (arXiv:1508.07909)",
+        "url": "https://arxiv.org/abs/1508.07909"
+      },
+      {
+        "label": "Wikipedia: Byte-pair encoding",
+        "url": "https://en.wikipedia.org/wiki/Byte-pair_encoding"
+      }
+    ],
+    "body": [
+      "在把文字送进神经网络之前，需要先切成模型认识的单元，称为 token，再映射成编号。若词表只收完整单词，罕见词或新词容易变成“未登录词”；若只按单字或单字节切，序列又会过长。子词（subword）方法介于两者之间。",
+      "字节对编码（byte-pair encoding，BPE）最初由 Philip Gage 在 1994 年作为数据压缩算法提出：反复找出当前文本里出现最频繁的相邻字节对，用一个尚未使用的新符号去替换它们，并记下替换表以便解压。2015–2016 年，Rico Sennrich、Barry Haddow 与 Alexandra Birch 把一种稍作修改的 BPE 引入神经机器翻译，用来把稀有词拆成更常见的子词单元（论文《Neural Machine Translation of Rare Words with Subword Units》，arXiv:1508.07909）。",
+      "用于语言模型时，算法通常先把语料看成字符或字节构成的初始符号，然后不断把最频繁的相邻符号对合并成一个新 token，直到词表达到预设大小。这样，常见词往往成为独立 token，罕见词则可拆成若干子词；只要保留了基础字符（或字节），原则上就能拼出训练时没见过的词。字节级 BPE 更是从原始字节起步，从而覆盖各种文字与符号，而不必为每套文字单独准备字母表。",
+      "需要注意：分词不是对语言学“词”的唯一正确划分，而是一种服务于统计模型的编码。同一句话用不同词表会得到不同的 token 序列，也会影响上下文长度的计算方式。BPE 的目标通常不是把文本压到最短，而是得到一个大小可控、对训练友好的离散单元集合。",
+      "看懂“从字符出发、按频率合并、形成固定词表”，就更容易理解今日大型语言模型输入端的第一步：它们读到的不是整句汉字或英文单词本身，而是被这张词表切出来的一串编号。"
+    ]
+  },
+  {
     "id": "transformer-attention-2026-12-07",
     "slug": "transformer-attention",
     "title": "Transformer 自注意力：每个词如何“看见”其他词",

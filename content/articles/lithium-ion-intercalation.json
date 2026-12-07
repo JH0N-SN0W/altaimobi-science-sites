@@ -1,0 +1,36 @@
+{
+  "id": "lithium-ion-intercalation-2026-12-08",
+  "slug": "lithium-ion-intercalation",
+  "title": "锂离子电池如何储能：锂离子在电极之间来回嵌入",
+  "date": "2026-12-08",
+  "summary": "从嵌入反应说明锂离子电池为何可充电，并回顾 Whittingham、Goodenough 与 Yoshino 各自推进的关键步骤。",
+  "tags": [
+    "锂离子电池",
+    "电化学",
+    "储能"
+  ],
+  "image": {
+    "file": "images/web/lithium-ion-pouch-web.jpg",
+    "alt": "一块带导线的软包电池，外壳印有 3.7V 2000mAh",
+    "caption": "软包电池外观，外壳印有 PKCELL LP803860、3.7V、2000mAh。维基共享资源将该文件描述为锂离子电池；外壳上的“LP”常见于锂聚合物软包的型号写法，锂聚合物电池通常仍属锂离子体系的一种封装。此图只展示外观，不能单独说明内部的嵌入机制。来源：Wikimedia Commons / Harisjhon，许可 CC0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Lithium_ion_battery.jpg",
+    "license": "CC0",
+    "credit": "Harisjhon"
+  },
+  "sources": [
+    {
+      "label": "Nobel Prize in Chemistry 2019 press release",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2019/press-release/"
+    },
+    {
+      "label": "Wikipedia: Lithium-ion battery",
+      "url": "https://en.wikipedia.org/wiki/Lithium-ion_battery"
+    }
+  ],
+  "body": [
+    "锂离子电池是一种可充电电池，依靠锂离子在能够导电的固体电极材料中可逆地嵌入与脱出，来储存和释放能量。充电与放电时，锂离子在负极与正极之间迁移，外电路则有电子流动，形成电流。与许多其他可充电电池相比，它通常具有较高的比能量和能量密度。",
+    "2019 年诺贝尔化学奖授予 John B. Goodenough、M. Stanley Whittingham 与 Akira Yoshino，表彰他们“for the development of lithium-ion batteries”。诺贝尔奖新闻稿回顾：1970 年代石油危机期间，Whittingham 用二硫化钛做出一种正极，这种材料在分子层面上有空隙，可以容纳（嵌入）锂离子。当时的负极部分使用金属锂，电池电压略高于 2 伏，但金属锂很活泼，电池过于易爆，难以实用。",
+    "Goodenough 预计，若用金属氧化物代替金属硫化物做正极，电位可以更高。1980 年，他证明嵌入了锂离子的钴氧化物可以产生高达约 4 伏的电压。在这一正极基础上，Yoshino 于 1985 年做出第一个具备商业可行性的锂离子电池：负极不再使用活泼的金属锂，而改用石油焦这种碳材料，它同样可以嵌入锂离子。新闻稿写道，锂离子电池的优点在于，它并不依赖会破坏电极的化学反应，而是依靠锂离子在正负极之间往返。这类电池于 1991 年进入市场。",
+    "可以把工作过程想成：锂离子像可以反复进出的“住客”，在两种宿主材料之间迁移；电子则走外电路。实际电芯还有电解液、隔膜和封装，安全与寿命也取决于这些部分以及充放电条件。看懂“嵌入而不是把电极消耗掉”，就抓住了锂离子电池能够反复充电的基本图像。"
+  ]
+}

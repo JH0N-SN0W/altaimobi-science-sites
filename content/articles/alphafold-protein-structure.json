@@ -1,0 +1,41 @@
+{
+  "id": "alphafold-protein-structure-2026-12-07",
+  "slug": "alphafold-protein-structure",
+  "title": "AlphaFold 如何预测蛋白质的三维结构",
+  "date": "2026-12-07",
+  "summary": "从氨基酸序列到三维折叠：说明结构预测为何困难，以及 AlphaFold 2 在 CASP 评估与公开论文中取得的进展。",
+  "tags": [
+    "AlphaFold",
+    "蛋白质结构",
+    "结构生物学"
+  ],
+  "image": {
+    "file": "images/web/myoglobin-web.jpg",
+    "alt": "肌红蛋白三维丝带结构示意图",
+    "caption": "肌红蛋白的三维丝带示意图（依据蛋白质数据库 PDB 条目 1MBO 绘制），用来说明蛋白质折叠后的空间形状；并非 AlphaFold 对该蛋白的预测截图。来源：Wikimedia Commons / AzaToth（基于 PDB 1MBO），许可为公有领域。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Myoglobin.png",
+    "license": "Public domain",
+    "credit": "AzaToth (based on PDB 1MBO)"
+  },
+  "sources": [
+    {
+      "label": "Jumper et al., Highly accurate protein structure prediction with AlphaFold, Nature 596, 583–589 (2021)",
+      "url": "https://doi.org/10.1038/s41586-021-03819-2"
+    },
+    {
+      "label": "Nobel Prize in Chemistry 2024 press release",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+    },
+    {
+      "label": "Wikipedia: AlphaFold",
+      "url": "https://en.wikipedia.org/wiki/AlphaFold"
+    }
+  ],
+  "body": [
+    "蛋白质由氨基酸链组成。链在细胞内会折叠成特定的三维形状，而这形状与它能结合哪些分子、发挥何种功能密切相关。用实验测定结构——例如 X 射线晶体学、冷冻电镜或核磁共振——往往昂贵且耗时，因此科学家长期希望仅凭氨基酸序列就能较准确地推算出三维结构。",
+    "2021 年 7 月 15 日，DeepMind 团队在《自然》发表论文《Highly accurate protein structure prediction with AlphaFold》（Jumper 等人），介绍 AlphaFold 2：一套用深度学习从序列等信息预测蛋白质结构的方法，并同期公开了软件与可检索的结构数据库。该工作建立在蛋白质结构预测关键评估（CASP）等公开基准之上：AlphaFold 2 在 2020 年的 CASP14 中表现显著高于此前参赛方法，被广泛视为该领域的转折点。",
+    "需要分清的是：实验测定仍是校验与许多应用的金标准；预测模型给出的是计算估计，精度会随蛋白而变化，也不能自动回答“它为什么这样折叠”的全部物理机制。公开数据库降低了获取结构模型的门槛，但使用时仍应查看模型的置信度指标，并在关键结论上与实验或文献对照。",
+    "2024 年诺贝尔化学奖将一半授予 Demis Hassabis 与 John Jumper，表彰其在蛋白质结构预测上的贡献；另一半授予 David Baker，表彰计算蛋白质设计。把序列、结构和功能联系起来，仍是生物学与药物研究中的基础课题；AlphaFold 提供的是更强的预测工具，而不是实验结构生物学的替代品。",
+    "理解“序列—折叠—功能”这条线索，有助于判断后续模型（包括针对复合物或配体相互作用的改进）到底改进了什么：它们仍然是在学习数据中的统计规律，用可评估的精度去逼近实验结构。"
+  ]
+}

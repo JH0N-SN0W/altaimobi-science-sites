@@ -1,0 +1,40 @@
+{
+  "id": "transistor-switch-amplifier-2026-12-08",
+  "slug": "transistor-switch-amplifier",
+  "title": "晶体管：用一个端子控制另外两个端子之间的电流",
+  "date": "2026-12-08",
+  "summary": "说明晶体管如何放大或开关电信号，以及 1947 年贝尔实验室的点接触晶体管与 1956 年诺贝尔物理学奖。",
+  "tags": [
+    "晶体管",
+    "半导体",
+    "电子学"
+  ],
+  "image": {
+    "file": "images/web/transistor-bell-labs-1948-web.jpg",
+    "alt": "1948 年贝尔实验室宣传照片中的 Bardeen、Shockley 与 Brattain",
+    "caption": "1948 年贝尔实验室宣传照片。维基共享资源说明，从左到右为 John Bardeen、William Shockley 与 Walter Brattain，摄于晶体管公开发布（1948 年 6 月 30 日）前后。来源：AT&T / 摄影者 Jack St.，经 Wikimedia Commons 提供，公有领域。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bardeen_Shockley_Brattain_1948.JPG",
+    "license": "Public domain",
+    "credit": "AT&T; photographer Jack St."
+  },
+  "sources": [
+    {
+      "label": "Nobel Prize in Physics 1956 summary",
+      "url": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+    },
+    {
+      "label": "Wikipedia: History of the transistor",
+      "url": "https://en.wikipedia.org/wiki/History_of_the_transistor"
+    },
+    {
+      "label": "Wikipedia: Transistor",
+      "url": "https://en.wikipedia.org/wiki/Transistor"
+    }
+  ],
+  "body": [
+    "晶体管是一种半导体器件，用来放大或开关电信号与功率，是现代电子学的基本构件。常见晶体管至少有三个端子：加在其中一对端子上的电压或电流，可以控制另一对端子之间的电流。因为被控制的输出功率可以大于控制用的输入功率，晶体管能够放大信号。大量微型晶体管也被做进集成电路里。",
+    "1947 年 12 月 23 日，贝尔实验室在新泽西州默里山成功演示了第一只点接触晶体管。贝尔实验室是美国电话电报公司（AT&T）的研究机构。1956 年诺贝尔物理学奖共同授予 William Bradford Shockley、John Bardeen 与 Walter Houser Brattain，表彰“their researches on semiconductors and their discovery of the transistor effect”。",
+    "晶体管大致分为双极结型晶体管（BJT）和场效应晶体管（FET）。场效应的概念早在 1925 年就由 Julius Edgar Lilienfeld 申请了专利，但当时无法做成可工作的器件。后来出现的金属氧化物半导体场效应晶体管（MOSFET），成为处理器和存储器中使用极广的器件。",
+    "理解晶体管，可以先抓住“第三个端子控制另外两个端子之间的电流”：在模拟电路里，这可以做成放大；在数字电路里，这可以做成开关。真空管也能放大，但体积大、功耗高。晶体管使电子设备走向小型化，并支撑了后来的大规模集成电路。"
+  ]
+}

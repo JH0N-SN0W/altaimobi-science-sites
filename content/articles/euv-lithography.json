@@ -1,0 +1,36 @@
+{
+  "id": "euv-lithography-2026-12-07",
+  "slug": "euv-lithography",
+  "title": "极紫外光刻入门：为什么先进芯片要用 13.5 纳米的光",
+  "date": "2026-12-07",
+  "summary": "说明光刻如何把电路图案转到硅片上，以及极紫外（EUV）相对深紫外的关键差别。",
+  "tags": [
+    "EUV",
+    "光刻",
+    "半导体"
+  ],
+  "image": {
+    "file": "images/web/euv-llnl-tool-web.jpg",
+    "alt": "劳伦斯利弗莫尔国家实验室的早期极紫外光刻装置",
+    "caption": "劳伦斯利弗莫尔国家实验室（LLNL）用于研发的早期极紫外光刻（EUVL）装置，可在集成电路上沉积超薄膜。此为 1990 年代科研设备，并非今日晶圆厂中的量产扫描机。来源：Lawrence Livermore National Laboratory / 美国能源部，经 Wikimedia Commons 提供，属美国联邦政府作品，公有领域。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg",
+    "license": "Public domain",
+    "credit": "Lawrence Livermore National Laboratory / U.S. Department of Energy"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Extreme ultraviolet lithography",
+      "url": "https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography"
+    },
+    {
+      "label": "Wikimedia Commons: Extreme ultraviolet lithography tool (LLNL / U.S. DOE)",
+      "url": "https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg"
+    }
+  ],
+  "body": [
+    "制造集成电路时，需要把设计好的电路图案反复转移到硅片上的光刻胶中，这一步叫光刻（photolithography）。可用的光学分辨率大致随波长缩短而提高，因此半导体制程曾从可见光、汞灯紫外，发展到深紫外的准分子激光，例如 248 纳米的氟化氪（KrF）和 193 纳米的氟化氩（ArF），后者还常与浸没式技术搭配。",
+    "极紫外光刻（EUVL，常简称 EUV）把波长进一步推到约 13.5 纳米。如此短的光几乎会被空气和常规玻璃强烈吸收，因此无法再像以前那样主要依靠透射透镜在空气中成像，而要在真空环境中使用多层膜反射镜和反射式掩模来引导与成像。历史上的研发曾得到美国能源部国家实验室等机构的基础研究支持；附图中的装置是劳伦斯利弗莫尔国家实验室用于薄膜与工艺探索的早期 EUV 工具，并非今天晶圆厂里的量产扫描机。",
+    "面向生产的 EUV 系统约在 2019 年进入高容量制造，用于更先进的逻辑工艺节点。商用扫描机的光学与光源工程极为复杂，荷兰公司 ASML 是向芯片厂提供这类生产设备的主要供应商。业界还在发展更高数值孔径（high-NA）的系统以继续提高分辨率，但具体能做到哪一代节点，还取决于光刻胶、缺陷控制、套刻精度与成本等整条工艺链。",
+    "对读者而言，关键直觉是：更短的波长有助于刻画更细的图形，但 EUV 并不是“换一种灯泡”那么简单——它改变了光源、光学、掩模和工作环境。看到芯片制程讨论里的“EUV 层”时，可以把它理解成：在真空里用约 13.5 纳米的反射光学，把图案曝光到光刻胶上的那一步。"
+  ]
+}

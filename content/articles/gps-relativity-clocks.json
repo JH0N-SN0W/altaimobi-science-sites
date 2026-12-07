@@ -1,0 +1,36 @@
+{
+  "id": "gps-relativity-clocks-2026-12-08",
+  "slug": "gps-relativity-clocks",
+  "title": "GPS 为什么要修正相对论：卫星钟每天快约 38 微秒",
+  "date": "2026-12-08",
+  "summary": "狭义相对论让高速运动的卫星钟变慢，广义相对论让更高处的钟变快；两者合计使 GPS 卫星钟相对地面每天快约 38.6 微秒。",
+  "tags": [
+    "GPS",
+    "相对论",
+    "原子钟"
+  ],
+  "image": {
+    "file": "images/web/gps-iir-satellite-web.jpg",
+    "alt": "GPS-IIR 卫星在地球上空的艺术想象图",
+    "caption": "GPS-IIR 卫星在轨的艺术想象图，用来说明导航卫星及其星载时钟所处的轨道环境，并非相对论公式示意图。来源：美国国家天基定位、导航与授时执行委员会（US National Executive Committee for Space-Based Positioning, Navigation and Timing），经 Wikimedia Commons 提供，公有领域。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:GPS-IIR_(cropped).jpg",
+    "license": "Public domain",
+    "credit": "US National Executive Committee for Space-Based Positioning, Navigation and Timing"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Error analysis for the Global Positioning System（Relativity 一节）",
+      "url": "https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System"
+    },
+    {
+      "label": "Ashby, Relativity and the Global Positioning System, Physics Today",
+      "url": "https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system"
+    }
+  ],
+  "body": [
+    "全球定位系统（GPS）靠卫星发出的无线电信号来定时。接收机比较多颗卫星信号的到达时间，再结合卫星位置，解算出自己的位置与钟差。因此，卫星上的原子钟必须足够准：时间上的微小偏差会变成距离误差，因为无线电波在一微秒里大约传播 300 米。",
+    "相对论会让卫星钟与地面钟的走时不同。狭义相对论指出，相对运动的钟会变慢：在 GPS 卫星的轨道速度下，这一效应使卫星钟相对地面大约每天慢 7.2 微秒。广义相对论则指出，引力势较高（离地球更远）处的钟走得更快：在卫星高度上，这一效应使卫星钟大约每天快 45.8 微秒。两者相加，卫星钟相对地面钟大约每天快 38.6 微秒。若不加修正，位置误差可按每天约 11.4 公里的量级累积。",
+    "工程上的一种补偿，是在发射前把星载频率标准调低一点。公开资料给出的数值是：把原本 10.23 MHz 的频率改为 10.22999999543 MHz，使卫星钟在轨道上与地面所采用的目标频率对齐。卫星轨道若是椭圆而不是正圆，相对论效应还会随高度变化，需要在导航解算中继续处理。",
+    "所以，定位能够稳定，并不只是“天上有几颗卫星”，还依赖对狭义与广义相对论效应的定量修正。抓住“运动使钟变慢、离地更远使钟变快、净效应是卫星钟偏快”，也就抓住了 GPS 与相对论之间最常被提到的那一层关系。"
+  ]
+}

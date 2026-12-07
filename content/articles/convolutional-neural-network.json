@@ -1,0 +1,36 @@
+{
+  "id": "convolutional-neural-network-2026-12-08",
+  "slug": "convolutional-neural-network",
+  "title": "卷积神经网络：用共享的小窗口扫描图像",
+  "date": "2026-12-08",
+  "summary": "解释卷积核、局部连接与权值共享如何减少参数，以及 LeNet 一类早期卷积网络在手写数字识别中的角色。",
+  "tags": [
+    "卷积神经网络",
+    "计算机视觉",
+    "深度学习"
+  ],
+  "image": {
+    "file": "images/web/typical-cnn-web.jpg",
+    "alt": "典型卷积神经网络结构图：输入、卷积、子采样与全连接输出",
+    "caption": "典型卷积神经网络结构示意图，标出输入、卷积（Convolutions）、子采样（Subsampling）和全连接输出。来源：Wikimedia Commons / Aphex34，许可 CC BY-SA 4.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Typical_cnn.png",
+    "license": "CC BY-SA 4.0",
+    "credit": "Aphex34"
+  },
+  "sources": [
+    {
+      "label": "Wikipedia: Convolutional neural network",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network"
+    },
+    {
+      "label": "LeCun et al., Gradient-based learning applied to document recognition, Proceedings of the IEEE (1998)",
+      "url": "https://doi.org/10.1109/5.726791"
+    }
+  ],
+  "body": [
+    "卷积神经网络（convolutional neural network，CNN）是一类前馈神经网络，通过优化滤波器（也叫卷积核）来学习特征。它可以处理图像、文本和音频等多种数据，长期是深度学习计算机视觉与图像处理中的常用结构；近年在部分任务上，也被 Transformer 等新结构取代。",
+    "与一层中每个神经元都连到下一层全部单元的全连接网络不同，卷积层让每个输出位置只看输入上的一个局部窗口，并且在整张图上重复使用同一组权重，这称为权值共享。维基百科用一个对照说明参数量的差别：对 100×100 像素的图像，全连接层里每个神经元可能需要 10,000 个权重；若改用 5×5 的卷积核，一层卷积处理这些小块时只需 25 个权重。局部连接加上共享权重，使网络更容易学到可以平移的局部模式，例如边缘或纹理。",
+    "卷积之后常常接子采样或池化，降低特征图的空间尺寸，让更高的层看到更大的上下文。多层堆叠之后，较低层偏向局部细节，较高层把它们组合成更抽象的特征，最后再接到全连接层做分类。附图把这一流程画成：输入图像、卷积、子采样、再卷积、再子采样，以及全连接输出。",
+    "历史上，Yann LeCun 等人在 20 世纪 80 年代末到 90 年代于贝尔实验室发展了用于识别手写数字的卷积网络，后来称为 LeNet 系列。1998 年的论文《Gradient-based learning applied to document recognition》系统总结了这类用梯度学习做文档识别的方法。今天的视觉模型已有许多变体，但“局部窗口、共享权重、逐层组合特征”仍是理解 CNN 的核心。"
+  ]
+}

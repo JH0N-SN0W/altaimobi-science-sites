@@ -1,18 +1,23 @@
 {
   "site_family": "Altaimobi 科技科普",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "live_sites": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
   ],
   "article_ids": [
-    "transformer-attention-2026-12-07",
-    "rag-explained-2026-12-07",
-    "llm-quantization-2026-12-07",
-    "diffusion-denoising-2026-12-07",
-    "gpu-parallel-neural-nets-2026-12-07"
+    "gps-relativity-clocks-2026-12-08",
+    "lithium-ion-intercalation-2026-12-08",
+    "convolutional-neural-network-2026-12-08",
+    "optical-fiber-total-internal-reflection-2026-12-08",
+    "transistor-switch-amplifier-2026-12-08"
   ]
 }

@@ -1,0 +1,37 @@
+{
+  "id": "backpropagation-explained-2026-12-07",
+  "slug": "backpropagation-explained",
+  "title": "反向传播：神经网络怎样根据误差更新权重",
+  "date": "2026-12-07",
+  "summary": "用链式法则从输出层往回计算梯度，说明训练中“前向计算、反向传误差”的基本步骤。",
+  "tags": [
+    "反向传播",
+    "深度学习",
+    "梯度"
+  ],
+  "image": {
+    "file": "images/web/eniac-penn-web.jpg",
+    "alt": "宾夕法尼亚大学展出的 ENIAC 部分机柜",
+    "caption": "宾夕法尼亚大学摩尔工程学院展出的 ENIAC 部分机柜。配图用以对照早期电子计算机与今日依赖梯度训练的神经网络，并非反向传播的结构示意图。来源：Wikimedia Commons（由 en:User:TexasDex 上传），许可 CC BY-SA 3.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "TexasDex / University of Pennsylvania exhibit"
+  },
+  "sources": [
+    {
+      "label": "Rumelhart, Hinton & Williams, Learning representations by back-propagating errors, Nature 323, 533–536 (1986)",
+      "url": "https://www.nature.com/articles/323533a0"
+    },
+    {
+      "label": "Wikipedia: Backpropagation",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation"
+    }
+  ],
+  "body": [
+    "训练神经网络，核心是调整大量权重，使模型在给定输入上的预测更接近目标。衡量差距的是损失函数（例如分类常用交叉熵，回归常用平方误差）。要知道每个权重应增大还是减小，需要计算损失对该权重的偏导数，也就是梯度。",
+    "反向传播（backpropagation）是一种高效计算这些梯度的方法：它把网络看成一层层函数复合，利用微积分中的链式法则，从输出层开始，把误差信号一层层传回输入侧，从而避免对每个权重单独重复展开整条链路。严格说来，这一术语指的是“如何算梯度”，而不是“算完之后如何改参数”；后者通常再配合随机梯度下降（SGD）或 Adam 等优化算法，沿梯度的反方向更新权重。",
+    "1986 年，David E. Rumelhart、Geoffrey E. Hinton 与 Ronald J. Williams 在《自然》发表《Learning representations by back-propagating errors》，展示了如何用反向传播为多层网络学习内部表示。这一思想与自动微分的反向模式有深刻联系，并且有更早的独立工作；该论文使它在联结主义研究中广为人知。今天的深度学习框架所做的自动求导，本质上仍在规模化地执行同一类计算。",
+    "实践中还有许多工程选择：激活函数从早期的 sigmoid 发展到更常见的 ReLU 等；初始化、正则化、批大小与学习率都会影响能否稳定下降。反向传播要求损失和激活函数可以高效求导数（或次梯度），但它并不保证一定找到全局最优，也仍然依赖于数据与目标函数的质量。",
+    "理解“前向算出预测、反向传回梯度、再用优化器改权重”，就抓住了当代大多数监督学习训练循环的骨架。后面的改进大多发生在网络结构、优化器和数据上，而不是抛弃这条主线。"
+  ]
+}

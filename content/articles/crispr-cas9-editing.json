@@ -1,0 +1,41 @@
+{
+  "id": "crispr-cas9-editing-2026-12-07",
+  "slug": "crispr-cas9-editing",
+  "title": "CRISPR-Cas9 如何“剪切”DNA：向导 RNA 与基因编辑",
+  "date": "2026-12-07",
+  "summary": "用细菌的免疫机制解释 Cas9 如何按向导 RNA 定位并切断双链 DNA，以及细胞随后如何修复。",
+  "tags": [
+    "CRISPR",
+    "基因编辑",
+    "Cas9"
+  ],
+  "image": {
+    "file": "images/web/crispr-cas9-nih-web.jpg",
+    "alt": "NIH 绘制的 CRISPR-Cas9 在 DNA 上定位切割示意图",
+    "caption": "美国国家人类基因组研究所（NHGRI / NIH）绘制的 CRISPR-Cas9 示意图，展示在 DNA 链上定位并切割的概念。来源：Ernesto del Aguila III, National Human Genome Research Institute, NIH，经 Wikimedia Commons 提供，属美国联邦政府作品，公有领域。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:CRISPR_Cas9_(41124064215).jpg",
+    "license": "Public domain",
+    "credit": "Ernesto del Aguila III, National Human Genome Research Institute, NIH"
+  },
+  "sources": [
+    {
+      "label": "Jinek et al., A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity, Science (2012)",
+      "url": "https://www.science.org/doi/10.1126/science.1225829"
+    },
+    {
+      "label": "Nobel Prize in Chemistry 2020 press release",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+    },
+    {
+      "label": "Wikipedia: CRISPR gene editing",
+      "url": "https://en.wikipedia.org/wiki/CRISPR_gene_editing"
+    }
+  ],
+  "body": [
+    "CRISPR-Cas9 是一种基因编辑技术，其名称来自细菌中“成簇的规律间隔短回文重复序列”（CRISPR）及其相关酶。简化后的系统主要依靠两部分：负责切开双链 DNA 的核酸酶 Cas9，以及一段可人工设计的向导 RNA（guide RNA）。向导 RNA 带有与目标 DNA 互补的序列，从而把 Cas9 带到基因组中预定的位置再实施切割。",
+    "2012 年，Jinek、Chylinski、Charpentier、Doudna 等人在《科学》发表论文，证明可以把来自细菌适应性免疫的双 RNA 引导机制改造成可编程的 DNA 内切酶。2020 年诺贝尔化学奖授予 Emmanuelle Charpentier 与 Jennifer Doudna，以表彰她们在开发这种基因组编辑方法上的贡献。",
+    "切断之后，细胞会启动修复。若走非同源末端连接（NHEJ）等途径，切口处常出现小段插入或缺失，可能破坏基因功能，常用于“敲除”；若提供一段与切口两侧相似的模板，则有可能借同源定向修复（HDR）把新序列写进去。这两种结果都不是自动精确改写：修复途径、细胞状态和设计都会影响产物。",
+    "这项技术使在多种生物中做定点改造比早期方法更便捷，也被用于基础研究、药物与农业等探索。同时必须记住限制：可能出现脱靶切割，即在并非预期的位点切开 DNA；人体生殖系（可遗传）编辑在伦理与监管上高度争议，不应与实验室或已批准的体细胞研究混为一谈。",
+    "把 CRISPR-Cas9 理解成“可编程的分子剪刀加细胞自己的修理工”，有助于看清后续改进——例如降低脱靶的 Cas 变体、或不同的递送方式——究竟改变了切割、修复还是进入细胞的步骤。"
+  ]
+}

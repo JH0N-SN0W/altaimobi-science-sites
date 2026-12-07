@@ -1,0 +1,36 @@
+{
+  "id": "optical-fiber-total-internal-reflection-2026-12-08",
+  "slug": "optical-fiber-total-internal-reflection",
+  "title": "光纤如何导光：纤芯与包层之间的全反射",
+  "date": "2026-12-08",
+  "summary": "用纤芯折射率高于包层、光线在界面发生全反射，解释光纤为何能把光限制在细丝中向前传播，并提到高锟 1966 年的低损耗计算。",
+  "tags": [
+    "光纤",
+    "全反射",
+    "光通信"
+  ],
+  "image": {
+    "file": "images/web/total-internal-reflection-web.jpg",
+    "alt": "光线在透明半圆形介质中发生全反射的实验照片",
+    "caption": "光线在透明介质界面发生全反射的实验照片，用来帮助理解“光在界面被折回”，并不是一根通信光纤的剖面图。来源：Wikimedia Commons / Friedrich Graf，许可 CC BY-SA 3.0。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Total_internal_reflection.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Friedrich Graf"
+  },
+  "sources": [
+    {
+      "label": "The Nobel Prize in Physics 2009 press release",
+      "url": "https://www.nobelprize.org/prizes/physics/2009/press-release/"
+    },
+    {
+      "label": "Wikipedia: Optical fiber",
+      "url": "https://en.wikipedia.org/wiki/Optical_fiber"
+    }
+  ],
+  "body": [
+    "光纤是可以导光的细玻璃丝或塑料丝。用于通信时，它把光信号从一端传到另一端。与电缆相比，光纤的信号损耗可以更低，并且不受电磁干扰。典型结构是折射率较高的纤芯，外包一层折射率较低的包层。当光从纤芯射向界面的入射角足够大时，会发生全反射，光被限制在纤芯里向前传播，光纤因此像一根波导。",
+    "能支持多种传播路径（模式）的光纤叫多模光纤，只支持一种模式的叫单模光纤。多模光纤的纤芯通常更粗，常用于较短距离的链路；单模光纤更适合长距离通信。",
+    "通信光纤要传得远，还取决于玻璃的纯度与损耗。2009 年诺贝尔物理学奖将一半授予 Charles K. Kao（高锟），表彰“for groundbreaking achievements concerning the transmission of light in fibers for optical communication”。新闻稿写道：1966 年，高锟通过计算指出，若使用极纯的玻璃光纤，光信号可以传输超过 100 公里，而 20 世纪 60 年代已有的光纤只能传到约 20 米。第一根超纯光纤在四年后的 1970 年制成。",
+    "对读者而言，可以分成两层来记：几何上，全反射把光留在纤芯里；材料上，玻璃越纯、损耗越低，信号才能走得越远。附图是透明块中的全反射实验，帮助建立前一层直觉，并不展示通信光缆的内部结构。"
+  ]
+}
