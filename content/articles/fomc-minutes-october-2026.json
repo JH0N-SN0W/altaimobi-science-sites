@@ -1,0 +1,38 @@
+{
+  "id": "fomc-minutes-october-2026-2026-12-08",
+  "slug": "fomc-minutes-october-2026",
+  "title": "美联储公布 10 月 FOMC 会议纪要：利率维持 3.75%–4%，两位委员主张加息 25 个基点",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T23:50:00+08:00",
+  "summary": "11 月 18 日公布的纪要显示，10 月 27–28 日会议以 10 比 2 维持联邦基金利率目标区间；纪要还记录了委员们对通胀、就业与金融状况的讨论，下次会议为 12 月 8–9 日。",
+  "tags": [
+    "利率",
+    "美联储",
+    "货币政策"
+  ],
+  "image": {
+    "file": "images/web/fomc-meeting-room-web.jpg",
+    "alt": "联邦公开市场委员会成员在会议桌旁开会",
+    "caption": "联邦公开市场委员会（FOMC）成员在 Eccles 大楼开会。注意：这是 2016 年 4 月 26–27 日会议的资料照片，并非 2026 年 10 月会议。来源：Wikimedia Commons，美联储上传，公有领域（美国政府作品）。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Federal_Open_Market_Committee_(FOMC)_in_Washington_DC_April_26-27,_2016.jpg",
+    "license": "Public domain",
+    "credit": "Federalreserve"
+  },
+  "sources": [
+    {
+      "label": "美联储：Minutes of the Federal Open Market Committee, October 27–28, 2026（2026-11-18 发布）",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+    },
+    {
+      "label": "美联储理事会新闻稿：Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm"
+    }
+  ],
+  "body": [
+    "美联储于 2026 年 11 月 18 日公布了联邦公开市场委员会（FOMC）10 月 27–28 日会议的纪要。纪要记载，委员会决定把联邦基金利率目标区间维持在 3.75% 至 4%，并继续维持“充足准备金”的政策；表决结果为 10 比 2，库克（Lisa D. Cook）和哈马克（Beth M. Hammack）两位委员投反对票，主张在本次会议上加息 25 个基点。",
+    "纪要还记录了与利率决定配套的技术性安排：自 10 月 29 日起，常备隔夜回购操作利率为 4.0%，常备隔夜逆回购操作的提供利率为 3.75%、单一交易对手每日限额 1600 亿美元；理事会一致同意把准备金余额利率维持在 3.90%，一级信贷利率维持在 4.0%。",
+    "在对形势的讨论部分，纪要称与会者认为通胀仍然偏高，多数人认为通胀压力较为广泛；绝大多数人提到较高的能源价格仍在推高通胀。关于劳动力市场，与会者的描述是总体稳定、接近最大就业，失业率在自然失业率附近。此外，多数与会者提到，自 9 月会议以来金融状况有所收紧，理由包括抵押贷款利率上升、部分高风险借款人的信用利差走阔等。",
+    "对于后续政策，纪要写明，未来的政策决定将取决于后续数据、不断演变的前景和风险平衡。纪要也记载，下一次会议定于 2026 年 12 月 8–9 日举行。会议结果以美联储届时发布的声明为准，本文不预测。",
+    "纪要是对已发生会议的文字记录，不代表美联储未来的决定。以上内容均转述自美联储官网原文，具体表述与完整讨论请以原文为准；本文不构成任何投资建议。"
+  ]
+}
