@@ -36,7 +36,7 @@ for (const id of live) {
   const siteDir = path.join(dist, `ai${id}`);
   await fs.mkdir(path.join(siteDir, 'posts'), { recursive: true });
   await fs.writeFile(path.join(siteDir, 'index.html'), renderHome({ theme, articles, siteHost }));
-  await fs.writeFile(path.join(siteDir, 'about.html'), renderAbout({ theme, siteHost }));
+  await fs.writeFile(path.join(siteDir, 'about.html'), renderAbout({ theme, siteHost, articles }));
   for (const article of articles) {
     await fs.writeFile(
       path.join(siteDir, 'posts', `${article.slug}.html`),

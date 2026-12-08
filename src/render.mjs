@@ -1,4 +1,4 @@
-/** Shared HTML renderer for Altaimobi science sites. */
+/** Shared HTML renderer for Altaimobi 金融保险资讯 sites (ai1–ai100). */
 export function escapeHtml(s = '') {
   return String(s)
     .replaceAll('&', '&amp;')
@@ -93,7 +93,7 @@ function shell({ theme, title, description, path = '/', content, siteHost }) {
 </head>
 <body class="layout-${escapeHtml(layoutHome)}${isDark ? ' theme-dark-shell' : ''}">
 <header class="site-header"><div class="wrap inner">
-  <a class="brand" href="/">Altaimobi 科技科普<small>${escapeHtml(theme.name)} · ${escapeHtml(siteHost)}</small></a>
+  <a class="brand" href="/">Altaimobi 金融保险资讯<small>${escapeHtml(theme.name)} · ${escapeHtml(siteHost)}</small></a>
   <nav class="nav" aria-label="主导航">
     <a href="/"${path === '/' ? ' aria-current="page"' : ''}>首页</a>
     <a href="/about.html"${path === '/about.html' ? ' aria-current="page"' : ''}>关于</a>
@@ -101,14 +101,17 @@ function shell({ theme, title, description, path = '/', content, siteHost }) {
 </div></header>
 ${content}
 <footer class="site-footer"><div class="wrap">
-  <strong>Altaimobi 科技科普</strong>是 Altaimobi / Altaimobile 旗下科普栏目网络的一部分，与早报站 ai.altaimobile.com 分开运营。
-  <div class="imprint">站点：${escapeHtml(siteHost)} · 版式：${escapeHtml(theme.name)}（ai${theme.id}）· 内容共享、排版各异 · 不含广告伪装与虚假热度。</div>
+  <strong>Altaimobi 金融保险资讯</strong>是 Altaimobi / Altaimobile 旗下资讯栏目网络的一部分，与早报站 ai.altaimobile.com 分开运营。本站稿件由 Altaimobi 编写、注明来源，不构成投资或保险购买建议。
+  <div class="imprint">站点：${escapeHtml(siteHost)} · 版式：${escapeHtml(theme.name)}（ai${theme.id}）· 内容共享、排版各异 · 不含广告与虚假热度。</div>
 </div></footer>
 </body></html>`;
 }
 
 export function renderHome({ theme, articles, siteHost }) {
-  const cards = articles.map((a) => `
+  const featured = [...articles]
+    .sort((a, b) => String(b.published_at || b.date || '').localeCompare(String(a.published_at || a.date || '')))
+    .slice(0, 5);
+  const cards = featured.map((a) => `
   <article class="card">
     <a href="/posts/${escapeHtml(a.slug)}.html"><img src="/${escapeHtml(a.image.file)}" alt="${escapeHtml(a.image.alt)}" loading="lazy"/></a>
     <div class="body">
@@ -121,15 +124,15 @@ export function renderHome({ theme, articles, siteHost }) {
   const content = `
 <main>
   <section class="hero wrap">
-    <div class="kicker">Altaimobi Science · 每日科普</div>
-    <h1>${escapeHtml(theme.name)}：同一套科技科普，不同排版</h1>
-    <p>本站是 ai1–ai100 科普网络中的第 ${theme.id} 站。各站共享稿件与配图，仅版式与字体不同。今日 ${articles.length} 篇。</p>
+    <div class="kicker">Altaimobi Finance &amp; Insurance · 每日资讯</div>
+    <h1>${escapeHtml(theme.name)}：金融与保险行业资讯，不同排版</h1>
+    <p>本站是 ai1–ai100 资讯网络中的第 ${theme.id} 站，内容聚焦银行、证券、基金、支付、监管政策、利率与市场，以及保险产品、理赔与保险监管。各站共享稿件与配图，仅版式与字体不同；每篇均注明官方或权威来源并附原文链接。首页展示最新 ${featured.length} 篇，往期稿件见「关于」页。</p>
   </section>
   <section class="wrap grid">${cards}</section>
 </main>`;
   return shell({
     theme,
-    title: `${theme.name} · Altaimobi 科技科普`,
+    title: `${theme.name} · Altaimobi 金融保险资讯`,
     description: theme.one_liner,
     path: '/',
     content,
@@ -167,18 +170,27 @@ export function renderArticle({ theme, article, siteHost }) {
   });
 }
 
-export function renderAbout({ theme, siteHost }) {
+export function renderAbout({ theme, siteHost, articles = [] }) {
+  const sorted = [...articles].sort((x, y) => String(y.published_at || y.date || '').localeCompare(String(x.published_at || x.date || '')));
+  const archive = sorted.slice(5);
+  const archiveHtml = archive.length
+    ? `<h2 style="font-family:var(--font-display);margin-top:2rem">往期稿件</h2>
+  <p>本网络原名「Altaimobi 科技科普」，自 2026 年 12 月 8 日起内容方向调整为金融与保险行业资讯。调整前发布的科技科普稿仍保留如下，可继续访问：</p>
+  <ul>${archive.map((a) => `<li><a href="/posts/${escapeHtml(a.slug)}.html">${escapeHtml(a.title)}</a>（${escapeHtml(a.date)}）</li>`).join('\n')}</ul>`
+    : '';
   const content = `
 <main class="wrap" style="padding:2rem 0 3rem">
   <h1 style="font-family:var(--font-display)">关于本站</h1>
-  <p>Altaimobi 科技科普网络计划覆盖 <strong>ai1.altaimobile.com</strong> 至 <strong>ai100.altaimobile.com</strong>。同一天的站点共享同一批科普文，各自使用不同排版。</p>
+  <p>Altaimobi 金融保险资讯网络计划覆盖 <strong>ai1.altaimobile.com</strong> 至 <strong>ai100.altaimobile.com</strong>，内容聚焦银行、证券、基金、支付、监管政策、利率与市场，以及保险产品、理赔、保险监管与再保险。同一天的站点共享同一批稿件，各自使用不同排版。</p>
+  <p>稿件由 Altaimobi 编写，均注明官方或权威来源（监管机构、央行、交易所公告、行业协会等）并附原文链接；所有内容仅为信息转述，不构成投资、法律或保险购买建议。</p>
   <p>当前站点：<strong>${escapeHtml(siteHost)}</strong>，版式代号 <strong>${escapeHtml(theme.name)}</strong>（ai${theme.id}）。</p>
-  <p>运营方：Altaimobi / Altaimobile。本网络不与早报站混用域名，不实施审核伪装或跳转劫持。</p>
+  <p>运营方：Altaimobi / Altaimobile。本站不是独立媒体机构；本网络不与早报站混用域名，不投放广告，不实施审核伪装或跳转劫持。</p>
+  ${archiveHtml}
 </main>`;
   return shell({
     theme,
     title: `关于 · ${theme.name}`,
-    description: 'About Altaimobi science sites',
+    description: 'About Altaimobi 金融保险资讯',
     path: '/about.html',
     content,
     siteHost,

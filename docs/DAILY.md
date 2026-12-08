@@ -4,7 +4,7 @@
 
 ## A. 每日内容更新（所有已上线站点）
 
-1. 新写 **5** 篇中文科技科普（可核验来源；每篇合格配图入库）。
+1. 新写 **5** 篇中文金融/保险行业资讯（一手或权威来源并附原文链接；不荐股、不荐保险产品；每篇合格配图入库；不再写科技/AI 类）。
 2. 把 JSON 放进 `content/articles/`，更新 `content/articles.json` 与 `content/index.json`（可保留历史篇，首页一般展示最新 5 篇或按产品约定）。
 3. `npm run build`
 4. 部署 Worker + assets（见 `docs/DEPLOY.md`）。
