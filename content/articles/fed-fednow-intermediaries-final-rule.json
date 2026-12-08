@@ -1,0 +1,37 @@
+{
+  "id": "fed-fednow-intermediaries-final-rule-2026-12-08",
+  "slug": "fed-fednow-intermediaries-final-rule",
+  "title": "美联储定稿 FedNow 中介机构规则：银行与信用社可经中介转移资金",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T23:50:00+08:00",
+  "summary": "12 月 1 日，美联储理事会定稿一项规则，允许美国银行和信用社通过中介机构使用 FedNow 即时支付服务，例如经代理行完成跨境支付的境外环节。",
+  "tags": [
+    "支付",
+    "美联储",
+    "即时支付"
+  ],
+  "image": {
+    "file": "images/web/eccles-building-web.jpg",
+    "alt": "蓝天下的美联储理事会 Eccles 大楼正面",
+    "caption": "美国联邦储备系统理事会所在的 Eccles 大楼，仅用于示意发布机构。来源：Wikimedia Commons，美联储（Federalreserve）上传，公有领域；原图拍摄于 2011 年。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+    "license": "Public domain",
+    "credit": "Federalreserve"
+  },
+  "sources": [
+    {
+      "label": "美联储理事会新闻稿：Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service（2026-12-01）",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+    },
+    {
+      "label": "美联储理事会新闻稿列表（2026）",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/2026-press.htm"
+    }
+  ],
+  "body": [
+    "美国联邦储备委员会（美联储理事会）于 2026 年 12 月 1 日宣布，已定稿一项规则：允许美国银行和信用社通过中介机构，经由 FedNow 服务转移资金。美联储在新闻稿中将 FedNow 称为美联储的即时支付基础设施，该最终规则与 2026 年 4 月发布的提案一致。",
+    "美联储说明，这项调整旨在为 FedNow 的私营部门新用例提供更多灵活性。新闻稿举的例子是：最终规则将允许 FedNow 参与者通过 FedNow 与代理行（correspondent banks）交易，以便完成跨境支付中的国际环节。按新闻稿的说法，在修订之前，经 FedNow 发送的一笔资金转移只能涉及两家美国银行。",
+    "关于生效时间，新闻稿表示，该规则将在《联邦公报》刊登 30 天后生效。美联储同时列出了相关的《联邦公报》通知，题为“Collection of Checks and Other Items by Federal Reserve Banks and Funds Transfers Through the Fedwire Funds Service and the FedNow Service; Regulation J”，以及理事会备忘录（PDF）。",
+    "这条消息的要点是监管规则层面的变化，即参与机构使用 FedNow 的方式获得扩展；至于具体哪些银行、哪些业务会采用，新闻稿并未涉及，本文也不作推测。中国读者如需了解细节，请阅读美联储原文和《联邦公报》通知。本文不构成投资或金融服务购买建议。"
+  ]
+}
