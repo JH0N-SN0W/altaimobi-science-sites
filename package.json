@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Altaimobi tech popular-science sites ai1–ai100 (shared content, distinct typography)",
+  "description": "Altaimobi finance & insurance news sites ai1–ai100 (shared content, distinct typography)",
   "scripts": {
     "build": "node scripts/build.mjs",
     "preview": "node scripts/preview-server.mjs",

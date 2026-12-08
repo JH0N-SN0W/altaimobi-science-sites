@@ -11,3 +11,4 @@ preview/
 dist/
 worker/src/ssr.js
 worker/src/data.json
+deploy-work/
