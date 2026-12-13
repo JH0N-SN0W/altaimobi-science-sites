@@ -1,6 +1,6 @@
 {
-  "site_family": "Altaimobi 金融保险资讯",
-  "updated": "2026-12-08",
+  "site_family": "Altaimobi Finance & Insurance News",
+  "updated": "2026-12-14",
   "live_sites": [
     1,
     2,
@@ -11,13 +11,38 @@
     7,
     8,
     9,
-    10
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
   ],
   "article_ids": [
-    "nfra-q3-2026-banking-insurance-indicators-2026-12-08",
-    "seven-ministries-shipping-insurance-guideline-2026-12-08",
-    "csrc-insider-trading-penalty-rules-draft-2026-12-08",
-    "fed-fednow-intermediaries-final-rule-2026-12-08",
-    "fomc-minutes-october-2026-2026-12-08"
+    "ny-dfs-auto-insurance-rate-prior-approval-regulation-2026-12-14",
+    "bnm-exposure-draft-digital-insurance-takaful-distribution-2026-12-14",
+    "snb-holds-policy-rate-zero-december-2026-2026-12-14",
+    "bank-of-canada-raises-policy-rate-december-2026-2026-12-14",
+    "pra-funded-reinsurance-final-rules-ps23-26-2026-12-14"
   ]
 }
