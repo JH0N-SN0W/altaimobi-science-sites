@@ -1,0 +1,39 @@
+{
+  "id": "pra-funded-reinsurance-final-rules-ps23-26-2026-12-14",
+  "slug": "pra-funded-reinsurance-final-rules-ps23-26",
+  "title": "PRA finalises funded reinsurance rules for UK life insurers, effective 1 July 2027",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T06:50:00+07:00",
+  "summary": "The UK Prudential Regulation Authority has published PS23/26, raising the capital UK life insurers must hold against funded reinsurance arrangements while adding an extra way to reduce the charge for the most protected deals.",
+  "tags": [
+    "Reinsurance",
+    "PRA",
+    "Life insurance"
+  ],
+  "image": {
+    "file": "images/web/royal-exchange-london-web.jpg",
+    "alt": "The columned portico of the Royal Exchange building at Bank Junction in the City of London",
+    "caption": "The Royal Exchange at Bank Junction in the City of London (illustrative image only). Source: Wikimedia Commons, photo by Julian Herzog, 13 August 2020, CC BY 4.0, resized and compressed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Royal_Exchange_London_Bank_Junction_2020_01.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Julian Herzog"
+  },
+  "sources": [
+    {
+      "label": "Bank of England news release: New rules ensure safeguards for insurers' use of funded reinsurance (11 December 2026)",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+    },
+    {
+      "label": "PRA Policy Statement PS23/26 - Funded reinsurance (11 December 2026)",
+      "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement"
+    }
+  ],
+  "body": [
+    "The Prudential Regulation Authority (PRA), part of the Bank of England, finalised its policy on funded reinsurance on 11 December 2026 in Policy Statement PS23/26. The new rules apply to UK life insurers and take effect from 1 July 2027.",
+    "In a funded reinsurance deal, a life insurer pays a large up-front premium to a reinsurer, often based outside the UK, and transfers both asset and liability risks on a block of annuities. The PRA says the structure has legitimate uses, such as access to a wider range of assets, and that it does not aim to prohibit it.",
+    "The regulator's concern is concentration. According to the policy statement, continued growth in these exposures could build up underestimated counterparty risk to a small group of correlated reinsurers. In a downturn affecting private credit markets, several reinsurers could come under strain at once, forcing UK insurers to take back (recapture) the liabilities. The PRA says results from its 2025 Life Insurance Stress Test support that view, and that it has raised the issue since 2023, including through Supervisory Statement SS5/24.",
+    "The final rules increase the capital insurers must hold for funded reinsurance through a counterparty default adjustment based on the fundamental spread. Firms can improve the assumed credit quality of an arrangement by up to four notches if it meets specified contractual protections, one more than in the consultation (CP8/26). The extra notch is available for 'funds withheld' arrangements in which the ceding insurer holds legal title to the collateral assets.",
+    "The PRA kept the proposed exemption for certain intra-group arrangements and a savings provision for deals where all risks were transferred on or before 30 September 2026. It also extended to three years the exemption period for firms completing Part VII transfers. Vicky White, the PRA's Director of Prudential Policy, said in the news release that excessive use of funded reinsurance could weaken the stability of UK life insurers.",
+    "This article summarises the published sources for information only. It is not investment, legal or insurance-purchase advice and does not recommend any security, product or provider."
+  ]
+}
