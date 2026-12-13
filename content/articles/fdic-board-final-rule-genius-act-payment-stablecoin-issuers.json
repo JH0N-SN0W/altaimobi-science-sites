@@ -1,0 +1,34 @@
+{
+  "id": "fdic-board-final-rule-genius-act-payment-stablecoin-issuers-2026-12-12",
+  "slug": "fdic-board-final-rule-genius-act-payment-stablecoin-issuers",
+  "title": "FDIC 董事会通过 GENIUS 法案实施细则终稿：2027 年 1 月 18 日生效",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T07:15:00+08:00",
+  "summary": "美国联邦存款保险公司董事会批准实施 GENIUS 法案的最终规则，涵盖受监管机构通过子公司发行支付型稳定币的申请程序与审慎要求，并明确稳定币储备存款不享受“穿透式”存款保险。",
+  "tags": [
+    "FDIC",
+    "稳定币",
+    "银行监管"
+  ],
+  "image": {
+    "file": "images/web/fdic-entrance-washington-web.jpg",
+    "alt": "美国联邦存款保险公司华盛顿办公楼入口处的机构名称标牌",
+    "caption": "美国联邦存款保险公司（FDIC）华盛顿办公楼入口处标牌（配图仅作示意）。来源：Wikimedia Commons，摄影 G. Edward Johnson，2025 年 5 月 3 日，CC BY 4.0，已缩放压缩。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:FDIC_entrance_Washington_DC_2025-05-03_14-48-42_1.jpg",
+    "license": "CC BY 4.0",
+    "credit": "G. Edward Johnson"
+  },
+  "sources": [
+    {
+      "label": "FDIC 新闻稿《FDIC Board Approves Final Rule Implementing the GENIUS Act》（2026-12-10）",
+      "url": "https://www.fdic.gov/news/press-releases/2026/fdic-board-approves-final-rule-implementing-genius-act"
+    }
+  ],
+  "body": [
+    "美国联邦存款保险公司（FDIC）在 2026 年 12 月 10 日发布的新闻稿中表示，其董事会当天批准了一项最终规则，用以落实《指导和建立美国稳定币国家创新法案》（GENIUS 法案）的要求。新闻稿称，该规则为受 FDIC 监管的机构通过子公司发行支付型稳定币设立了框架。",
+    "据新闻稿，这项规则规定了申请发行支付型稳定币的提交程序，并为受 FDIC 监管的“许可支付型稳定币发行人”设定审慎要求和标准，内容涉及发行人的业务活动、储备资产、稳定币赎回，以及资本和风险管理标准。规则还对提供与支付型稳定币有关的托管和保管服务的 FDIC 监管发行人及机构提出了要求。",
+    "在存款保险方面，新闻稿说明了两点：其一，作为稳定币储备而存放在受保存款机构的存款，不会以“穿透”方式向稳定币持有人提供存款保险；其二，只要满足法定“存款”定义，代币化存款与其他存款在 FDIC 存款保险规则下同等对待。",
+    "关于时间安排，新闻稿写明，最终规则将于 2027 年 1 月 18 日生效，与 GENIUS 法案的生效日相同。FDIC 网站同时提供了规则文本等附件。",
+    "本文仅转述 FDIC 新闻稿的公开内容，具体条文以官方发布的规则全文为准；本文不构成投资或金融产品建议。"
+  ]
+}

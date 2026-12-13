@@ -1,0 +1,37 @@
+{
+  "id": "fed-fomc-statement-december-2026-2026-12-10",
+  "slug": "fed-fomc-statement-december-2026",
+  "title": "美联储 12 月 9 日 FOMC 声明：联邦基金利率目标区间上调 25 个基点至 4%–4.25%",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T07:55:00+08:00",
+  "summary": "美联储 12 月 9 日发布 FOMC 声明：委员会以 12 比 0 的投票结果，将联邦基金利率目标区间上调 1/4 个百分点至 4% 至 4.25%，并继续维持银行体系准备金充裕的政策。",
+  "tags": [
+    "美联储",
+    "货币政策",
+    "利率"
+  ],
+  "image": {
+    "file": "images/web/ny-fed-building-web.jpg",
+    "alt": "纽约联邦储备银行大楼外景",
+    "caption": "纽约联邦储备银行大楼（配图仅作示意，该行行长为 FOMC 常任投票委员）。来源：Wikimedia Commons，摄影 Kidfly182，CC BY 4.0，已缩放压缩。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building_003.jpg",
+    "license": "CC BY 4.0",
+    "credit": "Kidfly182"
+  },
+  "sources": [
+    {
+      "label": "美联储理事会：Federal Reserve issues FOMC statement（2026-12-09）",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "label": "美联储理事会：经济预测材料发布公告（2026-12-09）",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    }
+  ],
+  "body": [
+    "美联储理事会于美国东部时间 2026 年 12 月 9 日下午 2 点发布联邦公开市场委员会（FOMC）声明。声明称，委员会以 12 比 0 的投票结果通过该声明。",
+    "声明写明，委员会决定将联邦基金利率目标区间上调 1/4 个百分点，至 4% 至 4.25%，以支持美联储的双重使命；委员会将继续执行维持银行体系准备金充裕的政策。",
+    "在对形势的描述上，声明称经济活动正以强劲步伐扩张；在地缘政治等因素下不确定性仍处高位，但国内支出保持韧性，劳动生产率增长强劲、资本投资稳健，就业增长与劳动力增长相当，失业率变化不大。声明同时称通胀仍处高位，此次政策行动将有助于通胀及时回到 2% 的目标，委员会“将实现价格稳定”。",
+    "美联储同日另发布公告，称 12 月 8 日至 9 日会议所涉的联储官员经济预测表格和图表已一并公布。本文仅转述官方声明的原文要点，不预测后续利率路径，也不构成任何投资建议。"
+  ]
+}
