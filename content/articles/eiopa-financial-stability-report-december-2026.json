@@ -1,0 +1,35 @@
+{
+  "id": "eiopa-financial-stability-report-december-2026-2026-12-13",
+  "slug": "eiopa-financial-stability-report-december-2026",
+  "title": "EIOPA Financial Stability Report: EEA insurers' aggregate solvency ratio just above 250% in Q2 2026",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T06:42:00+07:00",
+  "summary": "EIOPA's December 2026 Financial Stability Report says capital positions of European (re)insurers were broadly stable, and examines alternative valuation methods, repo use, pension fund exposures and frontier AI cyber risk.",
+  "tags": [
+    "Insurance regulation",
+    "EIOPA",
+    "Financial stability"
+  ],
+  "image": {
+    "file": "images/web/westhafen-tower-frankfurt-web.jpg",
+    "alt": "The Westhafen Tower glass skyscraper beside the River Main in Frankfurt",
+    "caption": "The Westhafen Tower beside the River Main in Frankfurt (illustrative image only). Source: Wikimedia Commons, photo by Norbert Nagel, 8 June 2012, CC BY-SA 3.0, resized and compressed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Westhafen_Tower_with_river_Main_-_Frankfurt_-_Germany_-_04.jpg",
+    "license": "CC BY-SA 3.0",
+    "credit": "Norbert Nagel"
+  },
+  "sources": [
+    {
+      "label": "EIOPA news article: European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention (9 December 2026)",
+      "url": "https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en"
+    }
+  ],
+  "body": [
+    "The European Insurance and Occupational Pensions Authority (EIOPA) published its December 2026 Financial Stability Report on 9 December 2026. According to EIOPA's summary, the report highlights the combined pressures of geopolitical uncertainty, fiscal vulnerabilities and rapid developments in artificial intelligence.",
+    "EIOPA says capital positions of (re)insurers in the European Economic Area remained broadly stable, with the aggregate solvency ratio rising to just above 250% in the second quarter of 2026. Defined benefit occupational pension schemes also strengthened their funding positions. EIOPA notes that higher risk-free yields can help insurers offer more attractive savings products and guarantees, while a flatter yield curve could increase lapses, widening spreads could lower portfolio valuations, and claims inflation could weigh on profitability.",
+    "The report has four topical focuses. First, alternative valuation methods, used when quoted prices are unavailable in active markets, reached EUR 2.6 trillion, or 25.4% of EEA insurers' total investments, in the second quarter of 2026; EIOPA says this should not in itself be read as higher risk exposure. Second, repurchase agreements were EUR 130 billion at the end of 2025, with the 20 largest users accounting for around 85% of repo activity.",
+    "Third, instruments issued outside the EEA accounted for 28.1% of occupational pension funds' investments in 2025 (without look-through), with the United States the largest non-EEA destination. Fourth, the report analyses how frontier AI models could raise the speed, scale and sophistication of cyber threats while also helping firms detect incidents, and how shared reliance on technology providers could generate simultaneous cyber insurance claims.",
+    "The figures above are taken from EIOPA's published summary of the report. Readers who need the underlying methodology and data should consult the full report on EIOPA's website.",
+    "This article summarises the published sources for information only. It is not investment, legal or insurance-purchase advice and does not recommend any security, product or provider."
+  ]
+}
