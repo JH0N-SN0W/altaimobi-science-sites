@@ -1,0 +1,39 @@
+{
+  "id": "bnm-exposure-draft-digital-insurance-takaful-distribution-2026-12-14",
+  "slug": "bnm-exposure-draft-digital-insurance-takaful-distribution",
+  "title": "Bank Negara Malaysia consults on rules for digital insurance and takaful distribution by brokers and financial advisers",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T06:56:00+07:00",
+  "summary": "Bank Negara Malaysia's exposure draft, issued on 7 December 2026, proposes conduct, governance and technology requirements for approved brokers and financial advisers that distribute insurance and takaful through digital platforms. Feedback is due by 31 January 2027.",
+  "tags": [
+    "Insurance regulation",
+    "Bank Negara Malaysia",
+    "Takaful"
+  ],
+  "image": {
+    "file": "images/web/bank-negara-malaysia-kl-web.jpg",
+    "alt": "Street view of the Bank Negara Malaysia building behind trees and a perimeter fence",
+    "caption": "The Bank Negara Malaysia building (illustrative image only). Source: Wikimedia Commons, photo by Kaihsu Tai, 4 October 2009, CC BY-SA 3.0, resized and compressed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bank_Negara_Malaysia.JPG",
+    "license": "CC BY-SA 3.0",
+    "credit": "Kaihsu Tai"
+  },
+  "sources": [
+    {
+      "label": "Bank Negara Malaysia: Exposure Draft on Digital Insurance and Takaful Distribution by Approved Persons (7 December 2026)",
+      "url": "https://www.bnm.gov.my/news/exposure-draft-on-digital-insurance-and-takaful-distribution-by-approved-persons/"
+    },
+    {
+      "label": "Exposure draft document, BNM/RH/ED 029-42 (PDF)",
+      "url": "https://www.bnm.gov.my/media/43acs4ob/ed-ditd-dec26.pdf"
+    }
+  ],
+  "body": [
+    "Bank Negara Malaysia (BNM) issued an exposure draft on 7 December 2026 setting out proposed requirements for 'approved persons' that distribute insurance and takaful products through digital platforms such as mobile apps, online portals and websites. The draft applies to approved financial advisers, approved Islamic financial advisers, approved insurance brokers and approved takaful brokers.",
+    "BNM says digital distribution widens consumer access but can create new risks around business conduct, operational resilience, cyber incidents and the misuse of customer information. The draft does not cover distribution by insurers and takaful operators through their own direct channels, bancassurance or agents, unless BNM specifies otherwise.",
+    "On conduct, the draft would require platforms to disclose, before a contract is made, who they are, what role they play and any limits on their service, including whether they give personalised advice, as well as which insurers or takaful operators and how many products are available. It would bar approved persons from advertising products on behalf of an insurer or takaful operator on their platforms, and would require them to disclose the key criteria and assumptions used when filtering, ranking or comparing products for a customer.",
+    "Where a firm is permitted to give recommendations through an automated 'digital advisory system', the draft would require governance across the system's lifecycle and a designated qualified individual who must be satisfied, among other things, that the system's methodology is appropriate and documented and that it does not produce a recommendation when the available information is insufficient. Further sections cover board and senior management responsibilities, technology risk and cybersecurity management.",
+    "BNM proposes that the final policy document take effect six months after issuance and asks whether any requirements need more time. Written feedback is due by 31 January 2027.",
+    "This article summarises the published sources for information only. It is not investment, legal or insurance-purchase advice and does not recommend any security, product or provider."
+  ]
+}

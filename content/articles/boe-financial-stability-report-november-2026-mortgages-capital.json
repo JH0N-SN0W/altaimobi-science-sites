@@ -1,0 +1,35 @@
+{
+  "id": "boe-financial-stability-report-november-2026-mortgages-capital-2026-12-13",
+  "slug": "boe-financial-stability-report-november-2026-mortgages-capital",
+  "title": "Bank of England: share of high loan-to-income mortgages reaches 13.9% in Q3 2026, below the 15% limit",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T06:48:00+07:00",
+  "summary": "The Bank of England's November 2026 Financial Stability Report says the share of new UK mortgages at high loan-to-income ratios rose from 8.9% to 13.9%, and that the PRA will consult on lower capital requirements for major banks.",
+  "tags": [
+    "Banking",
+    "Bank of England",
+    "Mortgages"
+  ],
+  "image": {
+    "file": "images/web/boe-threadneedle-street-web.jpg",
+    "alt": "The stone facade of the Bank of England on Threadneedle Street in London",
+    "caption": "The Bank of England on Threadneedle Street, London (illustrative image only). Source: Wikimedia Commons, photo by Steve Daniels (via Geograph), 6 September 2013, CC BY-SA 2.0, resized and compressed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:The_Bank_of_England_on_Threadneedle_Street_-_geograph.org.uk_-_3898549.jpg",
+    "license": "CC BY-SA 2.0",
+    "credit": "Steve Daniels"
+  },
+  "sources": [
+    {
+      "label": "Bank of England: Financial Stability Report - November 2026 (26 November 2026)",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+    }
+  ],
+  "body": [
+    "The Bank of England published its November 2026 Financial Stability Report on 26 November 2026. In its overall summary, the Bank says the UK financial system has been resilient, even as the conflict in the Middle East has disrupted energy markets, concerns about sovereign debt sustainability have intensified, and expectations about the earnings of artificial intelligence companies have swung repeatedly, contributing to higher expected policy rates and bond yields.",
+    "On mortgages, the report says the share of new residential mortgages at high loan-to-income (LTI) ratios increased from 8.9% in the first half of 2025 to 13.9% in the third quarter of 2026. That is closer to, but still within, the Financial Policy Committee's 15% flow limit. In the third quarter of 2026, 30,800 new mortgages were issued at high LTIs, compared with 18,200 per quarter in the first half of 2025.",
+    "The Bank attributes the rise to a combination of the extra flexibility provided after the Committee's July 2025 Recommendation and wider developments in the mortgage market. It adds that product interest rates have risen more recently following the onset of the Middle East conflict, which weighs on affordability and is likely to limit further growth in high LTI lending, consistent with signs that such lending is levelling off.",
+    "On bank capital, the report says that, following the final part of the Bank's capital review, the Prudential Regulation Authority (PRA) will consult on lower minimum requirements related to domestic lending, reflecting the resilience provided by maintaining a 2% neutral countercyclical capital buffer rate. After this reduction, system-wide capital requirements for the major UK banks would be consistent with the Committee's updated benchmark of around 13%.",
+    "Taking the proposals on risk-weighted and leverage requirements together, the Bank says Tier 1 capital requirements for major UK banks would fall by an amount equivalent to around 50 basis points of risk-weighted assets in normal times, with additional reductions in the capital banks need to maintain through stress scenarios; the impact varies by bank. The Bank says these changes would free up further capacity to lend to UK households and businesses. The PRA's proposals are subject to consultation.",
+    "This article summarises the published sources for information only. It is not investment, legal or insurance-purchase advice and does not recommend any security, product or provider."
+  ]
+}
