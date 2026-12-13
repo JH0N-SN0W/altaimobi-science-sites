@@ -1,0 +1,39 @@
+{
+  "id": "snb-holds-policy-rate-zero-december-2026-2026-12-14",
+  "slug": "snb-holds-policy-rate-zero-december-2026",
+  "title": "Swiss National Bank keeps its policy rate at 0% while watching for broader inflation pressure",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T06:54:00+07:00",
+  "summary": "In its 10 December 2026 monetary policy assessment, the SNB left its policy rate unchanged at 0%, noting that Swiss inflation rose to 1.4% in November and that it sees initial signs of broader inflation dynamics.",
+  "tags": [
+    "Rates",
+    "SNB",
+    "Monetary policy"
+  ],
+  "image": {
+    "file": "images/web/snb-bundesplatz-bern-web.jpg",
+    "alt": "The illuminated facade of the Swiss National Bank building on the Bundesplatz in Bern at night",
+    "caption": "The Swiss National Bank building on the Bundesplatz in Bern (illustrative image only). Source: Wikimedia Commons, photo by Ank Kumar, 4 November 2014, CC BY-SA 4.0, resized and compressed.",
+    "source_page": "https://commons.wikimedia.org/wiki/File:SNB_(Swiss_National_Bank)_headquarters_at_Bundesplatz,_Bern,_Switzerland_(Ank_Kumar,_Infosys_Limited)_04.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Ank Kumar"
+  },
+  "sources": [
+    {
+      "label": "Swiss National Bank press release: Monetary policy assessment of 10 December 2026",
+      "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210"
+    },
+    {
+      "label": "Swiss National Bank: Introductory remarks, news conference (10 December 2026)",
+      "url": "https://www.snb.ch/en/publications/communication/speeches-restricted/ref_20261210_mslanmargpe"
+    }
+  ],
+  "body": [
+    "The Swiss National Bank (SNB) left its policy rate unchanged at 0% at its monetary policy assessment on 10 December 2026. Banks' sight deposits at the SNB continue to be remunerated at the policy rate up to a threshold, with an unchanged discount of 0.25 percentage points above it. The SNB repeated that it is willing to be active in the foreign exchange market as necessary.",
+    "Swiss inflation rose from 0.8% in August to 1.4% in November. The SNB said the increase came mainly from oil products, tourism, food, clothing and consumer electronics. Beyond higher energy prices, it said it is seeing initial signs of broader inflation dynamics, although medium-term inflationary pressure has increased only slightly so far.",
+    "The SNB's new conditional inflation forecast, which assumes the policy rate stays at 0% throughout, puts average annual inflation at 0.7% for 2026, 0.9% for 2027 and 0.9% for 2028, within its range of price stability. The bank expects inflation to fall back during 2027 as energy inflation eases, before rising again in the medium term.",
+    "On growth, the SNB expects Swiss GDP to grow by 1.7% in 2026 and around 1.5% in 2027. It described the global outlook as highly uncertain, citing the risk of higher energy prices linked to the Middle East and the possibility that a shift in expectations about artificial intelligence could weigh on financial markets.",
+    "The SNB said it is closely monitoring inflationary pressure, including potential second-round effects, and will not hesitate to adjust its policy if necessary to ensure price stability over the medium term.",
+    "This article summarises the published sources for information only. It is not investment, legal or insurance-purchase advice and does not recommend any security, product or provider."
+  ]
+}

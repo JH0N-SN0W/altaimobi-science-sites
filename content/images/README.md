@@ -4,9 +4,14 @@ Web 优化 JPG 存放在 `content/images/web/`（构建复制到 `dist/images/we
 
 当前文件：
 - content/images/web/british-library-web.jpg
+- content/images/web/crispr-cas9-nih-web.jpg
 - content/images/web/datacenter-embl-web.jpg
 - content/images/web/datacenter-in2p3-web.jpg
+- content/images/web/eniac-penn-web.jpg
+- content/images/web/euv-llnl-tool-web.jpg
 - content/images/web/fog-railroad-web.jpg
+- content/images/web/metal-movable-type-web.jpg
+- content/images/web/myoglobin-web.jpg
 - content/images/web/nersc-technician-web.jpg
 - content/images/web/wmf-servers-web.jpg
 
