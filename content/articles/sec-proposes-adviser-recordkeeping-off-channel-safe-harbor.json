@@ -1,0 +1,34 @@
+{
+  "id": "sec-proposes-adviser-recordkeeping-off-channel-safe-harbor-2026-12-11",
+  "slug": "sec-proposes-adviser-recordkeeping-off-channel-safe-harbor",
+  "title": "SEC 提议修订投资顾问记录保存规则，并为部分“场外通信”设避风港",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T07:36:00+08:00",
+  "summary": "美国证券交易委员会 2026 年 12 月 10 日提议修订《投资顾问法》下的记录保存规则，并就部分“场外通信”提出有针对性的避风港安排；公众意见期为联邦公报刊登后 60 天。",
+  "tags": [
+    "SEC",
+    "记录保存",
+    "投资顾问"
+  ],
+  "image": {
+    "file": "images/web/sec-seal-web.jpg",
+    "alt": "美国证券交易委员会印章",
+    "caption": "美国证券交易委员会（SEC）印章（配图仅作示意）。来源：Wikimedia Commons，文件 US-SecuritiesAndExchangeCommission-Seal.svg，标注为美国政府作品（公有领域），已转为 JPG 并缩放。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:US-SecuritiesAndExchangeCommission-Seal.svg",
+    "license": "Public domain（U.S. Government）",
+    "credit": "U.S. Government"
+  },
+  "sources": [
+    {
+      "label": "SEC：新闻稿 2026-127《SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications…》（2026-12-10）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+    }
+  ],
+  "body": [
+    "美国证券交易委员会（SEC）于 2026 年 12 月 10 日发布新闻稿（编号 2026-127），宣布提议修订 1940 年《投资顾问法》下的记录保存规则，使其更贴合当前业务实践和技术条件。该规则于 1961 年通过。",
+    "SEC 称，拟议修订包括四项：收窄并更有针对性地界定投资顾问须制作和保存的书面通信范围；允许顾问通过将数据或信息整理成可用格式、并在 SEC 要求时及时提供来满足记录保存义务；更新并精简电子记录存储条款；明确允许顾问把记录保存职能外包给第三方服务提供者。",
+    "新闻稿同时提出一项“有针对性”的避风港，适用于部分“场外通信”，即相关金融行业人员在未经相关 SEC 注册机构批准的平台上进行的通信。新闻稿称，该避风港可适用于投资顾问、经纪自营商、基于证券的互换实体、市政顾问和全国认可的统计评级机构，条件是其采用并实施合理设计、用于发现和防止场外通信的政策与程序，并满足提案的其他条件。",
+    "新闻稿引述 SEC 主席 Paul S. Atkins 的声明称，若获通过，修订将体现对书面通信记录保存的“常识性”做法，并以监管确定性取代“通过执法来监管”，同时让 SEC 把资源更多用于防范欺诈、保护投资者和维护市场诚信。",
+    "该提案的公众意见期为在联邦公报刊登后的 60 天。本文只转述 SEC 新闻稿的内容，拟议条文的具体措辞以 SEC 发布的提案文件为准；这是一项提案，尚未成为正式规则。本文不构成任何投资建议。"
+  ]
+}

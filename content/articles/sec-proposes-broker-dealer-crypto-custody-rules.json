@@ -1,0 +1,33 @@
+{
+  "id": "sec-proposes-broker-dealer-crypto-custody-rules-2026-12-10",
+  "slug": "sec-proposes-broker-dealer-crypto-custody-rules",
+  "title": "美国证监会提议修订经纪自营商财务责任规则，纳入代币化证券与非证券类加密资产",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T08:00:00+08:00",
+  "summary": "美国证券交易委员会 12 月 8 日宣布提出规则修订及一项新规则，把经纪自营商净资本、客户保护等财务责任要求适用于代币化证券和非证券类加密资产，意见征集期为联邦公报刊发后 60 天。",
+  "tags": [
+    "证券监管",
+    "美国SEC",
+    "加密资产"
+  ],
+  "image": {
+    "file": "images/web/nyse-building-2017-web.jpg",
+    "alt": "纽约证券交易所大楼外立面",
+    "caption": "纽约证券交易所大楼外观（配图仅作示意）。来源：Wikimedia Commons，摄影 Arild Vågen，2017 年 8 月 16 日，CC BY-SA 4.0，已缩放压缩。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_August_2017_02.jpg",
+    "license": "CC BY-SA 4.0",
+    "credit": "Arild Vågen"
+  },
+  "sources": [
+    {
+      "label": "美国证券交易委员会：SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets（2026-126，2026-12-08）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+    }
+  ],
+  "body": [
+    "美国证券交易委员会（SEC）于 2026 年 12 月 8 日发布新闻稿（编号 2026-126），宣布就现行规则提出修订，并提出一项新规则，为经纪自营商财务责任要求适用于代币化证券和非证券类加密资产提供一套完整框架。",
+    "据新闻稿，提案将更新经纪自营商的净资本、客户保护、账簿与记录、报告、通知和证券清点等规则；同时专门针对非证券类加密资产设立客户保护规则。其中涉及对支付型稳定币、代币化证券和非证券类加密资产的净资本折扣要求，并明确经纪自营商托管客户代币化证券的相关要求，为客户的非证券类加密资产及相关资金设立类似要求。",
+    "SEC 表示，这些变化旨在厘清现行财务责任规则如何适用于上述资产，减少可能令市场参与者却步的监管不确定性，并促进客户保护。SEC 主席保罗·阿特金斯（Paul S. Atkins）在声明中称，提案为经纪自营商托管非证券类加密资产提供了清晰路径；交易与市场部主任杰米·塞尔维（Jamie Selway）称，提案在为投资者保护提供支持的同时保留了参与加密资产的灵活性。",
+    "新闻稿说明，公众意见征集期在提案正式文本于联邦公报刊发后保持 60 天。目前这只是提案，尚未成为生效规则。本文仅转述 SEC 公告内容，不构成任何投资建议。"
+  ]
+}

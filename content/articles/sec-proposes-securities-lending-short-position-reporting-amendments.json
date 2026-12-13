@@ -1,0 +1,34 @@
+{
+  "id": "sec-proposes-securities-lending-short-position-reporting-amendments-2026-12-12",
+  "slug": "sec-proposes-securities-lending-short-position-reporting-amendments",
+  "title": "SEC 提议简化证券借贷与空头头寸报告规则：修订 10c-1a、13f-2 并废止 Form SHO",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T07:10:00+08:00",
+  "summary": "美国证监会 12 月 11 日提议修订 Exchange Act 规则 10c-1a 与 13f-2，缩小报告主体与数据范围，并拟废止 Form SHO；公众评议期为联邦公报刊登后 60 天。",
+  "tags": [
+    "SEC",
+    "证券借贷",
+    "信息披露"
+  ],
+  "image": {
+    "file": "images/web/sec-headquarters-facade-web.jpg",
+    "alt": "美国证券交易委员会总部大楼外立面",
+    "caption": "美国证券交易委员会（SEC）华盛顿总部外立面（配图仅作示意）。来源：Wikimedia Commons，摄影 David（Flickr 用户 dbking），2008 年 10 月 4 日，CC BY 2.0，已缩放压缩。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Facade_of_the_U.S._Securities_and_Exchange_Commission_headquarters,_Washington,_D.C.jpg",
+    "license": "CC BY 2.0",
+    "credit": "David (Flickr user: dbking)"
+  },
+  "sources": [
+    {
+      "label": "SEC 新闻稿 2026-131《SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions》（2026-12-11）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
+    }
+  ],
+  "body": [
+    "美国证券交易委员会（SEC）2026 年 12 月 11 日发布新闻稿（编号 2026-131），宣布提议修订《证券交易法》规则 10c-1a，以简化证券借贷信息向注册全国性证券协会（RNSA）报告的负担；同时提议修订规则 13f-2，并废止与之相关的 Form SHO，以精简机构投资管理人空头头寸的报告与公布方式。",
+    "新闻稿称，这两项提议是在上诉法院将相关规则发回委员会进一步考虑之后提出的。SEC 主席 Paul S. Atkins 在声明中表示，此前委员会未能考虑这些规则的累积经济影响，新提议体现了进一步评估，并在透明度收益与合规成本之间取得更好的平衡。新闻稿还说，委员会此前已延长两项规则的合规日期，并收到支持改革的反馈。",
+    "就规则 10c-1a，修订建议包括：把需要报告的主体限定为 RNSA 成员中的经纪商和交易商，仅覆盖已结算的权益类证券借贷，删减部分数据要素和报告代理条款，并要求 RNSA 只披露汇总数据；同时为信息的报告与发布留出更多时间，以确保市场参与者和监管机构及时获得信息。",
+    "就规则 13f-2，提议要求属于 RNSA 成员的经纪自营商，每月两次向 RNSA 汇总报告其持有的、属于机构投资管理人账户的权益类证券总空头头寸，现行 Form SHO 将被废止。RNSA 需制定报告格式、方式和时间规则，并按月两次、以汇总形式逐只发布相关信息，同时发布与上一期相比的空头头寸变化（股数及百分比）等内容。",
+    "新闻稿说明，提议的公众评议期在提案文件刊登于联邦公报后保持 60 天。本文只转述新闻稿的概要，具体条文请以 SEC 公布的提案文件及情况说明为准，不构成投资建议。"
+  ]
+}

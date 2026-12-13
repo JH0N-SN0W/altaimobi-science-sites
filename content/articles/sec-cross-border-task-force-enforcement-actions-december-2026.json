@@ -1,0 +1,35 @@
+{
+  "id": "sec-cross-border-task-force-enforcement-actions-december-2026-2026-12-11",
+  "slug": "sec-cross-border-task-force-enforcement-actions-december-2026",
+  "title": "SEC 公布跨境特别工作组一批执法行动：涉 26 名个人与 8 家实体",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T07:37:00+08:00",
+  "summary": "美国证券交易委员会 2026 年 12 月 8 日宣布，对 26 名个人和 8 家实体提出指控，涉及“拉高出货”操纵、承销商与经纪自营商的失实陈述、上市公司披露与审计失当等。",
+  "tags": [
+    "SEC",
+    "跨境监管",
+    "证券执法"
+  ],
+  "image": {
+    "file": "images/web/nasdaq-marketsite-2015-web.jpg",
+    "alt": "纽约时报广场纳斯达克 MarketSite 大楼外景",
+    "caption": "纳斯达克 MarketSite（纽约时报广场）外景（配图仅作示意，与文中被指控方无关）。来源：Wikimedia Commons，摄影 Luca Marfè，2015 年 6 月 30 日，CC BY 2.0，已缩放压缩。",
+    "source_page": "https://commons.wikimedia.org/wiki/File:NASDAQ_Market_Site_201506.jpg",
+    "license": "CC BY 2.0",
+    "credit": "Luca Marfè"
+  },
+  "sources": [
+    {
+      "label": "SEC：新闻稿 2026-125《SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort…》（2026-12-08）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american"
+    }
+  ],
+  "body": [
+    "美国证券交易委员会（SEC）于 2026 年 12 月 8 日发布新闻稿（编号 2026-125），宣布对 26 名个人和 8 家实体提出指控。SEC 称，这些行动是打击影响美国投资者和市场的跨境欺诈及其他不当行为的系列执法的一部分，涉及的投资者损失达数亿美元。这些行动源自执法部门“跨境特别工作组”（CBTF）牵头的协调行动，该工作组由 SEC 主席 Paul S. Atkins 于 2025 年 9 月设立。",
+    "按新闻稿分类，第一类是市场操纵：SEC 在两起诉讼中提出欺诈指控，其中一起针对 17 名位于中国内地、香港和美国的个人，指控其参与涉及十家美国上市公司证券的协同“拉高出货”（ramp-and-dump）；另一起针对中国公司 Ostin Technology Group 及其前联席 CEO，指控其向特定亚洲投资者折价发行股份并配合社交媒体行动，新闻稿称公司市值一天内下跌超过 94%，投资者损失超过 1.1 亿美元。上述内容均为 SEC 起诉书中的指控，并非法院认定。",
+    "第二类是承销商和经纪自营商的失实陈述：SEC 对 Network 1 Financial Securities 及其两名高管、Boustead Securities 及其负责人提起诉讼，指控其就 IPO 的股份分配等事项向交易所作出虚假或误导性陈述；另在一项已和解的民事案件中，指控 Pacific Century Securities 及有关个人涉及 IPO 市场操纵，各被告同意缴付合计超过 244 万美元的返还、利息和民事罚款，该经纪自营商同意撤销注册，和解须经法院批准。",
+    "第三类是上市公司披露与审计失当：新闻稿称，Sangrix（原 Bit Origin）及其前 CEO 因未披露四笔关联交易被指控，二者分别同意缴纳 30 万和 10 万美元民事罚款，前 CEO 同意五年的高管和董事禁令；审计机构 WWC, P.C. 及其管理合伙人因审计失当及改动、倒签审计底稿被处罚；CreateAI Holdings（原 TuSimple）因未披露关联交易和披露控制不足同意缴纳 50 万美元民事罚款。",
+    "第四类是虚假顾问备案：SEC 对 WealthInfra Inc. 提起诉讼，指控其在 Form ADV 中虚报办公地址、管理资产规模等信息，并称有疑似海外人员利用其“SEC 身份”、伪造注册证书和虚构交易平台欺骗美国投资者，至少四人合计损失超过 100 万美元。",
+    "新闻稿说明，SEC 感谢包括中国证监会、香港证监会、新加坡金管局等在内的多家境外监管机构及 FINRA 的协助；SEC 投资者教育办公室还发布了投资者提示，提醒陌生人通过网络、应用或短信推荐股票可能是“关系型投资诈骗”。本文只转述 SEC 新闻稿内容，指控尚待法院裁决，不构成任何投资建议。"
+  ]
+}
