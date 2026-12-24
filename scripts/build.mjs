@@ -27,7 +27,11 @@ const live = index.live_sites;
 
 await fs.rm(dist, { recursive: true, force: true });
 await fs.mkdir(dist, { recursive: true });
-await copyDir(path.join(root, 'content/images/web'), path.join(dist, 'images/web'));
+try {
+  await copyDir(path.join(root, 'content/images/web'), path.join(dist, 'images/web'));
+} catch (error) {
+  if (error.code !== 'ENOENT') throw error;
+}
 
 for (const id of live) {
   const theme = registry.themes.find((t) => t.id === id);
@@ -44,6 +48,9 @@ for (const id of live) {
     );
   }
   await fs.writeFile(path.join(siteDir, 'theme.json'), JSON.stringify(theme, null, 2));
+  if (id === 1) {
+    await fs.copyFile(path.join(root, 'ads.txt'), path.join(siteDir, 'ads.txt'));
+  }
   console.log('built', siteHost);
 }
 
