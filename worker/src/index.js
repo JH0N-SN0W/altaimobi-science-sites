@@ -4,6 +4,16 @@ export default {
     try {
       const url = new URL(request.url);
       const host = (request.headers.get("host") || url.hostname || "").split(":")[0].toLowerCase();
+      const adsSiteMatch = host.match(/^ai(\d+)\.altaimobile\.com$/);
+      const adsSiteId = adsSiteMatch ? Number(adsSiteMatch[1]) : 0;
+      if (url.pathname === "/ads.txt" && (host === "altaimobile.com" || (adsSiteId >= 1 && adsSiteId <= 50))) {
+        return new Response("google.com, pub-2166878705468401, DIRECT, f08c47fec0942fa0\n", {
+          headers: {
+            "content-type": "text/plain; charset=utf-8",
+            "cache-control": "public, max-age=3600",
+          },
+        });
+      }
       let site = "ai1";
       const m = host.match(/^ai(\d+)\.altaimobile\.com$/);
       if (m) site = `ai${Number(m[1])}`;

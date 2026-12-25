@@ -48,7 +48,7 @@ for (const id of live) {
     );
   }
   await fs.writeFile(path.join(siteDir, 'theme.json'), JSON.stringify(theme, null, 2));
-  if (id === 1) {
+  if (id >= 1 && id <= 50) {
     await fs.copyFile(path.join(root, 'ads.txt'), path.join(siteDir, 'ads.txt'));
   }
   console.log('built', siteHost);
